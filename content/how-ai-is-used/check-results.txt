@@ -1,0 +1,31 @@
+Page: content/how-ai-is-used/how-ai-is-used.html
+Title (45 chars): AI English Scoring: How Spica Uses AI | Spica
+Meta  (149 chars): How AI English scoring works at Spica: what AI marks, what it never decides, how people review flags and scores, and why your answers never train AI.
+H1 x1: ['AI English scoring at Spica: AI scores, people decide']
+
+Words 964 (main content) · prose 741 words in 83 sentences · avg 8.9 words/sentence
+Flesch Reading Ease (prose): 77.9 (fairly easy)
+
+By section:
+    71.6  fairly easy         87 w  (before first H2)
+    83.7  easy               119 w  How AI scores English tests at Spica
+    78.6  fairly easy         89 w  What does AI English scoring never decide?
+    67.9  plain English       90 w  AI scoring vs human scoring: who does what?
+    83.1  easy                54 w  Can I ask a person to review my AI score?
+    77.3  fairly easy         77 w  Is AI English scoring accurate?
+    84.0  easy                79 w  What happens to my recordings?
+    74.5  fairly easy        123 w  Questions people ask
+    88.5  easy                23 w  See how Spica scores English
+
+Primary: "AI English scoring"  count 4  density 1.24%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.52%  how AI scores English tests
+    1x   0.52%  AI scoring vs human scoring
+    3x   0.62%  human review
+    2x   0.83%  turns speech into text

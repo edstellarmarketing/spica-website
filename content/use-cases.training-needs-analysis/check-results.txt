@@ -1,0 +1,31 @@
+Page: content/use-cases.training-needs-analysis/use-cases.training-needs-analysis.html
+Title (49 chars): English Training Needs Analysis for Teams | Spica
+Meta  (141 chars): Run an English training needs analysis online. Spica tests every employee's four English skills and shows each gap by person, team and skill.
+H1 x1: ['English training needs analysis by person, team and skill']
+
+Words 1083 (main content) · prose 784 words in 78 sentences · avg 10.1 words/sentence
+Flesch Reading Ease (prose): 78.6 (fairly easy)
+
+By section:
+    75.9  fairly easy         72 w  (before first H2)
+    74.3  fairly easy         99 w  Why do English training budgets miss the real gaps?
+    84.5  easy               104 w  How does an English training needs analysis work in Spica?
+    82.5  easy                82 w  Which test should you use for an English skills gap analysis?
+    76.4  fairly easy         81 w  What does the needs analysis report show?
+    78.9  fairly easy         76 w  What happens after you find the gaps?
+    81.9  easy                62 w  What does a needs analysis look like in practice?
+    74.6  fairly easy        186 w  Questions HR teams ask
+    84.2  easy                22 w  Find your team's English gaps
+
+Primary: "English training needs analysis"  count 3  density 1.11%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.37%  English skills gap analysis
+    2x   0.55%  English proficiency audit
+    1x   0.37%  English language needs assessment
+    1x   0.37%  language training needs analysis

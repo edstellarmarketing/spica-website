@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client-facing readiness Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Use cases · Client-facing readiness · 2 December 2026</div>
+  <h1>Client-facing readiness: research &amp; content pipeline</h1>
+  <p class="lead">Batch 5 (workforce and education use cases), run hands-free. All six stages were pre-approved by the user in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Client-facing readiness <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/client-facing-readiness</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 5 brief: build the use-case page for "Client-facing readiness" on the Q5 use-case template (problem → how it works in 3 steps → which test → sample report → results / case study → FAQ → CTA). Breadcrumb Home › Use cases › Client-facing readiness.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q3 (B1 Head of L&amp;D / HR; employers with global clients, IT services, consulting), Q5 use-case table ("Certify staff before they face international clients or projects")</li><li><code>tests.ts</code> (Professional English: 59 questions, 45–70 min, tasks and examples), <code>solutionExtras.ts</code> (proctoring, people review flags), <code>solutions.ts</code>, <code>levels.ts</code></li><li>Site code: <code>faq/page.tsx</code> (accent not scored, 30-day retake, certificate is Spica's own), <code>understanding-your-score</code></li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/use-cases/client-facing-readiness</code></td><td>Q5</td></tr><tr><td><b>Job to be done</b></td><td>Certify staff before they face international clients or projects</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>B1 Head of L&amp;D / HR and delivery or project managers at firms with global clients</td><td>Q3</td></tr><tr><td><b>Best test</b></td><td>Professional English (Q5), with Speaking &amp; Listening, English Writing and Level Tests as options</td><td>Q5, tests.ts</td></tr><tr><td><b>Spica features</b></td><td>Proctored final assessment, goal comparison per skill, verifiable certificate</td><td>Q5, solutions.ts</td></tr><tr><td><b>CTAs</b></td><td>Book a demo · Start a 30-day pilot</td><td>Q3</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why this page matters</h4><ul><li>Gives Professional English a buying context beyond hiring</li><li>Q3 B1 buyers are often IT services and consulting firms with global clients</li></ul></div><div class="card"><h4>Constraints</h4><ul><li>No customer results: example is an illustration, case study a placeholder</li><li>Certificate is Spica's own: no "accredited" or "recognized by" claims</li><li>Hiring keywords belong to /use-cases/pre-employment-screening</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> use-case page for managers who must show that existing staff are ready for client work. CTAs Book a demo and Start a 30-day pilot.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul><li>5 standard US web searches on 2 December 2026, one per candidate below.</li><li><b>No paid SEO tool was available</b>, so search volume is unknown and difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the pick in <b>Google Keyword Planner</b>.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody><tr><td><b>client-facing English skills assessment</b></td><td>Canditech client-facing test, Edstellar, iMocha AI-EnglishPro, TestGorilla, Mettl, Harver; SHRM article</td><td>Buying</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact use case; few exact-match pages</td></tr><tr><td>business English certification for employees</td><td>Cambridge Business certificates, Linguaskill Business, Aptis, Pearson, Certiport; Preply listicle</td><td>Buying / learning</td><td><span class="tag">Hard</span></td><td>Spica's certificate is not an accredited exam: secondary only</td></tr><tr><td>English communication assessment for customer-facing staff</td><td>Mercer Mettl (several), Aptis BPO case, WeCP blog</td><td>Buying (hiring)</td><td><span class="tag">Medium</span></td><td>Secondary</td></tr><tr><td>certify employees English proficiency before client projects</td><td>US government LEP guides, LanguageLine, Global Seal, ETS blog</td><td>Mixed</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Off-intent (bilingual staff)</td></tr><tr><td>English test for client-facing roles</td><td>Canditech, TestGorilla, Mettl, iMocha, Edstellar, Linguaskill</td><td>Buying (hiring)</td><td><span class="tag">Medium</span></td><td>Secondary (hiring-leaning)</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why the pick</h4><ul><li>Mid-size vendors only (Canditech, iMocha, Mettl); no exam board holds the exact phrase</li><li>Matches the readiness job (existing staff), not hiring</li><li>No collision: Professional English owns "business English test"; hiring pages own the hiring phrases</li></ul></div><div class="card"><h4>Risks</h4><ul><li>Volume probably low; confirm in Keyword Planner</li><li>Q5 suggested "business English certification for employees": kept secondary because Cambridge, Linguaskill and Aptis own it</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "client-facing English skills assessment"</b> (unchanged from the register).<br><b>Secondary:</b> English test for client-facing roles · business English certification for employees · English communication assessment<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.canditech.io/test-library/english-vocabulary-and-grammar-for-client-facing-roles-test/">Canditech</a> · <a href="https://www.imocha.io/products/englishpro-business-english-assessment">iMocha</a> · <a href="https://www.testgorilla.com/language-tests/english/">TestGorilla</a> · <a href="https://mettl.com/en/test/corporate-communications-assessment/">Mettl</a> · <a href="https://harver.com/assessments/spoken-language-assessment/">Harver</a></li><li><a href="https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-about-the-exam/linguaskill-business/">Linguaskill Business</a> · <a href="https://www.cambridgeenglish.org/exams/business-certificates/">Cambridge Business certificates</a> · <a href="https://www.britishcouncil.org/exam/english/aptis/aptis-test/for-employers/business">Aptis for business</a> · <a href="https://theglobalseal.com/workforce">Global Seal</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "client-facing English skills assessment", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches reused from stage 2 (primary, "English test for client-facing roles", "business English certification for employees") plus the shared batch-5 workforce read.</li><li><b>Read in full:</b> Canditech, iMocha AI-EnglishPro, Mercer Mettl, Linguaskill Business; plus the shared workforce read (Edstellar, Versant).</li><li><b>Excluded:</b> TestGorilla and Mettl blog posts, Preply and Promova listicles, SHRM articles, US government PDFs, Pearson PDF. The Aptis for business page timed out.</li><li>"Appears in results", not "ranks #N".</li></ul></div>
+    <h3>Findings: 6 provider pages</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider page</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>CTA</th><th>FAQ</th></tr></thead><tbody><tr><td><b>Canditech</b> client-facing test</td><td>English - Vocabulary and Grammar for Client-facing Roles Test</td><td>~800 · 10</td><td>PhD psychometrician, G2/Capterra, ISO 27001, unnamed ROI %</td><td>Book a demo · Free trial</td><td>8 Qs</td></tr><tr><td><b>iMocha</b> AI-EnglishPro</td><td>AI-Powered English Communication Skills Evaluation</td><td>~1,000 · 9</td><td>4 logos, analyst awards, SOC 2 / ISO, validity PDF</td><td>Book a demo</td><td>None</td></tr><tr><td><b>Mercer Mettl</b> corporate communications</td><td>Corporate communication assessment to hire the most competent candidates</td><td>~600 · 6</td><td>"6,000 companies", ISO badges, sample report</td><td>Start using this test</td><td>4 Qs</td></tr><tr><td><b>Linguaskill Business</b></td><td>The fast and online certificated Business English exam</td><td>~320 · 3</td><td>"1,400 universities and businesses", 9 logos, ALTE/BSI</td><td>Register your interest</td><td>None</td></tr><tr><td><b>Edstellar</b> (shared)</td><td>English Proficiency Assessment Services</td><td>~3,000 · 10</td><td>Scale numbers, ISO, logos</td><td>Book a consultation</td><td>11 Qs</td></tr><tr><td><b>Versant by Pearson</b> (shared)</td><td>Versant by Pearson</td><td>~450 · 2</td><td>Logos, testimonials, Credly badges</td><td>Speak to an expert</td><td>None</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>What they share</h4><ul><li>Hiring framing: every page except Linguaskill speaks to candidates, not existing staff</li><li>CEFR on all; certificates only on Linguaskill and Versant</li><li>No page shows real task examples</li><li>Proctoring mentioned in passing or not at all</li></ul></div><div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>Readiness of existing staff</b> before client work (nobody frames it this way)</li><li><b>Real task examples</b> from Professional English (Speaking Situations, Email Writing)</li><li><b>Proctoring explained</b>, with people reviewing every flag</li><li><b>Certificate anyone can check</b> (code, QR, validity)</li><li><b>Accent not scored</b>: a common worry for client-facing staff</li></ul></div></div>
+    <div class="note"><b>Not copied:</b> ROI percentages, analyst badges, "6,000 companies" style claims.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> 900–1,200 words on the Q5 template, plus a certificate-check section (the gap) and a list of real Professional English tasks.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.canditech.io/test-library/english-vocabulary-and-grammar-for-client-facing-roles-test/">Canditech</a> · <a href="https://www.imocha.io/products/englishpro-business-english-assessment">iMocha</a> · <a href="https://mettl.com/en/test/corporate-communications-assessment/">Mettl</a> · <a href="https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-about-the-exam/linguaskill-business/">Linguaskill Business</a></li><li><a href="https://www.edstellar.com/talent-assessment-services/english-proficiency-assessment">Edstellar</a> · <a href="https://www.pearson.com/english/versant/corporate.html">Versant corporate</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead><tbody><tr><td>Title (57)</td><td>Client-Facing English Skills Assessment for Staff | Spica</td><td>Primary (start)</td></tr><tr><td>Meta (155)</td><td>A client-facing English skills assessment for your staff. Test emails, calls and meetings with Professional English, then certify who is ready for clients.</td><td>Primary</td></tr><tr><td>URL</td><td><code>/use-cases/client-facing-readiness</code></td><td>Partial primary</td></tr><tr><td>Schema</td><td>Organization · BreadcrumbList · Service · HowTo · FAQPage</td><td>Primary as Service name</td></tr></tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords · where used</th></tr></thead><tbody><tr><td>1</td><td>Hero + 51-word answer block</td><td><b>H1: Client-facing English skills assessment for your teams</b></td><td><b>Primary</b>: H1, first 100 words</td></tr><tr><td>2</td><td>Problem</td><td>H2: Why is client-ready English so hard to judge?</td><td>English communication assessment (lead)</td></tr><tr><td>3</td><td>How it works (3 steps, HowTo)</td><td>H2: How does a client-facing English skills assessment work?</td><td><b>Primary in H2</b></td></tr><tr><td>4</td><td>Which test (table) + H3 Professional English tasks</td><td>H2: Which English test for client-facing roles?</td><td>English test for client-facing roles (H2)</td></tr><tr><td>5</td><td>Sample report</td><td>H2: What does the readiness report show?</td><td>CEFR, 10–90</td></tr><tr><td>6</td><td>Certificate check (gap)</td><td>H2: How do clients check the certificate?</td><td>business English certification for employees (lead)</td></tr><tr><td>7</td><td>Results / case study (illustration + placeholders) + sibling links</td><td>H2: What does readiness checking look like in practice?</td><td>Link text only: training needs analysis, English training programs</td></tr><tr><td>8</td><td>FAQ (6, FAQPage)</td><td>H2: Questions managers ask</td><td>—</td></tr><tr><td>9</td><td>Final CTA</td><td>H2: Know who is ready for client work</td><td>—</td></tr></tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good">9 sections; primary in title, meta, H1, first 100 words and one H2. Hiring keywords are not used.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Findings: check results</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease</td><td>≥ 60; no section &lt; 50</td><td><b>72.7</b> · lowest section 65.6 (Know who is ready for client work)</td></tr><tr><td>Average sentence</td><td>≤ 18 words</td><td><b>9.9</b> · none over 25 words</td></tr><tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.13 %</b> (3 uses in 1,066 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3 each</td><td>English test for client-facing roles 1 · business English certification for employees 1 · English communication assessment 1</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>57 / 155</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fixes after the first run</h4><ul><li>Hero section Flesch was 58.4; the answer block now says "work with clients in English" and "one proctored test", giving 67.8</li></ul></div><div class="card"><h4>AEO / GEO: done</h4><ul><li>51-word answer block; question H2s with direct answers</li><li>Citable facts: test times, proctoring checks, 12-month certificate, 30-day retake, accent not scored</li><li>Table + lists; FAQPage, Service, HowTo, BreadcrumbList, Organization</li><li>Entity clarity: certificate is Spica's own, not a visa certificate</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good">Copy final: <code>content.md</code>. All facts from the codebase; examples are labeled "Example"; the case study is a placeholder.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.client-facing-readiness/use-cases.client-facing-readiness.html</code>, standalone</li>
+      <li>Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega menu, mobile menu, footer, sticky CTA, theme switch). Sign in → <code>https://spica.edstellar.com/app/login</code>. Draft banner removed.</li>
+      <li>Breadcrumbs below the header (Home › Use cases › Client-facing readiness) with BreadcrumbList JSON-LD</li>
+      <li>Dark hero (home streak background and pause button) with a decorative example report; report card, steps, table, FAQ and CTA band from <code>spica-components.html</code></li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>content_check.py</td><td>Flesch 72.7 · density 1.13% · placement All OK · 57 / 155</td></tr><tr><td>HTML parse</td><td>No unclosed or mismatched tags · one H1 · no duplicate IDs</td></tr><tr><td>JSON-LD</td><td>5 blocks (Organization, BreadcrumbList, Service, HowTo, FAQPage), all valid JSON</td></tr><tr><td>Links</td><td>Only site URLs from the Q5 hierarchy</td></tr><tr><td>Browser</td><td>Not run: starting the local server on port 8805 was blocked by the permission system, and Playwright blocks file:// URLs. Static checks only (see batch log).</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>[Case study — needs client approval] and [Customer quote — needs approval]</li><li>Replace the illustrative example with a real case when approved</li><li>Header mega menu (copied from home) doesn't list Client-facing readiness yet</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

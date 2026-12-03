@@ -1,0 +1,30 @@
+Page: content/why-spica/why-spica.html
+Title (56 chars): Why Choose Spica? Trust Center for English Tests | Spica
+Meta  (150 chars): Why choose Spica? See how Spica by Edstellar scores English tests with AI, keeps people in charge of decisions, proctors tests and protects your data.
+H1 x1: ['Why choose Spica for English testing?']
+
+Words 1029 (main content) · prose 751 words in 78 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 74.9 (fairly easy)
+
+By section:
+    76.7  fairly easy         94 w  (before first H2)
+    79.9  fairly easy        139 w  Why choose Spica? Five reasons you can check
+    88.3  easy                83 w  What does each Trust Center page answer?
+    73.9  fairly easy        105 w  What makes a Spica result a trusted English test result?
+    74.5  fairly easy         84 w  What Spica is, and what it is not
+    62.6  plain English      109 w  What do IT, legal and HR teams get?
+    69.7  plain English      117 w  Questions people ask
+    74.0  fairly easy         20 w  See why teams choose Spica
+
+Primary: "why choose Spica"  count 4  density 1.17%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.29%  Spica English test
+    2x   0.58%  Spica by Edstellar
+    1x   0.29%  trusted English test
+    1x   0.39%  English test for employers

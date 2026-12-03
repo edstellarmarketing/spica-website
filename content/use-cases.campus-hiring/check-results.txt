@@ -1,0 +1,33 @@
+Page: content/use-cases.campus-hiring/use-cases.campus-hiring.html
+Title (57 chars): English Test for Campus Hiring and Graduate Roles | Spica
+Meta  (148 chars): Use an English test for campus hiring: invite a graduate batch online, test all four skills in 30–50 minutes and compare colleges on one CEFR scale.
+H1 x1: ['English test for campus hiring: check graduates before you make offers']
+
+Words 1046 (main content) · prose 678 words in 70 sentences · avg 9.7 words/sentence
+Flesch Reading Ease (prose): 74.5 (fairly easy)
+
+By section:
+    73.3  fairly easy         67 w  (before first H2)
+    78.0  fairly easy         80 w  Why test English in campus hiring?
+    64.3  plain English       54 w  How does it work in a campus drive?
+    74.0  fairly easy         46 w  Which English test for campus hiring fits each role?
+    83.3  easy                54 w  What does each graduate report show?
+    74.7  fairly easy         48 w  Does the graduate already have a Spica certificate?
+    67.2  plain English       70 w  What do students need on test day?
+    74.1  fairly easy         27 w  How do you plan English testing for a campus drive?
+    76.5  fairly easy         57 w  Results from campus drives
+    73.7  fairly easy        155 w  Questions campus recruiters ask
+    78.2  fairly easy         20 w  Hire graduates whose English is ready
+
+Primary: "English test for campus hiring"  count 3  density 1.43%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.48%  English test for campus recruitment
+    1x   0.19%  graduate hiring
+    2x   0.38%  campus drive
+    2x   0.38%  placement office

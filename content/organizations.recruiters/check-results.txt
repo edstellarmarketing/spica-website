@@ -1,0 +1,31 @@
+Page: content/organizations.recruiters/organizations.recruiters.html
+Title (57 chars): English Test for Recruiters and Staffing Agencies | Spica
+Meta  (149 chars): An English test for recruiters and staffing agencies: send a proctored test before the interview, set a minimum CEFR level and share reports by link.
+H1 x1: ['English test for recruiters and staffing agencies']
+
+Words 1006 (main content) · prose 674 words in 77 sentences · avg 8.8 words/sentence
+Flesch Reading Ease (prose): 71.4 (fairly easy)
+
+By section:
+    63.4  plain English      105 w  (before first H2)
+    70.8  fairly easy         77 w  Why test English before the interview?
+    75.5  fairly easy         63 w  How does the English test for recruiters and staffing agencies work?
+    80.8  easy                15 w  What can recruiters do with Spica?
+    78.8  fairly easy         41 w  Which test should candidates take?
+    65.1  plain English       75 w  What is in a candidate report?
+    68.1  plain English       63 w  How does Spica stop cheating?
+    79.2  fairly easy         83 w  How do credits work?
+    71.2  fairly easy        133 w  Questions recruiters ask
+    72.9  fairly easy         19 w  Interview only candidates whose English fits
+
+Primary: "English test for recruiters and staffing agencies"  count 2  density 1.39%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.3%  candidate English screening
+    1x    0.4%  English test for hiring
+    1x    0.5%  English proficiency test for recruiters

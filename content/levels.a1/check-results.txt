@@ -1,0 +1,31 @@
+Page: content/levels.a1/levels.a1.html
+Title (50 chars): A1 English Level (Beginner): What It Means | Spica
+Meta  (144 chars): What the A1 English level means: what a beginner can say, hear, read and write, A1 tasks at work, A1 vs A2, and A1 on IELTS, TOEFL and Duolingo.
+H1 x1: ['A1 English level: what a beginner can do']
+
+Words 1122 (main content) · prose 750 words in 75 sentences · avg 10.0 words/sentence
+Flesch Reading Ease (prose): 78.8 (fairly easy)
+
+By section:
+    80.4  easy                65 w  (before first H2)
+    94.1  very easy           62 w  What is the A1 English level?
+    70.8  fairly easy         80 w  What can you do at A1 level?
+    83.3  easy                83 w  What does A1 English look like at work?
+    64.2  plain English      127 w  A1 vs A2: what changes at the next level?
+    80.2  easy               105 w  What is A1 in IELTS, TOEFL and Duolingo terms?
+    87.1  easy                46 w  How do you move from A1 to A2?
+    80.1  easy               162 w  Questions people ask
+    90.1  very easy           20 w  Start at A1 and move up
+
+Primary: "A1 English level"  count 3  density 0.8%
+  OK title
+  OK meta_description
+  OK h1
+  -- first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.27%  A1 beginner English
+    1x   0.45%  what is A1 level English
+    1x   0.27%  A1 vs A2
+    1x   0.27%  A1 level test

@@ -1,0 +1,32 @@
+Page: content/use-cases.high-volume-hiring/use-cases.high-volume-hiring.html
+Title (57 chars): High-Volume English Screening for Hiring at Scale | Spica
+Meta  (140 chars): High-volume English screening with Spica: invite 200 applicants at a time, test spoken English in 20–35 minutes and shortlist by CEFR level.
+H1 x1: ['High-volume English screening for voice and support roles']
+
+Words 974 (main content) · prose 681 words in 72 sentences · avg 9.5 words/sentence
+Flesch Reading Ease (prose): 71.3 (fairly easy)
+
+By section:
+    61.9  plain English       63 w  (before first H2)
+    68.6  plain English       78 w  Why is English screening hard at volume?
+    68.8  plain English       68 w  How does high-volume English screening work?
+    74.4  fairly easy         84 w  Which test works best for volume hiring?
+    72.4  fairly easy         46 w  What does each applicant report show?
+    77.6  fairly easy         55 w  How do you keep screening costs under control?
+    73.2  fairly easy        100 w  Is screening at scale fair to applicants?
+    71.8  fairly easy         24 w  Results from hiring teams at scale
+    70.5  fairly easy        143 w  Questions about screening at volume
+    78.2  fairly easy         20 w  Screen every applicant the same way
+
+Primary: "high-volume English screening"  count 3  density 0.92%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.51%  English assessment for high-volume hiring
+    1x   0.31%  spoken English screening
+    2x   0.41%  volume hiring
+    1x   0.41%  screen candidates at scale

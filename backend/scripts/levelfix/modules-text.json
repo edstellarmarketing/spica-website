@@ -1,0 +1,963 @@
+[
+ {
+  "replaces": "6e75c19b-2b20-4dda-95f5-a195dd141ae7",
+  "content": {
+   "prompt": "What do you enjoy most about the place where you live, and what would you change?"
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "898d94b5-78ba-4500-8510-12301f6cbc1b",
+  "content": {
+   "passage": "Engineers had warned for years that the bridge needed repairs, but the council kept postponing the work to save money. When a large crack appeared last spring, the bridge had to be closed for six months, and the final bill was three times the original estimate."
+  },
+  "answer_set": {
+   "key_points": [
+    "engineers had warned for years that repairs were needed",
+    "the council postponed the work to save money",
+    "a crack appeared and the bridge closed for six months",
+    "the final cost was three times the original estimate"
+   ]
+  }
+ },
+ {
+  "replaces": "fb498bbd-2e1e-4659-a148-da0e0dd09aa8",
+  "content": {
+   "text": "I've started switching off my phone so that I can concentrate better."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "04dda7c6-9d66-41dc-88dc-3cb52b78e6e3",
+  "content": {
+   "text": "If you get lost on the way, give me a call and I'll come and find you."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "1dea2a84-b714-42a8-a7ed-1956085ff913",
+  "content": {
+   "text": "Applications received after the closing date will not normally be considered."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "6465a1b1-80d9-4392-afe4-0cef26acc788",
+  "content": {
+   "text": "If we'd set off ten minutes earlier, we wouldn't have missed the ferry."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "31cbb52f-36b2-428e-9865-aa8d92f36339",
+  "content": {
+   "text": "The minister's explanation was greeted with a mixture of incredulity and thinly veiled contempt."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "0252e87b-2a26-48fe-9960-cc8de3a4ddaa",
+  "content": {
+   "text": "Only grudgingly did the committee concede that its forecasts had been wildly optimistic."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "5b329b19-0a61-43a3-9044-83fd1389b3c6",
+  "content": {
+   "text": "Her apparent nonchalance belied the meticulous preparation behind every performance."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "5a43cff5-040d-4284-b7a3-c76c9ae46990",
+  "content": {
+   "text": "The board's assurances did little to assuage the misgivings of long-serving staff."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "406fad38-4a35-429c-9858-a8e1ffcc7b34",
+  "content": {
+   "text": "A painstaking forensic audit eventually brought the irregularities to light."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "c459576d-c1ec-4fce-ab7a-04bb2cc02ae0",
+  "content": {
+   "text": "His explanation, though superficially plausible, was shot through with inconsistencies."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "48708021-abe5-4698-9995-d87bca4f2322",
+  "content": {
+   "text": "The significance of the discovery was initially lost on all but a handful of specialists."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "fc2b8dbd-ca5b-4fc1-8150-9a3ac8d90441",
+  "content": {
+   "text": "Despite the board's unctuous reassurances, the staff remained deeply sceptical."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "d1e26cd4-8bd6-48e8-a84b-2abeaf790b6a",
+  "content": {
+   "text": "Having staked her reputation on the forecast, she was loath to concede that it had been flawed."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "67c47d5d-130c-4f49-ad66-2d7e1c01cb99",
+  "content": {
+   "text": "The spokesperson's studied reticence only fuelled further speculation."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "36033b87-1e3c-4092-b970-8af39f731d77",
+  "content": {
+   "text": "Concessions were wrung from the negotiators only after weeks of acrimonious wrangling."
+  },
+  "answer_set": {}
+ },
+ {
+  "replaces": "a6a7d090-b3c7-415f-a830-928306175ae5",
+  "content": {
+   "text": "Customers who bring their own reusable cup get a twenty percent discount on any hot drink.",
+   "question": "What do you need to bring to get the discount?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "a reusable cup",
+    "your own reusable cup",
+    "their own reusable cup",
+    "your own cup",
+    "a cup",
+    "own cup"
+   ]
+  }
+ },
+ {
+  "replaces": "9e92b4bb-53f8-4799-9c4a-a79a3d8bbde3",
+  "content": {
+   "text": "The hotel minibus leaves for the city centre every forty-five minutes, starting at seven in the morning.",
+   "question": "When does the first minibus leave?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "at seven in the morning",
+    "at seven",
+    "seven",
+    "7 am",
+    "seven o'clock",
+    "at 7"
+   ]
+  }
+ },
+ {
+  "replaces": "ebb241bb-3f0d-411e-b5e9-761bacd86e7c",
+  "content": {
+   "text": "Economists predict that interest rates will stay at their current level until the spring, before falling gradually over the following year.",
+   "question": "What do economists expect to happen after the spring?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "interest rates will fall gradually",
+    "rates will fall gradually",
+    "they will fall gradually",
+    "interest rates will gradually fall",
+    "rates will gradually fall",
+    "they will gradually fall"
+   ]
+  }
+ },
+ {
+  "replaces": "0a5c05d1-6aa7-41bc-a832-24ac084c272b",
+  "content": {
+   "text": "Memo: Invoices from contractors that do not quote a valid purchase order number will be returned unpaid.",
+   "question": "What will happen to invoices without a valid purchase order number?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "they will be returned unpaid",
+    "returned unpaid",
+    "they will be sent back unpaid",
+    "they won't be paid",
+    "they will not be paid",
+    "sent back unpaid"
+   ]
+  }
+ },
+ {
+  "replaces": "cf46e41a-9afa-4fef-92c6-14f69cb38604",
+  "content": {
+   "text": "Memo: Because of the office move, all staff will receive new security passes, and the old ones will stop working on 1 March.",
+   "question": "What will happen to the old passes on 1 March?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "they will stop working",
+    "stop working",
+    "they will no longer work",
+    "they won't work",
+    "they will not work"
+   ]
+  }
+ },
+ {
+  "replaces": "fe55608f-4586-4bda-860e-65e0cd7d22a5",
+  "content": {
+   "text": "Memo: The compliance review, originally planned for six weeks, has been extended by a fortnight because several departments submitted their documents late.",
+   "question": "Why has the review been extended?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "because several departments submitted their documents late",
+    "several departments submitted their documents late",
+    "departments submitted documents late",
+    "documents were submitted late",
+    "because documents were late"
+   ]
+  }
+ },
+ {
+  "replaces": "58c36292-f37e-4bce-8990-44005621b7e3",
+  "content": {
+   "text": "Memo: To minimise disruption, the data migration will take place over three weekends rather than in a single week.",
+   "question": "Why will the migration take place over three weekends?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to minimise disruption",
+    "to minimize disruption",
+    "to reduce disruption",
+    "to cause less disruption",
+    "to avoid disruption"
+   ]
+  }
+ },
+ {
+  "replaces": "526da1fb-f127-43d0-b72b-9cf850c2fc04",
+  "content": {
+   "text": "The board will decide on the new office layout once the staff survey results have been analysed.",
+   "question": "What must happen before the board decides?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the survey results must be analysed",
+    "the survey results have to be analysed",
+    "the staff survey results need to be analysed",
+    "the results must be analysed",
+    "the survey results must be analyzed",
+    "the results need to be analysed"
+   ]
+  }
+ },
+ {
+  "replaces": "cd90aa4a-866d-49d5-9bfd-fe007295a731",
+  "content": {
+   "text": "Students who miss the deadline for medical reasons can apply for an extension, provided they submit a doctor's note within five days.",
+   "question": "What must students provide to get an extension?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "a doctor's note",
+    "a medical note",
+    "a note from a doctor",
+    "a note from their doctor"
+   ]
+  }
+ },
+ {
+  "replaces": "6a297778-c4e0-48da-a8ed-e0515998e70e",
+  "content": {
+   "text": "Internal notice: Although several senior managers had voiced reservations about the restructuring, the board pressed ahead with it, citing the need to cut costs.",
+   "question": "Why did the board go ahead with the restructuring?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to cut costs",
+    "because it needed to cut costs",
+    "the need to cut costs",
+    "to save money",
+    "because of the need to cut costs"
+   ]
+  }
+ },
+ {
+  "replaces": "98f2fd32-82eb-4585-a14c-4c946f28444b",
+  "content": {
+   "text": "Commentary: The admission was wrung from the company not by any internal soul-searching but by mounting pressure from regulators and investors.",
+   "question": "What forced the company to admit the problem?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pressure from regulators and investors",
+    "mounting pressure from regulators and investors",
+    "external pressure",
+    "regulators and investors",
+    "pressure from outside"
+   ]
+  }
+ },
+ {
+  "replaces": "db2b583e-8ffc-456e-8e59-06ca3c89aaf9",
+  "content": {
+   "text": "Commentary: The much-trumpeted recovery has, on closer inspection, been confined largely to a handful of affluent regions.",
+   "question": "Where has the recovery mostly happened?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "in a handful of affluent regions",
+    "a handful of affluent regions",
+    "a few wealthy regions",
+    "affluent regions",
+    "a few rich regions",
+    "in a few rich regions"
+   ]
+  }
+ },
+ {
+  "replaces": "b1164d94-ce09-42f0-af15-356cc522f743",
+  "content": {
+   "text": "Commentary: The dissenting judges raised objections that the majority judgment conspicuously sidestepped.",
+   "question": "How did the majority judgment deal with the dissenting judges' objections?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "it avoided them",
+    "it sidestepped them",
+    "it did not address them",
+    "it ignored them",
+    "sidestepped them",
+    "avoided them",
+    "it didn't address them"
+   ]
+  }
+ },
+ {
+  "replaces": "895fdb1d-fdf2-43be-82ea-28a39b2565a9",
+  "content": {
+   "text": "So deeply ingrained is the habit of driving to work that even free public transport has barely made a dent in car use.",
+   "question": "What effect has free public transport had on car use?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "very little",
+    "almost none",
+    "barely any",
+    "hardly any",
+    "little effect",
+    "very little effect",
+    "almost no effect"
+   ]
+  }
+ },
+ {
+  "replaces": "7ad2ff01-5731-4210-9fe7-5f736b26c76c",
+  "content": {
+   "text": "Inundated by an unprecedented deluge of requests, the ticketing system buckled within minutes of opening.",
+   "question": "What caused the ticketing system to fail?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "an unprecedented number of requests",
+    "a deluge of requests",
+    "too many requests",
+    "huge demand",
+    "too much demand",
+    "a huge number of requests"
+   ]
+  }
+ },
+ {
+  "replaces": "871a3f4c-0c96-450e-abf8-d2fea2bf8385",
+  "content": {
+   "text": "Eclectic to a fault, this year's line-up lacked the cohesion that had distinguished previous festivals.",
+   "question": "What was missing from this year's line-up?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "cohesion",
+    "coherence",
+    "a sense of cohesion",
+    "unity"
+   ]
+  }
+ },
+ {
+  "replaces": "d9c058bd-f27b-4d8b-b9c2-96698cdb3a44",
+  "content": {
+   "sentence": "My sister ___ (work) in a hospital since last year.",
+   "hint_word": "work",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "has worked",
+    "has been working",
+    "'s worked"
+   ]
+  }
+ },
+ {
+  "replaces": "67a3dc5a-b8bd-488d-9389-2ba5396b2b6c",
+  "content": {
+   "sentence": "The more I practise, the ___ I get.",
+   "hint_word": "good"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "better"
+   ]
+  }
+ },
+ {
+  "replaces": "ee340b07-f024-429d-8814-b1dd17429f5d",
+  "content": {
+   "sentence": "If I ___ (have) a car, I would drive to work.",
+   "hint_word": "have"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had"
+   ]
+  }
+ },
+ {
+  "replaces": "b75ee354-8bfc-4807-b980-7e8c88849e71",
+  "content": {
+   "sentence": "I'm looking forward ___ (see) you next week.",
+   "hint_word": "see",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to seeing"
+   ]
+  }
+ },
+ {
+  "replaces": "2ffb38d3-57cf-4145-abe4-f4d92fbb7456",
+  "content": {
+   "sentence": "That's the restaurant ___ we had our first date.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "where",
+    "in which"
+   ]
+  }
+ },
+ {
+  "replaces": "9212d652-650d-423a-a8ee-020b1dae1478",
+  "content": {
+   "sentence": "Hardly anyone came to the meeting, ___ was disappointing.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "which"
+   ]
+  }
+ },
+ {
+  "replaces": "4753a191-ca0c-49fb-bd78-3fd7e40efe7a",
+  "content": {
+   "sentence": "The car ___ (repair) by the time we came back.",
+   "hint_word": "repair",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had been repaired"
+   ]
+  }
+ },
+ {
+  "replaces": "1984356d-188f-43a2-987c-e95130f7a1c9",
+  "content": {
+   "sentence": "She suggested ___ (take) a taxi instead of the bus.",
+   "hint_word": "take"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "taking"
+   ]
+  }
+ },
+ {
+  "replaces": "3925be13-0032-4c51-bec5-41ddf5d6580c",
+  "content": {
+   "sentence": "The meeting ___ (put off) until next week because the director is ill.",
+   "hint_word": "put off",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "has been put off"
+   ]
+  }
+ },
+ {
+  "replaces": "7f1f9de5-b2e2-4b3e-aa36-dd1ee931651e",
+  "content": {
+   "sentence": "The new bridge will cut journey times ___ half.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "by"
+   ]
+  }
+ },
+ {
+  "replaces": "9ba263f4-949b-4633-b283-6a988bec8834",
+  "content": {
+   "sentence": "The new software is designed to free ___ staff time for more important tasks.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "up"
+   ]
+  }
+ },
+ {
+  "replaces": "9193ccc6-be17-4eae-ae4a-a8b292fe38ea",
+  "content": {
+   "sentence": "It was ___ an interesting talk that nobody wanted it to end.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "such"
+   ]
+  }
+ },
+ {
+  "replaces": "1fbfec06-c833-49ac-a913-8251c4ade2c6",
+  "content": {
+   "sentence": "___ we finish the draft by Friday, we'll miss the deadline.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "Unless"
+   ]
+  }
+ },
+ {
+  "replaces": "342b628c-0f0d-49f4-a56a-a5a8b9616a74",
+  "content": {
+   "sentence": "Her promotion came as no surprise; she had seemed ___ for success from her first day.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "destined"
+   ]
+  }
+ },
+ {
+  "replaces": "85f5a9ac-b660-4df6-ae3a-1ec87d949a0d",
+  "content": {
+   "sentence": "She has a natural ___ for languages and learnt Portuguese in a year.",
+   "hint_word": "apt"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "aptitude"
+   ]
+  }
+ },
+ {
+  "replaces": "4f08c803-b34a-47d4-8e1d-b0c01c3c2407",
+  "content": {
+   "sentence": "She ___ (might/win) the award had she entered on time.",
+   "hint_word": "might/win",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "might have won"
+   ]
+  }
+ },
+ {
+  "replaces": "1f5966bc-3448-4342-aff8-27056e433330",
+  "content": {
+   "sentence": "She found it hard to cope with the ___ workload in her first semester.",
+   "hint_word": "relent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "relentless"
+   ]
+  }
+ },
+ {
+  "replaces": "a6c25a25-3d77-4492-8e24-357f21983d38",
+  "content": {
+   "sentence": "Singing in the choir gave her a much-needed ___ from the pressures of work.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "respite",
+    "break"
+   ]
+  }
+ },
+ {
+  "replaces": "036d2084-1983-4d6e-8fc3-df42ef6ac486",
+  "content": {
+   "sentence": "The board voted to ___ the plan in favour of a cheaper alternative.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "shelve",
+    "scrap",
+    "ditch",
+    "abandon"
+   ]
+  }
+ },
+ {
+  "replaces": "20deb4fb-9a13-4d15-a9ef-2ee5c6ae9317",
+  "content": {
+   "sentence": "By the time the inspectors arrived, the faulty wiring ___ (replace).",
+   "hint_word": "replace",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had been replaced"
+   ]
+  }
+ },
+ {
+  "replaces": "8746db62-a787-4ed3-a82d-9c48786ec499",
+  "content": {
+   "sentence": "The city's infrastructure has suffered from decades of ___.",
+   "hint_word": "invest"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "underinvestment"
+   ]
+  }
+ },
+ {
+  "replaces": "f1f126d5-66ad-47be-8651-488692b07473",
+  "content": {
+   "sentence": "The committee will ___ the proposal carefully before reaching a verdict.",
+   "hint_word": "scrutiny"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "scrutinise",
+    "scrutinize"
+   ]
+  }
+ },
+ {
+  "replaces": "db19f129-6017-4af0-99d6-9e4c10cd26fb",
+  "content": {
+   "sentence": "The final decision will ___ on the outcome of the consultation.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "hinge",
+    "depend"
+   ]
+  }
+ },
+ {
+  "replaces": "a967a518-f12b-4102-b490-9fd0b2cd60d3",
+  "content": {
+   "sentence": "The vacancy attracted an ___ number of applications.",
+   "hint_word": "precedent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unprecedented"
+   ]
+  }
+ },
+ {
+  "replaces": "05d651da-f2ac-4f35-9277-d93520d8a04e",
+  "content": {
+   "sentence": "The decision was largely ___ by financial considerations.",
+   "hint_word": "dictation"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "dictated"
+   ]
+  }
+ },
+ {
+  "replaces": "6dd9839c-900c-42ea-8563-a144824a58ea",
+  "content": {
+   "sentence": "The new pricing strategy has given us the ___ over our competitors.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "edge",
+    "upper hand"
+   ]
+  }
+ },
+ {
+  "replaces": "e4bf67e6-a3e8-4087-990f-db286a889824",
+  "content": {
+   "sentence": "The ruling sets a ___ for future cases of a similar nature.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "precedent"
+   ]
+  }
+ },
+ {
+  "replaces": "a308c4b1-8953-4623-bb3b-8fc976ebf375",
+  "content": {
+   "sentence": "Demand for tickets has ___ supply for the third year running.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "outstripped",
+    "exceeded",
+    "outpaced"
+   ]
+  }
+ },
+ {
+  "replaces": "ad04236e-83f5-48d5-a81f-a50b5dfbb888",
+  "content": {
+   "sentence": "The position is believed ___ (fill) internally.",
+   "hint_word": "fill",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to have been filled"
+   ]
+  }
+ },
+ {
+  "replaces": "962cc875-1676-4b94-bf89-0493ae5ecaa8",
+  "content": {
+   "sentence": "Quality must not be ___ for the sake of speed.",
+   "hint_word": "sacrificial"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "sacrificed"
+   ]
+  }
+ },
+ {
+  "replaces": "01d56eab-1892-434a-852c-059ae88fb68e",
+  "content": {
+   "sentence": "All complaints are dealt with in the ___ confidence.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "strictest"
+   ]
+  }
+ },
+ {
+  "replaces": "cd81f7c8-b2f8-4db8-a1a1-ec93056d3c44",
+  "content": {
+   "sentence": "Clear communication can help ___ misunderstandings in multicultural teams.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "obviate",
+    "forestall",
+    "avert",
+    "prevent"
+   ]
+  }
+ },
+ {
+  "replaces": "ed733bc6-5557-46de-b12d-0d5155ac3aa1",
+  "content": {
+   "sentence": "His remarks, though ___, offended several members of the audience.",
+   "hint_word": "jest"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "jocular"
+   ]
+  }
+ },
+ {
+  "replaces": "643ca7ce-2212-4f98-b36d-e4a8e4b1a478",
+  "content": {
+   "sentence": "Nothing could have prepared the board for the ___ of the backlash.",
+   "hint_word": "virulent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "virulence"
+   ]
+  }
+ },
+ {
+  "replaces": "9e64170b-3b80-4efd-90de-3ab51e483779",
+  "content": {
+   "sentence": "The practice had become so deeply ___ that even regulators hesitated to intervene.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "entrenched",
+    "ingrained"
+   ]
+  }
+ },
+ {
+  "replaces": "b781db9e-8ddf-4a93-b285-d0961f48a1c2",
+  "content": {
+   "sentence": "The best teachers know how to ___ curiosity in students of all ages.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "kindle",
+    "foster",
+    "nurture",
+    "stimulate"
+   ]
+  }
+ },
+ {
+  "replaces": "3d88e41a-e38c-4e32-ac4a-dc46a6b097db",
+  "content": {
+   "sentence": "The sheer ___ of the storm took even seasoned forecasters by surprise.",
+   "hint_word": "ferocious"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ferocity"
+   ]
+  }
+ },
+ {
+  "replaces": "4c4d2061-f9ae-4373-9f64-806d3c640339",
+  "content": {
+   "sentence": "The gallery's ___ design allows each artwork to stand on its own.",
+   "hint_word": "pare"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pared-back",
+    "pared back",
+    "spare"
+   ]
+  }
+ },
+ {
+  "replaces": "aa5fee15-5b8f-4e26-988c-df0844727f24",
+  "content": {
+   "sentence": "The manuscript ___ in an archive for over a century before it was rediscovered.",
+   "hint_word": "languish"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "languished"
+   ]
+  }
+ },
+ {
+  "replaces": "2037a06a-745e-428c-8cab-1ac40c2e1c7f",
+  "content": {
+   "sentence": "The collection is admired for its ___, ranging from medieval armour to modern video art.",
+   "hint_word": "eclectic"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "eclecticism"
+   ]
+  }
+ },
+ {
+  "replaces": "054c0b43-c8a7-4697-b34a-1d91f9f753a9",
+  "content": {
+   "sentence": "The new findings threaten to ___ much of what we thought we knew.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "upend",
+    "overturn",
+    "undermine"
+   ]
+  }
+ },
+ {
+  "replaces": "edca5707-84cd-45c7-beee-3c84246d2549",
+  "content": {
+   "sentence": "The policy's supposed neutrality proved to be largely ___.",
+   "hint_word": "illusion"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "illusory"
+   ]
+  }
+ },
+ {
+  "replaces": "ba264d08-426f-4baa-b346-1724f95eecc8",
+  "content": {
+   "sentence": "The reforms, introduced ___, failed to address the root causes of the problem.",
+   "hint_word": "piece"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "piecemeal"
+   ]
+  }
+ },
+ {
+  "replaces": "7ff04516-67c3-4f6f-b2ea-ee8d538ee731",
+  "content": {
+   "sentence": "The ruling was ___ narrow, yet its consequences proved far-reaching.",
+   "hint_word": "ostensible"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ostensibly"
+   ]
+  }
+ },
+ {
+  "replaces": "686294a4-6fca-40f1-a100-7c7150aa8a69",
+  "content": {
+   "sentence": "After months of ___ negotiations, the merger never went ahead.",
+   "hint_word": "protract"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "protracted"
+   ]
+  }
+ }
+]

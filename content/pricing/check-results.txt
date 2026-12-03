@@ -1,0 +1,32 @@
+Page: content/pricing/pricing.html
+Title (52 chars): English Test Pricing for Individuals & Teams | Spica
+Meta  (149 chars): Spica English test pricing: a free level test, single tests, monthly Full access, learner licenses and hiring credits, plus a 30-day pilot for teams.
+H1 x1: ['English test pricing for people, teams and hiring']
+
+Words 1372 (main content) · prose 987 words in 120 sentences · avg 8.2 words/sentence
+Flesch Reading Ease (prose): 79.9 (fairly easy)
+
+By section:
+    72.8  fairly easy         85 w  (before first H2)
+    85.8  easy               115 w  How does Spica English test pricing work?
+    80.6  easy                77 w  Which plan is right for you?
+    81.7  easy               239 w  Plans for individuals
+    66.4  plain English      142 w  Learner licenses for training teams
+    81.3  easy                83 w  Pay-per-test credits for hiring
+    81.3  easy                57 w  Can we try Spica before we buy?
+    84.3  easy               167 w  Billing questions
+    95.6  very easy           22 w  Start free, or get a quote for your team
+
+Primary: "English test pricing"  count 3  density 0.66%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.22%  English test price
+    2x   0.44%  English certificate cost
+    1x   0.22%  English assessment pricing
+    1x   0.15%  pay-per-test credits
+    3x   0.44%  30-day pilot

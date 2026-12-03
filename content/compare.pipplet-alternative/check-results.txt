@@ -1,0 +1,30 @@
+Page: content/compare.pipplet-alternative/compare.pipplet-alternative.html
+Title (53 chars): Pipplet Alternative for English Tests at Work | Spica
+Meta  (148 chars): Pipplet said it would be phased out by December 20, 2025. See how Spica works as a Pipplet alternative, and how to switch. Facts checked 2 Dec 2026.
+H1 x1: ['A Pipplet alternative for English tests at work']
+
+Words 997 (main content) · prose 674 words in 87 sentences · avg 7.7 words/sentence
+Flesch Reading Ease (prose): 80.9 (easy)
+
+By section:
+    78.2  fairly easy         63 w  (before first H2)
+    80.8  easy                52 w  What happened to Pipplet?
+    75.9  fairly easy        183 w  Pipplet vs Spica at a glance
+    78.2  fairly easy         93 w  When is Spica a good Pipplet alternative?
+    66.7  plain English       39 w  When might you need something else?
+    90.2  very easy           65 w  How do you switch from Pipplet to Spica?
+    89.0  easy                59 w  Where do these facts come from?
+    86.5  easy               103 w  Questions about switching from Pipplet
+    83.7  easy                17 w  Move your English tests to Spica
+
+Primary: "Pipplet alternative"  count 5  density 1.0%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.2%  Pipplet replacement
+    1x    0.3%  Pipplet vs Spica
+    1x    0.2%  Pipplet shutdown

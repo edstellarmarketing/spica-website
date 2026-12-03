@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recruiters &amp; Staffing Page Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+.appr { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+.card p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Recruiters &amp; Staffing · batch 3 · 2 December 2026</div>
+  <h1>Recruiters &amp; Staffing: research &amp; content pipeline</h1>
+  <p class="lead">Six stages for <code>/organizations/recruiters</code>, run hands-free on 2 December 2026. The user pre-approved every stage decision. Each stage follows Scope → Sources → Findings → Analysis → Decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Recruiters &amp; Staffing: <code style="background:rgba(255,255,255,.15);color:inherit">/organizations/recruiters</code></h2></div>
+
+    <h3>Scope</h3>
+    <div class="card"><p>Batch 3 page 3: <b>/organizations/recruiters</b> (menu label "Recruiters &amp; Staffing").</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q3 (B2: talent acquisition lead, recruiter / staffing agency / RPO, hiring manager, candidate with no account), Q5 (keyword change: "pre-employment English test" moved to the use-case page; recruiters page targets "English test for recruiters and staffing agencies"), Q6 (pay-per-test credits; self-serve + demo)</li><li><code>solutions.ts</code> / <code>solutionExtras.ts</code> (recruiters), <code>tests.ts</code> (credits per test), <code>prices.ts</code> (credit bands)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th></tr></thead><tbody>
+      <tr><td><b>URL</b></td><td><code>/organizations/recruiters</code></td></tr>
+      <tr><td><b>Audience</b></td><td>B2 (Tier 1): in-house TA teams, staffing agencies and RPOs hiring for English-facing roles. Pains: wasted interviews, cheating on unproctored tests, slow results</td></tr>
+      <tr><td><b>Job</b></td><td>Show the pre-interview flow, the candidate report, integrity and credits</td></tr>
+      <tr><td><b>CTAs</b></td><td><b>Book a demo</b>; secondary "How credits work" and "See sample reports"</td></tr>
+      <tr><td><b>Use-case cards</b></td><td>Pre-employment screening · High-volume hiring · Campus hiring</td></tr>
+    </tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the Recruiters &amp; Staffing page for B2 buyers; CTA <b>Book a demo</b>.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the Recruiters page rank for?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Starting candidate (register, from the Q5 change): <b>English test for recruiters and staffing agencies</b>. Four standard US searches on 2 December 2026. No paid SEO tool: volume unknown. Search API results, not live Google positions.</li><li>Not eligible: "pre-employment English test" (use-case page), "high-volume English screening", "English test for campus hiring", "proctored English test online" (/security).</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody>
+      <tr><td><b>English test for recruiters and staffing agencies</b></td><td>Pearson blogs (many locales), Cambridge Linguaskill employers, Adaface</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact; no provider page targets it; volume probably very low</td></tr>
+      <tr><td>English proficiency test for recruiters / candidate screening</td><td>Pearson blogs, HackerEarth, TestGorilla, Testlify and Preply articles, Adaface, Mettl blog; Hyring's H1 "English Proficiency Test for Recruiters" (seen for home)</td><td><span class="tag">Medium</span></td><td>Secondary</td></tr>
+      <tr><td>English language test for staffing agencies (online proctored)</td><td>Tracktest, Versant, Talview, Prometric CELPIP, Criteria CLPT, TestGorilla blog</td><td><span class="tag">Medium</span></td><td>No page speaks to agencies directly: a gap</td></tr>
+      <tr><td>English test for hiring candidates before interview</td><td>Adaface, TestGorilla (blog + test library), Criteria CLPT, Preply guide</td><td><span class="tag">Medium</span></td><td>Secondary ("English test for hiring")</td></tr>
+    </tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why keep it</h4><ul><li>It was set on purpose in Q5 to avoid two pages competing for "pre-employment English test".</li><li>Uncontested: no provider page uses it; agencies are an unserved angle.</li></ul></div><div class="card"><h4>Risks</h4><ul><li>Long phrase (7 words): each use adds about 0.6% density, so only 2 exact uses fit (H1, one H2).</li><li>Volume likely very low; the page will earn traffic through secondaries. Check in Google Keyword Planner.</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary: "English test for recruiters and staffing agencies"</b> (unchanged).<br><b>Secondary:</b> candidate English screening · English test for hiring · English proficiency test for recruiters.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.pearson.com/languages/community/blogs/quality-hiring-with-english-proficiency-testing-7-24.html">Pearson blog</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a> · <a href="https://www.testgorilla.com/language-tests/english/">TestGorilla</a> · <a href="https://www.adaface.com/assessment-test/pre-employment-english-test-advanced-level">Adaface</a></li><li><a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://www.talview.com/en/language-testing">Talview</a> · <a href="https://www.prometric.com/language-proficiency/">Prometric</a> · <a href="https://criteriacorp.com/assess/skills/english-language-proficiency-test-clpt">Criteria CLPT</a></li><li>Articles (excluded): <a href="https://testlify.com/english-proficiency-test-helps-screen-candidates/">Testlify</a> · <a href="https://preply.com/en/blog/b2b-guide-to-language-proficiency-tests/">Preply guide</a> · <a href="https://testgorilla.com/blog/english-test-for-employment">TestGorilla blog</a> · <a href="https://blog.mettl.com/english-proficiency-test-for-campus-hiring/">Mettl blog</a> · <a href="https://dev.to/kavya_s_4a8d54e8a77acd42f/why-recruiters-are-using-english-proficiency-tests-in-screening-31a7">dev.to</a></li></ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for recruiter English tests?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches from stage 2 reused. <b>6 provider pages:</b> TestGorilla English tests, Adaface pre-employment English, Criteria CLPT, Talview language testing (read 2 Dec 2026); Hyring and HackerEarth (read for home, 1 Dec 2026).</li><li><b>Excluded:</b> Pearson blogs, Testlify, Preply and TestGorilla articles, Mettl blog, dev.to, SourceForge.</li><li>"Appears in results for", not a rank. Check in an incognito US Google search.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof</th><th>Integrity</th><th>FAQ · prices</th></tr></thead><tbody>
+      <tr><td><b>TestGorilla</b></td><td>English language tests</td><td>~1,400 · 9</td><td>G2 badges, SOC 2, a case stat</td><td>Not described</td><td>6 Qs · no</td></tr>
+      <tr><td><b>Adaface</b></td><td>Pre-employment English Online Test</td><td>~2,000 · 6</td><td>1,200+ customers, 4 testimonials</td><td>Webcam/screen/IP proctoring, AI-tool detection</td><td>14 Qs · separate page</td></tr>
+      <tr><td><b>Criteria CLPT</b></td><td>English Language Proficiency Test (CLPT)</td><td>~650 · few</td><td>"Rigorously validated", CEFR</td><td>Separate product</td><td>None · no</td></tr>
+      <tr><td><b>Talview</b></td><td>Language Testing</td><td>~550 · 8</td><td>2,500+ recruiters, logos, G2, SOC 2/ISO</td><td>AI + live proctoring, ID</td><td>None · no</td></tr>
+      <tr><td><b>Hyring</b></td><td>English Proficiency Test for Recruiters</td><td>~2,100 · 15</td><td>Ratings, ISO/SOC 2 claims, comparison tables</td><td>Yes</td><td>15 Qs · $0–$239/mo</td></tr>
+      <tr><td><b>HackerEarth</b></td><td>English Proficiency Test: Hire Confident Communicators…</td><td>~1,600 · 13</td><td>Logos, G2</td><td>Yes</td><td>6 Qs · no</td></tr>
+    </tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Common</h4><ul><li>Test early, set a threshold, interview those above it</li><li>CEFR-aligned levels; free trial or demo</li><li>Mostly written/MCQ tests; speaking often separate or missing (TestGorilla suggests one-way video)</li></ul></div><div class="card"><h4>Gaps Spica fills</h4><ul><li><b>Speaking scored inside the test</b>, with recordings in the report</li><li><b>Human review of every flag</b>; no automatic fails</li><li><b>Credits returned</b> for unused invitations</li><li><b>No candidate account</b>; public job link</li><li><b>Agencies</b> named and served (none do)</li></ul></div></div>
+    <div class="note"><b>Do not copy:</b> G2/SOC 2/ISO badges, "1,200+ customers", "75% less screening time". Spica has none confirmed.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Direction:</b> 1,000–1,500 words; flow → report → integrity → credits, with an FAQ answering account, no-shows, sharing, speed and ATS questions.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.testgorilla.com/language-tests/english/">TestGorilla</a> · <a href="https://www.adaface.com/assessment-test/pre-employment-english-test-advanced-level">Adaface</a> · <a href="https://criteriacorp.com/assess/skills/english-language-proficiency-test-clpt">Criteria CLPT</a> · <a href="https://www.talview.com/en/language-testing">Talview</a> · <a href="https://hyring.com/english-proficiency-test">Hyring</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a></li></ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+
+    <h3>Inputs</h3>
+    <div class="card"><ul><li><b>Primary</b> (7 words): only 2 exact body uses fit under 1.5% (H1 + one H2). The answer block uses natural wording; the FAQ asks "What does Spica do for recruiters?"</li><li><b>Secondary:</b> candidate English screening · English test for hiring · English proficiency test for recruiters. "Pre-employment" appears only as a use-case link.</li></ul></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th></tr></thead><tbody>
+      <tr><td>Head</td><td>Title (57) · meta · Service · FAQPage</td><td>English Test for Recruiters and Staffing Agencies | Spica</td><td>Primary</td></tr>
+      <tr><td>1</td><td>Hero + answer block + sample job opening</td><td><b>H1: English test for recruiters and staffing agencies</b></td><td>Primary (H1, alt)</td></tr>
+      <tr><td>2</td><td>Proof bar</td><td>—</td><td>—</td></tr>
+      <tr><td>3</td><td>Problem + 3 gains</td><td>H2: Why test English before the interview?</td><td>candidate English screening</td></tr>
+      <tr><td>4</td><td>How it works (3 steps) + /invited link</td><td><b>H2: How does the English test for recruiters and staffing agencies work?</b></td><td>Primary (H2)</td></tr>
+      <tr><td>5</td><td>Use cases (3)</td><td>H2: What can recruiters do with Spica?</td><td>—</td></tr>
+      <tr><td>6</td><td>Tests table with credits</td><td>H2: Which test should candidates take?</td><td>English test for hiring</td></tr>
+      <tr><td>7</td><td>Candidate report + example + quote placeholder</td><td>H2: What is in a candidate report?</td><td>—</td></tr>
+      <tr><td>8</td><td>Integrity</td><td>H2: How does Spica stop cheating?</td><td>—</td></tr>
+      <tr><td>9</td><td>Credits</td><td>H2: How do credits work?</td><td>English proficiency test for recruiters</td></tr>
+      <tr><td>10</td><td>FAQ (7)</td><td>H2: Questions recruiters ask</td><td>—</td></tr>
+      <tr><td>11</td><td>CTA</td><td>H2: Interview only candidates whose English fits</td><td>—</td></tr>
+    </tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>11 sections</b>; primary in title, meta, H1, first 100 words, one H2 and alt text.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The Recruiters copy, checked</h2></div>
+
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul><li>Facts: steps, features, example (<code>solutions.ts</code>); gains and FAQ (<code>solutionExtras.ts</code>); credits per test and times (<code>tests.ts</code>); credit bands (<code>prices.ts</code>); API and webhooks (<code>developers</code> page); review and consent (<code>security</code>, <code>how-ai-is-used</code>).</li><li>Full copy: <code>content/organizations.recruiters/content.md</code>.</li></ul></div>
+    <h3>Findings: check results (final)</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>71.4</b> (fairly easy); lowest section 63.4 ((before first H2))</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.8</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.39 %</b> (2 uses in 1,006 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>candidate English screening 1 · English test for hiring 1 · English proficiency test for recruiters 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>57 / 149</b></td></tr><tr><td>Word count</td><td>1,000–1,500</td><td><b>1,006</b> (main content)</td></tr></tbody></table></div>
+    <div class="card tbl"><table><thead><tr><th>Section</th><th>Flesch</th><th>Words (prose)</th></tr></thead><tbody><tr><td>(before first H2)</td><td>63.4</td><td>105</td></tr><tr><td>Why test English before the interview?</td><td>70.8</td><td>77</td></tr><tr><td>How does the English test for recruiters and staffing agencies work?</td><td>75.5</td><td>63</td></tr><tr><td>What can recruiters do with Spica?</td><td>80.8</td><td>15</td></tr><tr><td>Which test should candidates take?</td><td>78.8</td><td>41</td></tr><tr><td>What is in a candidate report?</td><td>65.1</td><td>75</td></tr><tr><td>How does Spica stop cheating?</td><td>68.1</td><td>63</td></tr><tr><td>How do credits work?</td><td>79.2</td><td>83</td></tr><tr><td>Questions recruiters ask</td><td>71.2</td><td>133</td></tr><tr><td>Interview only candidates whose English fits</td><td>72.9</td><td>19</td></tr></tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready.</b> AEO/GEO checklist done (see content.md).</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built Recruiters page</h2></div>
+
+    <h3>What was built</h3>
+    <div class="card"><ul><li><code>content/organizations.recruiters/organizations.recruiters.html</code>: home shell (Sign in → app login), breadcrumbs, dark hero with a sample job opening, 11 sections, JSON-LD (Organization, BreadcrumbList, Service, FAQPage).</li></ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>71.4</b> (fairly easy); lowest section 63.4 ((before first H2))</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.8</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.39 %</b> (2 uses in 1,006 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>candidate English screening 1 · English test for hiring 1 · English proficiency test for recruiters 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>57 / 149</b></td></tr><tr><td>Word count</td><td>1,000–1,500</td><td><b>1,006</b> (main content)</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>Logos and quote placeholders</li><li>Credit prices: switch on, or keep "Get a quote"</li><li>Online credit purchase (Q6) for self-serve agencies</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Recruiters page built and checked.</b></div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+</div>
+</body>
+</html>

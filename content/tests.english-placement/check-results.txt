@@ -1,0 +1,31 @@
+Page: content/tests.english-placement/tests.english-placement.html
+Title (49 chars): English Placement Test Online for Schools | Spica
+Meta  (148 chars): An English placement test online for schools, training providers and universities: 80 questions in 40–75 minutes, with a CEFR level for every skill.
+H1 x1: ['English placement test online: put every learner in the right class']
+
+Words 1226 (main content) · prose 875 words in 87 sentences · avg 10.1 words/sentence
+Flesch Reading Ease (prose): 77.2 (fairly easy)
+
+By section:
+    72.0  fairly easy         91 w  (before first H2)
+    78.0  fairly easy         57 w  Who uses this English placement test online?
+    79.1  fairly easy        101 w  Why use a CEFR placement test?
+    79.5  fairly easy        119 w  What is in the test?
+    84.4  easy                60 w  Try a real practice question
+    70.3  fairly easy         84 w  What do schools and universities see?
+    75.9  fairly easy         95 w  How is the test scored?
+    77.6  fairly easy        116 w  How do we start?
+    73.9  fairly easy        135 w  Questions people ask
+    83.7  easy                17 w  Place every learner on day one
+
+Primary: "English placement test online"  count 3  density 0.98%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.49%  English placement test for language schools
+    2x   0.49%  CEFR placement test
+    1x   0.33%  placement test for universities

@@ -1,0 +1,31 @@
+Page: content/organizations.bpo-contact-centers/organizations.bpo-contact-centers.html
+Title (60 chars): BPO English Test for Voice and Contact Center Hiring | Spica
+Meta  (149 chars): A BPO English test for voice hiring: spoken English scored by AI in 20–35 minutes, CEFR levels, bulk invites of 200 and people who review every flag.
+H1 x1: ['BPO English test for voice and contact center hiring']
+
+Words 1074 (main content) · prose 708 words in 82 sentences · avg 8.6 words/sentence
+Flesch Reading Ease (prose): 70.7 (fairly easy)
+
+By section:
+    60.8  plain English       97 w  (before first H2)
+    69.8  plain English       80 w  Why do BPOs need a spoken English test?
+    70.9  fairly easy         67 w  How does the BPO English test work?
+    97.7  very easy           15 w  What can a contact center do with Spica?
+    73.8  fairly easy         85 w  What is in the Speaking & Listening test?
+    63.6  plain English       91 w  What does a BPO get with Spica?
+    67.5  plain English       52 w  Is AI scoring fair to applicants?
+    85.5  easy                77 w  How is BPO volume priced?
+    69.1  plain English      127 w  Questions BPO hiring teams ask
+    78.8  fairly easy         17 w  Hire voice agents who are ready for calls
+
+Primary: "BPO English test"  count 4  density 1.12%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.37%  call center English assessment
+    1x   0.37%  contact center English test
+    1x   0.47%  spoken English test for hiring

@@ -1,0 +1,31 @@
+Page: content/levels.c1/levels.c1.html
+Title (52 chars): C1 English Level (Advanced): Skills and Work | Spica
+Meta  (149 chars): The C1 English level explained: what advanced English users can do, C1 tasks at work, C1 vs C2, and the C1 range on IELTS, TOEFL and Duolingo scales.
+H1 x1: ['C1 English level: advanced English for complex work']
+
+Words 1089 (main content) · prose 711 words in 68 sentences · avg 10.5 words/sentence
+Flesch Reading Ease (prose): 79.0 (fairly easy)
+
+By section:
+    75.9  fairly easy         63 w  (before first H2)
+    94.3  very easy           63 w  What is the C1 English level?
+    72.5  fairly easy         83 w  What can a C1 speaker do?
+    77.7  fairly easy         65 w  What does C1 English at work look like?
+    69.9  plain English      136 w  C1 vs C2: what changes at the top level?
+    85.1  easy               106 w  What is C1 on IELTS, TOEFL and Duolingo?
+    64.1  plain English       30 w  What should you do next at C1?
+    84.7  easy               140 w  Questions people ask
+    79.9  fairly easy         25 w  Prove your C1 English
+
+Primary: "C1 English level"  count 3  density 0.83%
+  OK title
+  OK meta_description
+  OK h1
+  -- first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.28%  C1 advanced English
+    1x   0.46%  what is C1 level English
+    1x   0.28%  C1 vs C2
+    1x   0.37%  C1 English at work

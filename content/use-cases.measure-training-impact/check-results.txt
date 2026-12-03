@@ -1,0 +1,31 @@
+Page: content/use-cases.measure-training-impact/use-cases.measure-training-impact.html
+Title (56 chars): Measure English Training Impact Before and After | Spica
+Meta  (154 chars): Measure English training impact on one scale. Test before and after each course and show the gain by learner, group and skill, with a CEFR level for each.
+H1 x1: ['Measure English training impact with before-and-after scores']
+
+Words 907 (main content) · prose 639 words in 66 sentences · avg 9.7 words/sentence
+Flesch Reading Ease (prose): 81.7 (easy)
+
+By section:
+    80.0  easy                67 w  (before first H2)
+    72.7  fairly easy         69 w  Why is English training so hard to prove?
+    80.4  easy                73 w  How do you measure English training impact with Spica?
+    94.1  very easy           88 w  Which tests work as a pre and post test?
+    70.3  fairly easy         66 w  What does a before-and-after report show?
+    89.0  easy                75 w  Does a higher score prove English training ROI?
+    65.4  plain English       42 w  What does impact reporting look like in practice?
+    85.8  easy               137 w  Questions trainers and L&D teams ask
+    68.8  plain English       22 w  Show the gain from every course
+
+Primary: "measure English training impact"  count 3  density 1.32%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.33%  English training ROI
+    1x   0.44%  pre and post test
+    1x   0.33%  English progress test
+    3x   0.33%  before-and-after

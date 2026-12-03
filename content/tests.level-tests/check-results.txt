@@ -1,0 +1,32 @@
+Page: content/tests.level-tests/tests.level-tests.html
+Title (51 chars): CEFR Level Test, A1 to C2, with Certificate | Spica
+Meta  (134 chars): A CEFR level test from Spica checks one level at a time, A1 to C2: 28 questions in about 35 minutes. Pass and get a level certificate.
+H1 x1: ['CEFR level test: confirm one level, from A1 to C2']
+
+Words 1279 (main content) · prose 862 words in 93 sentences · avg 9.3 words/sentence
+Flesch Reading Ease (prose): 82.3 (easy)
+
+By section:
+    78.5  fairly easy        104 w  (before first H2)
+    78.2  fairly easy         72 w  Who takes a CEFR level test?
+    88.7  easy                79 w  How do I pass a Level Test?
+    75.0  fairly easy         87 w  Which level should I take?
+    80.7  easy                92 w  What is in the test?
+    82.1  easy                50 w  Try a real practice question
+    93.7  very easy           85 w  Level Test or a full test?
+    83.6  easy                63 w  What is test day like?
+    85.6  easy                89 w  How can I take a Level Test?
+    74.8  fairly easy        120 w  Questions people ask
+    91.4  very easy           21 w  Prove you have reached your level
+
+Primary: "CEFR level test"  count 3  density 0.7%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.31%  B2 English test online
+    1x   0.23%  English level certificate
+    1x   0.39%  A1 to C2 English test

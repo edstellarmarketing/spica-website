@@ -1,0 +1,31 @@
+Page: content/levels.a2/levels.a2.html
+Title (54 chars): A2 English Level (Elementary): Skills and Work | Spica
+Meta  (152 chars): The A2 English level explained: what an elementary learner can do in each skill, A2 tasks at work, how A2 compares with B1, and A2 on other test scales.
+H1 x1: ['A2 English level: elementary English for daily life and work']
+
+Words 1105 (main content) · prose 732 words in 73 sentences · avg 10.0 words/sentence
+Flesch Reading Ease (prose): 78.1 (fairly easy)
+
+By section:
+    78.8  fairly easy         69 w  (before first H2)
+    86.3  easy                49 w  What is the A2 English level?
+    68.7  plain English       75 w  What can an A2 speaker do in each skill?
+    73.8  fairly easy         68 w  What does A2 English for work look like?
+    67.8  plain English      135 w  A2 vs B1: what changes at the next level?
+    83.7  easy               107 w  How does A2 compare with IELTS, TOEFL and Duolingo?
+    94.7  very easy           48 w  How do you get from A2 to B1?
+    79.3  fairly easy        160 w  Questions people ask
+    87.4  easy                21 w  Move from A2 to B1
+
+Primary: "A2 English level"  count 3  density 0.81%
+  OK title
+  OK meta_description
+  OK h1
+  -- first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.27%  A2 elementary English
+    1x   0.45%  what is A2 level English
+    1x   0.27%  A2 vs B1
+    1x   0.36%  A2 English for work

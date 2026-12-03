@@ -1,0 +1,31 @@
+Page: content/tests.english-4-skills-essentials/tests.english-4-skills-essentials.html
+Title (46 chars): 4 Skills English Test with Certificate | Spica
+Meta  (150 chars): English 4 Skills Essentials is a 4 skills English test: 70 questions in 30–50 minutes, with a CEFR level per skill and a certificate anyone can check.
+H1 x1: ['English 4 Skills Essentials: a 4 skills English test for work and study']
+
+Words 1296 (main content) · prose 920 words in 91 sentences · avg 10.1 words/sentence
+Flesch Reading Ease (prose): 79.1 (fairly easy)
+
+By section:
+    67.3  plain English       92 w  (before first H2)
+    74.0  fairly easy         80 w  Who is this 4 skills English test for?
+    81.9  easy               121 w  What is in the test?
+    76.6  fairly easy         63 w  Try a real practice question
+    84.3  easy                89 w  How is the test scored?
+    83.1  easy               108 w  What is test day like?
+    79.4  fairly easy         87 w  Is this a full English proficiency test with a certificate?
+    78.5  fairly easy        117 w  How can I take the test?
+    80.2  easy               145 w  Questions people ask
+    80.2  easy                18 w  Get one level for all four skills
+
+Primary: "4 skills English test"  count 4  density 1.23%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.46%  speaking, listening, reading and writing test
+    2x   0.62%  full English proficiency test
+    1x   0.39%  English test with a certificate

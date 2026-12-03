@@ -1,0 +1,31 @@
+Page: content/tests.writing/tests.writing.html
+Title (53 chars): English Writing Test Online for Written Roles | Spica
+Meta  (138 chars): Spica's English writing test online checks typing, grammar in context and real business emails: 49 questions in 30–50 minutes, CEFR A1–C2.
+H1 x1: ['English writing test online for office, email and support roles']
+
+Words 1152 (main content) · prose 781 words in 84 sentences · avg 9.3 words/sentence
+Flesch Reading Ease (prose): 75.0 (fairly easy)
+
+By section:
+    60.2  plain English       74 w  (before first H2)
+    62.7  plain English       54 w  Who needs an English writing test online?
+    77.7  fairly easy        111 w  What is in the test?
+    78.8  fairly easy         53 w  Try a real practice question
+    75.4  fairly easy         72 w  What does a good email answer look like?
+    70.0  fairly easy         86 w  How is the English writing assessment scored?
+    81.4  easy                84 w  What is test day like?
+    77.4  fairly easy        109 w  How can I take the test?
+    78.6  fairly easy        122 w  Questions people ask
+    77.1  fairly easy         16 w  Check written English before you hire
+
+Primary: "English writing test online"  count 3  density 1.04%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.26%  English writing assessment
+    1x   0.35%  business email writing test
+    1x   0.35%  typing and grammar test

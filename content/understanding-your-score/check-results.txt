@@ -1,0 +1,31 @@
+Page: content/understanding-your-score/understanding-your-score.html
+Title (49 chars): Your English Test Score Report, Explained | Spica
+Meta  (150 chars): How to read your English test score report from Spica: the 10–90 score, CEFR levels for each skill, how your level is worked out, and what to do next.
+H1 x1: ['How to read your English test score report']
+
+Words 1181 (main content) · prose 878 words in 82 sentences · avg 10.7 words/sentence
+Flesch Reading Ease (prose): 79.8 (fairly easy)
+
+By section:
+    89.7  easy                54 w  (before first H2)
+    75.9  fairly easy        130 w  What does each part of your English test score report mean?
+    72.0  fairly easy         83 w  Which score means which level?
+    82.8  easy               147 w  How is my level worked out?
+    86.5  easy                69 w  Why can the same percentage give a different level?
+    72.3  fairly easy        105 w  What counts as a right answer?
+    74.5  fairly easy        108 w  What can I do if I disagree with my score?
+    83.2  easy               157 w  Questions people ask
+    89.2  easy                25 w  See your own report
+
+Primary: "English test score report"  count 2  density 0.68%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.42%  CEFR level for each skill
+    2x   0.34%  detailed scores
+    1x   0.17%  score review
+    3x   0.51%  Spica scale

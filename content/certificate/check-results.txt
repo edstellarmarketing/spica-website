@@ -1,0 +1,31 @@
+Page: content/certificate/certificate.html
+Title (60 chars): English Certificate Online, Proctored and Verifiable | Spica
+Meta  (146 chars): Get an English certificate online from Spica: a proctored test, a CEFR level and score for each skill, and a code and QR code employers can check.
+H1 x1: ['Get your English certificate online, with a code anyone can check']
+
+Words 1063 (main content) · prose 785 words in 80 sentences · avg 9.8 words/sentence
+Flesch Reading Ease (prose): 81.9 (easy)
+
+By section:
+    78.0  fairly easy         53 w  (before first H2)
+    81.4  easy               103 w  What is on a Spica English certificate?
+    85.3  easy               120 w  How do I get an English certificate online?
+    87.7  easy                64 w  Which tests give a certificate?
+    73.8  fairly easy         69 w  How do employers check my certificate?
+    85.9  easy               125 w  How long is it valid, and what does it cost?
+    69.3  plain English       69 w  Is a Spica certificate official?
+    84.5  easy               159 w  Questions people ask
+    77.7  fairly easy         23 w  Prove your English level
+
+Primary: "English certificate online"  count 3  density 0.85%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.28%  English proficiency certificate
+    1x   0.28%  verifiable English certificate
+    1x   0.19%  CEFR certificate
+    1x   0.28%  English test certificate

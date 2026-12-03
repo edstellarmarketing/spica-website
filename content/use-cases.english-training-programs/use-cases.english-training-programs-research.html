@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English training programs Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Use cases · English training programs · 2 December 2026</div>
+  <h1>English training programs: research &amp; content pipeline</h1>
+  <p class="lead">Batch 5 (workforce and education use cases), run hands-free. All six stages were pre-approved by the user in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>English training programs <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/english-training-programs</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 5 brief: build the use-case page for "English training programs" on the Q5 use-case template (problem → how it works in 3 steps → which test → sample report → results / case study → FAQ → CTA). Breadcrumb Home › Use cases › English training programs.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q3 (B1 Head of L&amp;D / HR; pain "courses show attendance, not improvement"; "many tools"), Q5 use-case table</li><li><code>solutions.ts</code> (companies: programs with target level, mock tests, final assessment), <code>solutionExtras.ts</code>, <code>tests.ts</code>, <code>prices.ts</code>, <code>edstellar.ts</code></li><li>Site code: <code>components/home/Extras.tsx</code> (Full access: unlimited practice tests, 2 mock tests a month in each test, one final assessment), <code>faq/page.tsx</code> (30-day retake, certificate is Spica's own)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/use-cases/english-training-programs</code></td><td>Q5</td></tr><tr><td><b>Job to be done</b></td><td>Raise teams to a target level (e.g. B2) by a date, and prove it</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>B1 Head of L&amp;D / HR (buyer) and team managers</td><td>Q3</td></tr><tr><td><b>Best tests</b></td><td>Placement → mock tests / Level Tests → final assessment (4 Skills Essentials or Professional English)</td><td>Q5, tests.ts</td></tr><tr><td><b>Spica features</b></td><td>Programs, study plans, mock tests, manager views, reminders, shared license pool, certificate</td><td>solutions.ts</td></tr><tr><td><b>CTAs</b></td><td>Book a demo · Start a 30-day pilot</td><td>Q3, prices.ts</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why this page matters</h4><ul><li>Second workforce use case in the Q5 menu; it carries the B1 buyer from TNA to purchase (licenses)</li><li>Answers the main B1 pain: courses show attendance, not improvement</li></ul></div><div class="card"><h4>Constraints</h4><ul><li>Spica has no live teachers: the page must not imply instructor-led classes</li><li>No customer results: case study placeholder</li><li><code>SHOW_PRICES</code> false</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> use-case page for L&amp;D buyers who want a measurable English program to a target level. CTAs Book a demo and Start a 30-day pilot.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul><li>5 standard US web searches on 2 December 2026, one per candidate below.</li><li><b>No paid SEO tool was available</b>, so search volume is unknown and difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the pick in <b>Google Keyword Planner</b>.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody><tr><td><b>corporate English training program</b></td><td>British Council (several country sites), EF, Berlitz, Preply Business, Busuu, Pearson, Bridge blog</td><td>Buying (B2B)</td><td><span class="tag">Medium–hard</span></td><td>Matches the buyer's words; Spica covers the program, not live classes</td></tr><tr><td>English training program for employees online with assessment</td><td>British Council (many pages), Bridge</td><td>Buying</td><td><span class="tag">Medium</span></td><td>Good secondary</td></tr><tr><td>business English program for teams target CEFR level</td><td>Preply and Busuu guides, Bridge, British Council article, Language Partners blog</td><td>Learning / research</td><td><span class="tag">Low–medium</span></td><td>Supports the target-level angle</td></tr><tr><td>workplace English training platform progress tracking managers</td><td>Pearson Mondly, British Council, Bridge</td><td>Buying</td><td><span class="tag">Medium</span></td><td>Secondary</td></tr><tr><td>English upskilling program for employees</td><td>SHRM, Pearson Mondly, Aspen Institute, HR Dive, US Chamber</td><td>News / learning</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Secondary (CTA heading)</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why the pick</h4><ul><li>Mid-size providers (Preply, Busuu, Bridge, Berlitz) appear, not only exam boards</li><li>Exact intent of the Q5 use case; Spica can satisfy "program to a target level, measured"</li><li>No collision in the register</li></ul></div><div class="card"><h4>Risks</h4><ul><li>Harder than the other batch-5 keywords: big training brands compete</li><li>Many searchers want live classes. The page states plainly that Spica is practice and testing, and points to Edstellar for instructor-led courses</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "corporate English training program"</b> (unchanged from the register).<br><b>Secondary:</b> English training program for employees · workplace English training · English upskilling · target CEFR level<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://corporate.britishcouncil.org/">British Council corporate</a> · <a href="https://preply.com/en/corporate-english-training">Preply Business</a> · <a href="https://corporatelearning.ef.com/en/solutions/corporate-english-training/">EF corporate English</a> · <a href="https://business.busuu.com/course/corporate-english-training">Busuu</a> · <a href="https://www.berlitz.com/en-cn/corporations/english">Berlitz</a></li><li><a href="https://preply.com/en/blog/mixed-level-corporate-language-training/">Preply mixed-level guide</a> · <a href="https://englishonline.britishcouncil.org/corporate-communication/articles/how-to-set-language-targets-for-your-english-programme/">British Council: setting targets</a> · <a href="https://www.pearson.com/languages/hr-professionals/mondly-by-pearson/workplace-english.html">Pearson Mondly Workplace English</a> · <a href="https://shrm.org/topics-tools/news/all-things-work/english-classes-help-retain-immigrant-workers">SHRM</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "corporate English training program", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches reused from stage 2 (the primary and the "workplace English training platform" query), plus the shared batch-5 workforce read.</li><li><b>Read in full:</b> 5 training-program pages (Preply, EF, Busuu, Pearson Mondly, Berlitz) and the shared workforce assessment read (EF assessments, Versant).</li><li><b>Excluded:</b> blog guides (Preply, Busuu, Bridge, British Council articles), SHRM/HR Dive news, Aspen Institute, PDFs. British Council corporate pages timed out.</li><li>"Appears in results", not "ranks #N". Recommend an incognito US Google check.</li></ul></div>
+    <h3>Findings: 6 provider pages</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider page</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>CTA</th><th>FAQ</th></tr></thead><tbody><tr><td><b>Preply Business</b></td><td>Corporate English training for global teams</td><td>~3,000+ · 6 (+FAQ)</td><td>"2,000+ companies", 10 logos, % satisfaction claims, 5 named testimonials</td><td>Book a demo</td><td>18 Qs</td></tr><tr><td><b>EF Corporate Learning</b> English</td><td>Business English for Companies</td><td>~650 · 4</td><td>Unsourced survey %, 7 logos, "3x better results"</td><td>Get started · Book a demo</td><td>3 Qs</td></tr><tr><td><b>Busuu for Business</b></td><td>English and communication skills for global teams</td><td>~1,200 · 4</td><td>9 logos, CEFR-aligned certificates</td><td>Book a demo</td><td>4 Qs</td></tr><tr><td><b>Pearson Mondly</b> Workplace English</td><td>Workplace English</td><td>~600 · 0 H2 (H3s)</td><td>None; "100 hours" of content</td><td>Book a demo</td><td>None</td></tr><tr><td><b>Berlitz</b> corporate English</td><td>Corporate English classes</td><td>~700 · 5</td><td>1 testimonial, general English stats</td><td>Request pricing</td><td>None</td></tr><tr><td><b>EF assessments</b> (shared)</td><td>Language assessments for organizations at scale</td><td>~650 · 5</td><td>Scale numbers</td><td>Get started</td><td>None</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>What they share</h4><ul><li>Live teachers or tutors at the center (Preply, Berlitz, Busuu, EF)</li><li>Logo walls and survey percentages as proof</li><li>Progress "dashboards" mentioned but never shown</li><li>None names a target level and a date; none ends in a proctored, verifiable certificate</li></ul></div><div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>Target level + date + mock tests + final assessment</b> as one program</li><li><b>A visible manager view</b> (who is practicing, 48-hour reminder rule)</li><li><b>Same 10–90 scale</b> from start to finish</li><li><b>Certificate anyone can check</b></li><li><b>Honest scope</b>: practice and testing, not live classes</li></ul></div></div>
+    <div class="note"><b>Not copied:</b> survey percentages, "3x" claims, logo walls; Spica has none approved.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> 900–1,200 words on the Q5 template, plus a "What's included" section (license contents) because competitors never say what a seat includes.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://preply.com/en/corporate-english-training">Preply Business</a> · <a href="https://corporatelearning.ef.com/en/solutions/corporate-english-training/">EF corporate English</a> · <a href="https://business.busuu.com/course/corporate-english-training">Busuu</a></li><li><a href="https://www.pearson.com/languages/hr-professionals/mondly-by-pearson/workplace-english.html">Pearson Mondly</a> · <a href="https://www.berlitz.com/en-cn/corporations/english">Berlitz</a> · <a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF assessments</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead><tbody><tr><td>Title (60)</td><td>Corporate English Training Program to a Target Level | Spica</td><td>Primary (start)</td></tr><tr><td>Meta (155)</td><td>Run a corporate English training program that ends in proof. Place each employee, set a CEFR target and date, track practice and certify with a final test.</td><td>Primary</td></tr><tr><td>URL</td><td><code>/use-cases/english-training-programs</code></td><td>Partial primary</td></tr><tr><td>Schema</td><td>Organization · BreadcrumbList · Service · HowTo · FAQPage</td><td>Primary as Service name</td></tr></tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords · where used</th></tr></thead><tbody><tr><td>1</td><td>Hero + 50-word answer block</td><td><b>H1: A corporate English training program that ends in proof</b></td><td><b>Primary</b>: H1, first 100 words</td></tr><tr><td>2</td><td>Problem (Q3 B1 pains)</td><td>H2: Why do so many English courses fail to show results?</td><td>workplace English training (lead)</td></tr><tr><td>3</td><td>How it works (3 steps, HowTo)</td><td>H2: How does a corporate English training program work in Spica?</td><td><b>Primary in H2</b></td></tr><tr><td>4</td><td>Which test (table by program stage)</td><td>H2: Which tests does the program use?</td><td>target CEFR level (steps, table)</td></tr><tr><td>5</td><td>Sample report + manager view</td><td>H2: What do managers see during the program?</td><td>—</td></tr><tr><td>6</td><td>What's included (gap)</td><td>H2: What does an English training program for employees include?</td><td>English training program for employees (H2)</td></tr><tr><td>7</td><td>Results / case study (example + placeholders)</td><td>H2: What does a program to B2 look like?</td><td>—</td></tr><tr><td>8</td><td>FAQ (6, FAQPage)</td><td>H2: Questions L&amp;D teams ask</td><td>Primary (Q1)</td></tr><tr><td>9</td><td>Final CTA</td><td>H2: Start your English upskilling program</td><td>English upskilling (H2)</td></tr></tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good">9 sections; primary in title, meta, H1, first 100 words, one H2 and FAQ Q1. Other pages' keywords only as link text (training needs analysis, measuring training impact).<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Findings: check results</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease</td><td>≥ 60; no section &lt; 50</td><td><b>75.7</b> · lowest section 65.3 (Why do so many English courses fail to show results?)</td></tr><tr><td>Average sentence</td><td>≤ 18 words</td><td><b>9.8</b> · none over 25 words</td></tr><tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.2 %</b> (3 uses in 1,003 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3 each</td><td>English training program for employees 1 · workplace English training 1 · English upskilling 1 · target CEFR level 3</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>60 / 155</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fixes after the first run</h4><ul><li>Primary density was 1.59% (4 uses); the answer block now opens "Spica runs English programs for companies…", giving 1.2%</li></ul></div><div class="card"><h4>AEO / GEO: done</h4><ul><li>50-word answer block; question H2s with direct answers</li><li>Citable facts: test times, Level Test pass rule, 2 mock tests a month, 12-month certificate, 30-day retake, pilot</li><li>Table + lists; FAQPage, Service, HowTo, BreadcrumbList, Organization</li><li>Entity clarity: not live classes; certificate is Spica's own, not a visa certificate</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good">Copy final: <code>content.md</code>. All facts from the codebase; examples are labeled "Example"; the case study is a placeholder.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.english-training-programs/use-cases.english-training-programs.html</code>, standalone</li>
+      <li>Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega menu, mobile menu, footer, sticky CTA, theme switch). Sign in → <code>https://spica.edstellar.com/app/login</code>. Draft banner removed.</li>
+      <li>Breadcrumbs below the header (Home › Use cases › English training programs) with BreadcrumbList JSON-LD</li>
+      <li>Dark hero (home streak background and pause button) with a decorative example report; report card, steps, table, FAQ and CTA band from <code>spica-components.html</code></li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>content_check.py</td><td>Flesch 75.7 · density 1.2% · placement All OK · 60 / 155</td></tr><tr><td>HTML parse</td><td>No unclosed or mismatched tags · one H1 · no duplicate IDs</td></tr><tr><td>JSON-LD</td><td>5 blocks (Organization, BreadcrumbList, Service, HowTo, FAQPage), all valid JSON</td></tr><tr><td>Links</td><td>Only site URLs from the Q5 hierarchy</td></tr><tr><td>Browser</td><td>Not run: the local server on port 8805 was blocked by the permission system (see batch log). Static checks only: wide tables scroll inside their own container.</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>[Case study — needs client approval] and [Customer quote — needs approval]</li><li>Confirm pointing live-class seekers to Edstellar instructor-led training</li><li>Header mega menu (copied from home) lists 6 of the 9 use cases</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

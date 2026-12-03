@@ -1,0 +1,975 @@
+[
+ {
+  "replaces": "ad18a463-326a-47c7-81ed-9d0fe9576ee2",
+  "content": {
+   "sentence": "We ___ (have) lunch when the fire alarm went off.",
+   "hint_word": "have",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "were having"
+   ]
+  }
+ },
+ {
+  "replaces": "cdae6d00-986b-40ec-9045-5c59ff55afb4",
+  "content": {
+   "sentence": "It ___ (rain) when I left the office.",
+   "hint_word": "rain",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "was raining"
+   ]
+  }
+ },
+ {
+  "replaces": "5797da8c-cd80-4b78-8aae-47952ad1e570",
+  "content": {
+   "sentence": "You ___ (must/not) park here; it's for emergency vehicles only.",
+   "hint_word": "must/not"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "mustn't",
+    "must not"
+   ]
+  }
+ },
+ {
+  "replaces": "783e288c-4c13-49da-aa24-cd905f50df22",
+  "content": {
+   "sentence": "The meeting ___ (cancel) because the manager was ill.",
+   "hint_word": "cancel",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "was cancelled",
+    "was canceled"
+   ]
+  }
+ },
+ {
+  "replaces": "d5b63be7-01a7-4522-be7c-d9bb3e9f79e3",
+  "content": {
+   "sentence": "If you ___ (finish) early, you can go home.",
+   "hint_word": "finish"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "finish"
+   ]
+  }
+ },
+ {
+  "replaces": "63179813-f398-4759-931c-000ca9ec62fd",
+  "content": {
+   "sentence": "My manager asked me ___ (prepare) the slides for Monday.",
+   "hint_word": "prepare",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to prepare"
+   ]
+  }
+ },
+ {
+  "replaces": "81591d29-de08-4cec-8689-34434e0dacce",
+  "content": {
+   "sentence": "I ___ (work) here for three years now.",
+   "hint_word": "work",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "have worked",
+    "have been working",
+    "'ve worked",
+    "'ve been working"
+   ]
+  }
+ },
+ {
+  "replaces": "7d9eab26-378d-407c-b4bb-a245228b22e6",
+  "content": {
+   "sentence": "The printer is ___ again, so we'll have to use the one upstairs.",
+   "hint_word": "break"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "broken"
+   ]
+  }
+ },
+ {
+  "replaces": "4383ed82-6b22-41cb-ae6b-444ca858fa74",
+  "content": {
+   "sentence": "He's the colleague ___ office is next to mine.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "whose"
+   ]
+  }
+ },
+ {
+  "replaces": "2bb292cc-4e84-41e9-84ba-b412448da218",
+  "content": {
+   "sentence": "I'm thinking ___ (apply) for the manager's job.",
+   "hint_word": "apply",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "of applying"
+   ]
+  }
+ },
+ {
+  "replaces": "644c3a4d-2957-400d-bfc4-41f10b3d0200",
+  "content": {
+   "sentence": "The new software is ___ easier to use than the old one.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "much",
+    "far",
+    "a lot"
+   ]
+  }
+ },
+ {
+  "replaces": "23008c08-2c36-4151-9f26-c91294f918c9",
+  "content": {
+   "sentence": "Could you tell me where the meeting room ___?",
+   "hint_word": "be"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "is"
+   ]
+  }
+ },
+ {
+  "replaces": "91f347ee-3ed8-4a38-8b64-1211753e1242",
+  "content": {
+   "sentence": "We ___ (should/book) the venue soon, or someone else will take it.",
+   "hint_word": "should/book",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "should book"
+   ]
+  }
+ },
+ {
+  "replaces": "0fde69ae-36c2-434c-98dc-3d3f394a8463",
+  "content": {
+   "sentence": "The training was ___ useful that I recommended it to everyone.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "so"
+   ]
+  }
+ },
+ {
+  "replaces": "37e30720-7b06-47a5-9315-a22b69af9c74",
+  "content": {
+   "sentence": "She ___ (never/be) to Japan before her business trip last year.",
+   "hint_word": "never/be",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had never been"
+   ]
+  }
+ },
+ {
+  "replaces": "ad61dd33-abde-4c1b-8842-9b40765eacaf",
+  "content": {
+   "sentence": "There has been a big ___ in the quality of our customer service.",
+   "hint_word": "improve"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "improvement"
+   ]
+  }
+ },
+ {
+  "replaces": "9e001c32-5ef0-4fc7-adf9-a79300671633",
+  "content": {
+   "sentence": "Our office is ___ to the station than yours.",
+   "hint_word": "near"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "nearer",
+    "closer"
+   ]
+  }
+ },
+ {
+  "replaces": "17620896-0642-438e-83a2-06f83fb6d904",
+  "content": {
+   "sentence": "Please ___ (not/forget) to sign the visitors' book.",
+   "hint_word": "not/forget",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "don't forget",
+    "do not forget"
+   ]
+  }
+ },
+ {
+  "replaces": "6478ece1-3f08-40fa-b51a-28df11251436",
+  "content": {
+   "sentence": "If I ___ (realise) how difficult the job was, I wouldn't have applied.",
+   "hint_word": "realise",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had realised",
+    "had realized"
+   ]
+  }
+ },
+ {
+  "replaces": "6b244701-aee9-4396-8042-2b09a6e8b45f",
+  "content": {
+   "sentence": "She'd rather we ___ (not/discuss) her salary in front of the team.",
+   "hint_word": "not/discuss",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "didn't discuss",
+    "did not discuss"
+   ]
+  }
+ },
+ {
+  "replaces": "91628fdb-6c7c-415e-b09c-84b03bd7d123",
+  "content": {
+   "sentence": "The report needs ___ (check) before it goes to the client.",
+   "hint_word": "check"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "checking",
+    "to be checked"
+   ]
+  }
+ },
+ {
+  "replaces": "45f6fc39-6425-48c7-a868-8237c830bd12",
+  "content": {
+   "sentence": "Despite ___ (work) late every night, he still missed the deadline.",
+   "hint_word": "work"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "working"
+   ]
+  }
+ },
+ {
+  "replaces": "8678a733-f352-4b11-9fc1-515f6fb891ed",
+  "content": {
+   "sentence": "Not only ___ (the project/run) over budget, but it was also delivered late.",
+   "hint_word": "the project/run",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "did the project run"
+   ]
+  }
+ },
+ {
+  "replaces": "b9edeffa-d649-4926-8ba5-4e1c5c00555f",
+  "content": {
+   "sentence": "The merger is widely ___ to go ahead next month.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "tipped",
+    "expected"
+   ]
+  }
+ },
+ {
+  "replaces": "20eec970-5d6e-4091-8d77-529aab7058ec",
+  "content": {
+   "sentence": "Only when the audit was completed ___ (the problem/become) clear.",
+   "hint_word": "the problem/become",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "did the problem become"
+   ]
+  }
+ },
+ {
+  "replaces": "6b76d2f6-4e7c-4627-82a3-abd4bc07f524",
+  "content": {
+   "sentence": "The planning application was turned down on the ___ that it would spoil the view.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "grounds"
+   ]
+  }
+ },
+ {
+  "replaces": "6a3bde12-7456-442a-b3d7-a5301d9294ab",
+  "content": {
+   "sentence": "She is reported ___ (resign) after a dispute with the board.",
+   "hint_word": "resign",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to have resigned"
+   ]
+  }
+ },
+ {
+  "replaces": "5c3eaf20-e2c5-4272-bdac-e0c68879d5c5",
+  "content": {
+   "sentence": "___ as it may seem, the cheaper option turned out to be the better one.",
+   "hint_word": "strange"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "Strange",
+    "Odd"
+   ]
+  }
+ },
+ {
+  "replaces": "d27acb38-3bb6-45d1-a763-9a8c76428214",
+  "content": {
+   "sentence": "The company's heavy ___ on a single supplier proved disastrous.",
+   "hint_word": "rely"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "reliance"
+   ]
+  }
+ },
+ {
+  "replaces": "b2c61255-497e-454b-a886-68f43dcf8686",
+  "content": {
+   "sentence": "It's high time we ___ (update) our website.",
+   "hint_word": "update"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "updated"
+   ]
+  }
+ },
+ {
+  "replaces": "afa97f83-bfe7-4891-b710-d677c50b0204",
+  "content": {
+   "sentence": "The project fell ___ when the main investor pulled out.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "through"
+   ]
+  }
+ },
+ {
+  "replaces": "d9fe9a25-8fba-4971-825d-9f65b3180209",
+  "content": {
+   "sentence": "Under no ___ should the emergency exit be blocked.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "circumstances"
+   ]
+  }
+ },
+ {
+  "replaces": "d01187f3-9e33-4870-8721-5ed7b93209fa",
+  "content": {
+   "sentence": "She managed to ___ a balance between work and family life.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "strike"
+   ]
+  }
+ },
+ {
+  "replaces": "1cfa58dd-9be7-4f48-897e-f2d445697835",
+  "content": {
+   "sentence": "The files appear ___ (delete) by mistake.",
+   "hint_word": "delete",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to have been deleted"
+   ]
+  }
+ },
+ {
+  "replaces": "851b4d30-fb38-4392-aa24-f5edcf747373",
+  "content": {
+   "sentence": "Hardly ___ (we/start) the presentation when the projector failed.",
+   "hint_word": "we/start",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had we started"
+   ]
+  }
+ },
+ {
+  "replaces": "3bd1e203-e0d3-4a5c-98c8-1e15fc210e4d",
+  "content": {
+   "sentence": "The minister's comments were widely seen as deliberately ___.",
+   "hint_word": "provoke"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "provocative"
+   ]
+  }
+ },
+ {
+  "replaces": "539cc90b-d551-4e46-87a2-bfacf92d8824",
+  "content": {
+   "sentence": "The project has been ___ by problems from the very start.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "beset",
+    "plagued",
+    "dogged"
+   ]
+  }
+ },
+ {
+  "replaces": "d7b7ea81-1742-49fe-bc7a-c8ef7db60b6a",
+  "content": {
+   "sentence": "The chief executive's sudden departure came as a ___ to investors.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "blow",
+    "shock"
+   ]
+  }
+ },
+ {
+  "replaces": "c24aac42-492f-456a-bdb6-28b86fdc8b65",
+  "content": {
+   "sentence": "Were it not ___ his quick thinking, the fire would have spread.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "for"
+   ]
+  }
+ },
+ {
+  "replaces": "69203726-eb4f-4cef-9b7f-2cb468f30f40",
+  "content": {
+   "sentence": "The new policy has been ___ criticised by the unions.",
+   "hint_word": "vehement"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "vehemently"
+   ]
+  }
+ },
+ {
+  "replaces": "21fc437b-3ab8-479c-b18c-15a5c5eb0c3a",
+  "content": {
+   "sentence": "The figures ___ (should/double-check) before they were sent.",
+   "hint_word": "should/double-check",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "should have been double-checked"
+   ]
+  }
+ },
+ {
+  "replaces": "1860206b-31b5-40a7-9e69-b9ea83fb4f45",
+  "content": {
+   "sentence": "The match went ahead ___ the appalling weather.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "notwithstanding",
+    "despite"
+   ]
+  }
+ },
+ {
+  "replaces": "38344e4b-f5f3-438d-b522-9adea1b2fa49",
+  "content": {
+   "sentence": "The company plans to ___ its operations to reduce risk.",
+   "hint_word": "diverse"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "diversify"
+   ]
+  }
+ },
+ {
+  "replaces": "3f7cb18c-bdf4-44be-b259-b887a6baa35a",
+  "content": {
+   "sentence": "Such ___ (be) the response that extra staff had to be hired.",
+   "hint_word": "be"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "was"
+   ]
+  }
+ },
+ {
+  "replaces": "d01cacba-7502-4216-93f6-c26d78cb2431",
+  "content": {
+   "sentence": "The ___ of the two departments created a much leaner structure.",
+   "hint_word": "consolidate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "consolidation",
+    "merger"
+   ]
+  }
+ },
+ {
+  "replaces": "361793d3-2d1d-49d6-a3d7-3c075f5deb01",
+  "content": {
+   "sentence": "The building ___ (renovate) when the fire broke out.",
+   "hint_word": "renovate",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "was being renovated"
+   ]
+  }
+ },
+ {
+  "replaces": "eee6bd82-0a30-47ad-8dd4-7ae5ec0c4bc5",
+  "content": {
+   "sentence": "The new manager has a ___ for solving problems quickly.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "knack"
+   ]
+  }
+ },
+ {
+  "replaces": "f50b1902-705b-482d-8b80-87d5c3b6a30a",
+  "content": {
+   "sentence": "Profits have ___ as a result of rising costs.",
+   "hint_word": "plummet"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "plummeted",
+    "plunged"
+   ]
+  }
+ },
+ {
+  "replaces": "d438293e-59f3-4f6b-b1db-02711a2a4d76",
+  "content": {
+   "sentence": "The firm is ___ to announce record profits next week.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "poised",
+    "set"
+   ]
+  }
+ },
+ {
+  "replaces": "d355e3f0-4ae6-4607-9197-d58020aebf1c",
+  "content": {
+   "sentence": "The board's final decision is ___ on the results of the staff survey.",
+   "hint_word": "contingency"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "contingent",
+    "dependent"
+   ]
+  }
+ },
+ {
+  "replaces": "ac6af7de-8078-4482-8b88-2c9a37efbb1f",
+  "content": {
+   "sentence": "It remains to be ___ whether the strategy will succeed.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "seen"
+   ]
+  }
+ },
+ {
+  "replaces": "d68384ee-0774-4a6d-8d9d-3972ac514848",
+  "content": {
+   "sentence": "The contract ___ (already/sign) by the time the error was spotted.",
+   "hint_word": "already/sign",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had already been signed"
+   ]
+  }
+ },
+ {
+  "replaces": "fdc9669e-1368-4659-b448-cdd2df9ee845",
+  "content": {
+   "sentence": "The opening ceremony was ___ by heavy rain and a power cut.",
+   "hint_word": "mar"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "marred"
+   ]
+  }
+ },
+ {
+  "replaces": "60a5c382-b00b-449f-a236-0fb97b3734fd",
+  "content": {
+   "sentence": "Little ___ (he/expect) that the job would take him abroad.",
+   "hint_word": "he/expect",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "did he expect"
+   ]
+  }
+ },
+ {
+  "replaces": "aa20dd51-4f6e-46f6-b013-d1482d111071",
+  "content": {
+   "sentence": "She was ___ in persuading the board to invest.",
+   "hint_word": "instrument"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "instrumental"
+   ]
+  }
+ },
+ {
+  "replaces": "23a671b7-fad6-4114-bdd1-fac2201d4fa5",
+  "content": {
+   "sentence": "The new rules will come into ___ next month.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "force",
+    "effect"
+   ]
+  }
+ },
+ {
+  "replaces": "1da7f7ca-1be9-4ce3-9b06-d81b21e40e6d",
+  "content": {
+   "sentence": "The company's reputation took a serious ___ after the scandal.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "hit",
+    "knock",
+    "blow"
+   ]
+  }
+ },
+ {
+  "replaces": "10c5f535-9718-47cc-a36e-3f438079f255",
+  "content": {
+   "sentence": "Should the weather ___ (deteriorate), the event will be moved indoors.",
+   "hint_word": "deteriorate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "deteriorate"
+   ]
+  }
+ },
+ {
+  "replaces": "93c9232b-a6ba-409f-8ec2-e66b2f689c65",
+  "content": {
+   "sentence": "The report casts ___ on the accuracy of earlier figures.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "doubt"
+   ]
+  }
+ },
+ {
+  "replaces": "6883b170-1ec0-4600-b2e6-f45ffcdcfb8c",
+  "content": {
+   "sentence": "Patients ___ (should/inform) of any side effects before treatment.",
+   "hint_word": "should/inform",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "should be informed"
+   ]
+  }
+ },
+ {
+  "replaces": "025cfefb-1e92-44b8-ae41-d73165f9eea4",
+  "content": {
+   "sentence": "By the end of the decade, the city ___ (double) in size.",
+   "hint_word": "double",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "will have doubled"
+   ]
+  }
+ },
+ {
+  "replaces": "cef75270-8b67-40bf-a469-c0f634e00b4d",
+  "content": {
+   "sentence": "The plans were ___ by a lack of funding.",
+   "hint_word": "thwart"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "thwarted"
+   ]
+  }
+ },
+ {
+  "replaces": "e4511026-40a6-4613-a9f9-7e5def2b8b5d",
+  "content": {
+   "sentence": "The report was ___ reviewed by an independent expert.",
+   "hint_word": "rigorous"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "rigorously"
+   ]
+  }
+ },
+ {
+  "replaces": "682db4ad-7b25-45e2-9f52-78015a05b055",
+  "content": {
+   "sentence": "It was only after the inquiry ___ the full picture emerged.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "that"
+   ]
+  }
+ },
+ {
+  "replaces": "a68d58ae-2329-43dc-bc72-4d790ea1b90b",
+  "content": {
+   "sentence": "His ___ apology satisfied nobody.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "mealy-mouthed"
+   ]
+  }
+ },
+ {
+  "replaces": "0f4d49f0-63a3-4474-8e76-2c73f05aea26",
+  "content": {
+   "sentence": "Her work is ___: nobody has found a single error in ten years.",
+   "hint_word": "impeccably"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "impeccable"
+   ]
+  }
+ },
+ {
+  "replaces": "41c4242e-bd1c-41f0-971c-9518b716101e",
+  "content": {
+   "sentence": "Her ___ handling of the crisis won praise from all sides.",
+   "hint_word": "adroitness"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "adroit"
+   ]
+  }
+ },
+ {
+  "replaces": "945beaf3-2a78-477e-9916-235325dbb7e2",
+  "content": {
+   "sentence": "The staff did not have the slightest ___ that the company was about to be sold.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "inkling"
+   ]
+  }
+ },
+ {
+  "replaces": "64dc8315-81bb-456b-a41e-010ad3cce86c",
+  "content": {
+   "sentence": "After months of pressure, the engineers finally ___ and agreed to redesign the part.",
+   "hint_word": "relent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "relented"
+   ]
+  }
+ },
+ {
+  "replaces": "97c7a4e2-afdc-477d-9a30-1b12c8f5b817",
+  "content": {
+   "sentence": "The company survived only by making ___ cuts to its budget.",
+   "hint_word": "swinge"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "swingeing"
+   ]
+  }
+ },
+ {
+  "replaces": "f7b05a05-651e-4cfa-8891-ca63e6fd0fc0",
+  "content": {
+   "sentence": "The old bridge has fallen into ___ and will have to be demolished.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "disrepair"
+   ]
+  }
+ },
+ {
+  "replaces": "60aaad99-49fd-42fe-8cfa-91feaaf7ba38",
+  "content": {
+   "sentence": "The director showed no ___ for the delays, insisting they were nobody's fault.",
+   "hint_word": "contrite"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "contrition"
+   ]
+  }
+ },
+ {
+  "replaces": "c61eddda-e087-4312-a23f-458b87f3fb70",
+  "content": {
+   "sentence": "Overcrowding has become the ___ of the festival organisers' lives.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "bane"
+   ]
+  }
+ },
+ {
+  "replaces": "7824185f-d5cc-4379-8c34-85850efc68b8",
+  "content": {
+   "sentence": "The museum's collection of medieval manuscripts is ___.",
+   "hint_word": "surpass"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unsurpassed"
+   ]
+  }
+ },
+ {
+  "replaces": "153d2a7b-5f48-4cc1-9c69-9b640c2284d3",
+  "content": {
+   "sentence": "The new policy received a ___ reception from staff, few of whom were consulted.",
+   "hint_word": "glacier"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "glacial",
+    "frosty",
+    "icy"
+   ]
+  }
+ },
+ {
+  "replaces": "0641fc6e-8a70-4e84-97fd-1f60c9f3c1ee",
+  "content": {
+   "sentence": "The novel's ending is deliberately ___, leaving readers to decide what happened.",
+   "hint_word": "enigma"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "enigmatic"
+   ]
+  }
+ },
+ {
+  "replaces": "b43318b8-2932-4e9f-a106-6548809a0d7e",
+  "content": {
+   "sentence": "The burglars managed to ___ the building's security system without triggering a single alarm.",
+   "hint_word": "circumvention"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "circumvented"
+   ]
+  }
+ }
+]

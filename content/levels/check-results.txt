@@ -1,0 +1,30 @@
+Page: content/levels/levels.html
+Title (46 chars): CEFR English Levels A1 to C2 Explained | Spica
+Meta  (153 chars): CEFR English levels explained in plain words: what A1, A2, B1, B2, C1 and C2 mean, what each looks like at work, and how Spica scores them from 10 to 90.
+H1 x1: ['CEFR English levels from A1 to C2, explained']
+
+Words 1047 (main content) · prose 695 words in 69 sentences · avg 10.1 words/sentence
+Flesch Reading Ease (prose): 72.6 (fairly easy)
+
+By section:
+    74.1  fairly easy         70 w  (before first H2)
+    71.9  fairly easy         91 w  What are the CEFR English levels?
+    56.9  fairly difficult   113 w  English levels A1 to C2 at a glance
+    69.1  plain English       96 w  What does each level look like at work?
+    83.1  easy               107 w  How does Spica turn a score into a level?
+    73.3  fairly easy         26 w  What is my English level, and how do I find out?
+    76.3  fairly easy        170 w  Questions people ask
+    76.3  fairly easy         22 w  Find your CEFR level in every skill
+
+Primary: "CEFR English levels"  count 3  density 0.86%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.48%  English levels A1 to C2
+    1x   0.29%  CEFR levels explained
+    1x   0.29%  English proficiency levels
+    1x   0.48%  what is my English level

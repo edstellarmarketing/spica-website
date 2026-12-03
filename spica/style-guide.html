@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spica style guide</title>
+<style>
+  :root {
+    /* ---------- core ---------- */
+    --ink: #1F2023;            /* headings, primary text, dark button */
+    --ink-70: rgba(0,0,0,.7);  /* body copy */
+    --bg: #FAFAFA;             /* page */
+    --surface: #FFFFFF;
+    --line: #EAEAEA;           /* section grid lines, nav borders */
+    --btn-soft: rgba(0,0,0,.07);
+
+    /* ---------- UI (inside product mockups) ---------- */
+    --ui-ink: #2A2A2F;
+    --ui-ink-2: #626266;
+    --ui-muted: #8F8F91;
+    --ui-muted-2: #9A9AA0;
+    --ui-dot: #B4B4BA;
+    --ui-skel-1: #D9D9DE;
+    --ui-skel-2: #E6E6E9;
+    --ui-border: #E9E9E9;
+    --ui-grid: #F2F2F2;
+    --ui-fill: #F6F6F6;
+
+    /* ---------- brand ---------- */
+    --violet: #7856FF;
+    --violet-deep: #5F41CF;
+    --indigo: #4F44E0;
+    --ai-a: #C956FF;
+    --ai-b: #FF834E;
+    --ai-grad: linear-gradient(90deg, #C956FF, #FF834E, #C956FF);
+
+    /* ---------- status ---------- */
+    --pos: #219464;  --pos-bg: #E7F5EE;
+    --neg: #E34F2F;  --neg-bg: #FBEBE7;
+
+    /* ---------- type ---------- */
+    --font-display: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --font-ui: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-display); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+
+  /* ---------- guide layout ---------- */
+  .sg { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+  .sg-nav { position: sticky; top: 0; height: 100vh; padding: 32px 20px; border-right: 1px solid var(--line); background: #fff; overflow: auto; }
+  .sg-nav .logo { font-size: 22px; font-weight: 600; letter-spacing: -.03em; margin-bottom: 4px; }
+  .sg-nav .sub { font-size: 12px; color: var(--ui-muted); margin-bottom: 28px; }
+  .sg-nav a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 6px; font-size: 14px; text-decoration: none; color: var(--ink-70); }
+  .sg-nav a:hover { background: var(--ui-fill); color: var(--ink); }
+  .sg-main { padding: 56px 64px 120px; max-width: 1200px; }
+  section { padding-top: 24px; margin-bottom: 72px; }
+  h1.sg-title { font-size: 48px; line-height: 57.6px; letter-spacing: -.96px; font-weight: 500; margin: 0 0 12px; }
+  .lede { font-size: 16px; line-height: 25.6px; letter-spacing: .32px; color: var(--ink-70); max-width: 640px; margin: 0; }
+  h2.sec { font-size: 28px; line-height: 33.6px; letter-spacing: -.28px; font-weight: 500; margin: 0 0 6px; }
+  .sec-note { font-size: 14px; line-height: 21px; color: var(--ink-70); margin: 0 0 28px; max-width: 720px; }
+  h3.grp { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ui-muted); font-weight: 600; margin: 36px 0 14px; }
+  code, .mono { font-family: var(--font-mono); font-size: 12px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+  .grid { display: grid; gap: 16px; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .g6 { grid-template-columns: repeat(6, 1fr); }
+  @media (max-width: 1100px) { .g4, .g6 { grid-template-columns: repeat(3, 1fr); } .g3 { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 760px) { .sg { grid-template-columns: 1fr; } .sg-nav { position: static; height: auto; } .sg-main { padding: 32px 20px; } .g2, .g3, .g4, .g6 { grid-template-columns: 1fr 1fr; } }
+
+  /* ---------- swatches ---------- */
+  .sw { border-radius: 10px; overflow: hidden; background: #fff; border: 1px solid var(--line); cursor: copy; transition: transform .15s ease, box-shadow .15s ease; }
+  .sw:hover { transform: translateY(-2px); box-shadow: 0 8px 24px -12px rgba(31,32,35,.25); }
+  .sw .chip { height: 72px; position: relative; }
+  .sw .chip.check { background-image: linear-gradient(45deg,#eee 25%,transparent 25%),linear-gradient(-45deg,#eee 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#eee 75%),linear-gradient(-45deg,transparent 75%,#eee 75%); background-size: 12px 12px; background-position: 0 0,0 6px,6px -6px,-6px 0; }
+  .sw .chip i { position: absolute; inset: 0; }
+  .sw .meta { padding: 10px 12px 12px; }
+  .sw .name { font-size: 13px; font-weight: 500; }
+  .sw .val { font-family: var(--font-mono); font-size: 11px; color: var(--ui-ink-2); margin-top: 3px; word-break: break-all; }
+  .sw .use { font-size: 11px; color: var(--ui-muted); margin-top: 4px; line-height: 1.4; }
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translate(-50%, 20px); background: var(--ink); color: #fff; font-size: 13px; padding: 8px 14px; border-radius: 100px; opacity: 0; transition: .2s ease; pointer-events: none; z-index: 99; }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- step palette rows ---------- */
+  .pal { display: grid; grid-template-columns: 180px 1fr; gap: 20px; align-items: center; padding: 18px; }
+  .pal + .pal { border-top: 1px solid var(--line); }
+  .pal-swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+  .mini { font-size: 11px; }
+  .mini b { display: block; height: 36px; border-radius: 6px; margin-bottom: 6px; border: 1px solid rgba(0,0,0,.05); }
+  .mini span { font-family: var(--font-mono); color: var(--ui-ink-2); }
+  .mini em { display: block; font-style: normal; color: var(--ui-muted); }
+
+  /* ---------- type specimens ---------- */
+  .spec { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 22px 0; border-top: 1px solid var(--line); align-items: baseline; }
+  .spec:first-of-type { border-top: 0; }
+  .spec .lbl { font-size: 13px; font-weight: 500; }
+  .spec .lbl small { display: block; font-family: var(--font-mono); font-size: 11px; color: var(--ui-muted); font-weight: 400; margin-top: 4px; line-height: 1.5; }
+  .font-card { padding: 22px; }
+  .font-card .big { font-size: 56px; line-height: 1; letter-spacing: -.02em; margin: 10px 0 14px; }
+  .font-card .chars { font-size: 14px; color: var(--ink-70); line-height: 1.6; }
+
+  /* ---------- gradients ---------- */
+  .gcard { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .gcard canvas, .gcard .gfill { display: block; width: 100%; height: 170px; }
+  .gcard .meta { padding: 12px 14px 14px; }
+  .gcard .meta b { font-size: 13px; font-weight: 500; }
+  .gcard .meta div { font-family: var(--font-mono); font-size: 11px; color: var(--ui-ink-2); margin-top: 4px; line-height: 1.5; }
+  .stops { display: flex; gap: 4px; margin-top: 8px; }
+  .stops i { width: 18px; height: 18px; border-radius: 4px; border: 1px solid rgba(0,0,0,.08); }
+  .glass-demo { position: relative; height: 220px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+  .glass-demo canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .8; }
+  .glass-demo .glass-strips { position: absolute; inset: 0; display: flex; justify-content: center; -webkit-backdrop-filter: blur(60px); backdrop-filter: blur(60px); }
+  .glass-demo .glass-strips i { flex: 0 0 130px; background: linear-gradient(-90deg, rgba(255,255,255,.3) 0%, rgba(0,0,0,0) 79.5%, rgba(217,217,217,0) 100%); }
+
+  /* ---------- components ---------- */
+  .btn { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 8px 10px 8px 14px; border-radius: 100px; background: var(--btn-soft); color: var(--ink); text-decoration: none; font-size: 16px; line-height: 16px; font-weight: 500; transition: background-color .2s ease; }
+  .btn:hover { background: rgba(0,0,0,.11); }
+  .btn.dark { background: var(--ink); color: #fff; }
+  .btn.dark:hover { background: #000; }
+  .btn svg { width: 15px; height: 12px; transition: transform .2s ease; }
+  .btn:hover svg { transform: translateX(2px); }
+  .badge { display: inline-flex; padding: 1px; border-radius: 5px; background: var(--tb); }
+  .badge > span { display: flex; align-items: center; gap: 6px; padding: 4px 10px 4px 8px; border-radius: 4px; background: var(--tf); color: var(--ti); font-size: 14px; line-height: 21px; letter-spacing: .28px; }
+  .badge.ai > span { background: rgba(255,255,255,.9); }
+  .badge.ai > span em { font-style: normal; background: linear-gradient(101deg,#c856ff,#ff824d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .note-card { padding: 1px; border-radius: 8px; background: linear-gradient(101deg,#c856ff 0%,#ff824d 100%); max-width: 517px; }
+  .note-card > div { border-radius: 7px; padding: 16px; background: linear-gradient(101deg, rgba(200,86,255,.08), rgba(255,130,77,.08)), rgba(255,255,255,.92); }
+  .note-card a { font-size: 14px; line-height: 16.8px; letter-spacing: .28px; font-weight: 500; }
+  .note-card p { margin: 8px 0 0; font-size: 12px; line-height: 20.16px; letter-spacing: .24px; color: var(--ink-70); }
+  .rail-item { width: 88px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 8px; border: 1px solid var(--line); font-size: 10px; line-height: 16.8px; letter-spacing: .2px; color: var(--ink-70); }
+  .rail-item + .rail-item { margin-top: -1px; }
+  .rail-item.on { background: #fff; }
+  .rail-item.on svg { color: #ff7557; }
+  .glass { width: 260px; height: 200px; border-radius: 16px; background: rgba(250,250,250,.5); padding: 4px; box-shadow: inset 0 0 0 .5px rgba(255,255,255,.2), 0 0 0 .5px rgba(255,255,255,.2), inset -2px -2px 4px 0 rgba(0,0,0,.05), inset 2px 2px 2px 0 #FFFFFF, 0 8px 40px 0 rgba(0,0,0,.1); }
+  .glass > div { height: 100%; border-radius: 12px; background: #fff; padding: 12px; font-family: var(--font-ui); font-size: 12px; color: var(--ui-ink); }
+  .insight-card { width: 240px; border-radius: 8px; background: rgba(255,255,255,.85); backdrop-filter: blur(10px); box-shadow: 0 0 10px 0 rgba(0,0,0,.1); padding: 10px 12px 10px 10px; font-family: var(--font-ui); }
+  .ai-label { font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: -.1px; background: var(--ai-grad); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 2.2s linear infinite; }
+  .pill { height: 20px; border-radius: 4px; display: inline-flex; align-items: center; padding: 0 6px; font-family: var(--font-ui); font-size: 12px; font-weight: 500; }
+  .bubble-user { max-width: 88%; margin-left: auto; background: rgba(79,68,224,.1); border-radius: 14px 14px 2px 14px; padding: 11px 13px; font-family: var(--font-ui); font-size: 13px; line-height: 1.45; letter-spacing: -.1px; color: var(--ui-ink); }
+  .bubble-ai { border-radius: 10px; padding: 11px 12px; background: linear-gradient(135deg, rgba(201,86,255,.10), rgba(255,131,78,.10)); box-shadow: inset 0 0 0 1px rgba(201,86,255,.28); font-family: var(--font-ui); font-size: 13px; line-height: 1.45; color: var(--ui-ink); }
+  .reviewer-tag { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 20px; color: #fff; font-family: var(--font-ui); font-size: 11px; }
+  .comp { padding: 24px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .comp-label { font-size: 12px; color: var(--ui-muted); padding: 0 24px 18px; font-family: var(--font-mono); line-height: 1.6; }
+
+  /* ---------- tokens tables ---------- */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-weight: 500; color: var(--ui-muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: 0; }
+  td code { color: var(--ui-ink-2); }
+  .rad { width: 56px; height: 40px; background: #EEEAFB; border: 1px solid rgba(120,86,255,.5); }
+  .shadow-box { width: 120px; height: 72px; border-radius: 12px; background: #fff; }
+  .space-bar { height: 12px; background: rgba(120,86,255,.35); border-radius: 2px; }
+
+  /* ---------- motion ---------- */
+  .mo { padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+  .mo .stage { height: 110px; border-radius: 8px; background: var(--ui-fill); display: grid; place-items: center; overflow: hidden; position: relative; }
+  .mo .thing { width: 120px; height: 56px; border-radius: 8px; background: #fff; box-shadow: inset 0 0 0 1px #E9E9E9, 0 6px 20px -8px rgba(31,32,35,.16); }
+  .mo .meta b { font-size: 13px; font-weight: 500; }
+  .mo .meta div { font-family: var(--font-mono); font-size: 11px; color: var(--ui-ink-2); margin-top: 4px; line-height: 1.55; }
+  .mo button { align-self: flex-start; font: inherit; font-size: 12px; padding: 5px 10px; border-radius: 100px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  .mo button:hover { background: var(--ui-fill); }
+
+  @keyframes enterUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  @keyframes cardPop { from { opacity: 0; transform: translateY(8px) scale(.94); } to { opacity: 1; transform: none; } }
+  @keyframes popIn { from { opacity: 0; transform: scale(.94) translateY(5px); } to { opacity: 1; transform: none; } }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes textIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes sparkflip { 0%,30% { transform: rotate(0deg); } 62%,100% { transform: rotate(360deg); } }
+  @keyframes shimmer { 0% { background-position: 200% 50%; } 100% { background-position: 0% 50%; } }
+  @keyframes tabProgress { from { width: 0%; } to { width: 100%; } }
+  @keyframes drift { 0% { transform: translate(0,0); animation-timing-function: cubic-bezier(.22,.61,.36,1); } 9% { transform: translate(34px,-16px); animation-timing-function: linear; } 30% { transform: translate(34px,-16px); animation-timing-function: cubic-bezier(.22,.61,.36,1); } 40% { transform: translate(56px,14px); animation-timing-function: linear; } 60% { transform: translate(56px,14px); animation-timing-function: cubic-bezier(.22,.61,.36,1); } 69% { transform: translate(20px,26px); animation-timing-function: linear; } 88% { transform: translate(20px,26px); animation-timing-function: cubic-bezier(.22,.61,.36,1); } 100% { transform: translate(0,0); } }
+  @keyframes dotPulse { 0% { transform: scale(1); opacity: .45; } 70%,100% { transform: scale(2.6); opacity: 0; } }
+  @keyframes drawLine { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .do-dont > div { padding: 18px 20px; font-size: 14px; line-height: 1.6; color: var(--ink-70); }
+  .do-dont h4 { margin: 0 0 8px; font-size: 13px; font-weight: 600; }
+  .do-dont ul { margin: 0; padding-left: 18px; }
+</style>
+</head>
+<body>
+<div class="sg">
+  <aside class="sg-nav">
+    <div class="logo">spica</div>
+    <div class="sub">Design style guide</div>
+    <a href="#overview">Overview</a>
+    <a href="#typography">Typography</a>
+    <a href="#colors">Colors</a>
+    <a href="#palettes">Step palettes</a>
+    <a href="#gradients">Gradients</a>
+    <a href="#components">Components</a>
+    <a href="#layout">Spacing &amp; layout</a>
+    <a href="#radius">Radius &amp; elevation</a>
+    <a href="#motion">Motion</a>
+    <a href="#principles">Principles</a>
+  </aside>
+
+  <main class="sg-main">
+    <!-- OVERVIEW -->
+    <section id="overview">
+      <h1 class="sg-title">Style guide</h1>
+      <p class="lede">The tokens behind the Spica hero and the “How it works” journey: type, color, the Spica Flow wave, components and motion. Click any swatch to copy its value.</p>
+    </section>
+
+    <!-- TYPOGRAPHY -->
+    <section id="typography">
+      <h2 class="sec">Typography</h2>
+      <p class="sec-note">One family does the work: <b>Inter</b>, for marketing type and inside the product mockups, with the system monospace for figures. Headings are set Medium with slightly negative tracking; body text runs Regular with positive tracking.</p>
+
+      <div class="grid g3">
+        <div class="card font-card">
+          <div class="mono" style="color:var(--ui-muted)">Display / marketing</div>
+          <div class="big" style="font-family:var(--font-display);font-weight:500">Inter</div>
+          <div class="chars">Medium 500 · Regular 400<br/><code>"Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif</code></div>
+        </div>
+        <div class="card font-card">
+          <div class="mono" style="color:var(--ui-muted)">Product UI (mockups)</div>
+          <div class="big" style="font-family:var(--font-ui);font-weight:500">Inter</div>
+          <div class="chars">Regular 400 · Medium 500 · Bold 700<br/><code>"Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif</code></div>
+        </div>
+        <div class="card font-card">
+          <div class="mono" style="color:var(--ui-muted)">Figures / deltas</div>
+          <div class="big" style="font-family:var(--font-mono)">B2 · 64</div>
+          <div class="chars">System mono 10–12px<br/><code>ui-monospace, "SFMono-Regular", Consolas, monospace</code></div>
+        </div>
+      </div>
+
+      <h3 class="grp">Marketing scale</h3>
+      <div class="card" style="padding:4px 24px">
+        <div class="spec"><div class="lbl">Display / H1<small>48 / 57.6 · 500 · −0.96px<br/>#1F2023</small></div><div style="font-size:48px;line-height:57.6px;letter-spacing:-.96px;font-weight:500">Measure, improve and certify English</div></div>
+        <div class="spec"><div class="lbl">Section / H2<small>28 / 33.6 · 500 · −0.28px<br/>#1F2023</small></div><div style="font-size:28px;line-height:33.6px;letter-spacing:-.28px;font-weight:500">Get a CEFR level for every skill</div></div>
+        <div class="spec"><div class="lbl">Lead<small>16 / 25.6 · 400 · +0.32px<br/>rgba(0,0,0,.7)</small></div><div style="font-size:16px;line-height:25.6px;letter-spacing:.32px;color:var(--ink-70);max-width:483px">Take a placement test from home. AI scores each answer and gives a CEFR level for speaking, listening, reading and writing.</div></div>
+        <div class="spec"><div class="lbl">Body / Tag<small>14 / 21 · 400 · +0.28px<br/>rgba(0,0,0,.7)</small></div><div style="font-size:14px;line-height:21px;letter-spacing:.28px;color:var(--ink-70);max-width:517px">Follow a study plan for your level and get feedback after every answer.</div></div>
+        <div class="spec"><div class="lbl">Button<small>16 / 16 · 500</small></div><div style="font-size:16px;line-height:16px;font-weight:500">Take the free level test</div></div>
+        <div class="spec"><div class="lbl">Card title (link)<small>14 / 16.8 · 500 · +0.28px · underline</small></div><div style="font-size:14px;line-height:16.8px;letter-spacing:.28px;font-weight:500;text-decoration:underline">One 10–90 scale for every test</div></div>
+        <div class="spec"><div class="lbl">Small<small>12 / 20.16 · 400 · +0.24px</small></div><div style="font-size:12px;line-height:20.16px;letter-spacing:.24px;color:var(--ink-70)">Every Spica test reports on the same scale, so you can track progress over time.</div></div>
+        <div class="spec"><div class="lbl">Nav label<small>10 / 16.8 · 400 · +0.2px</small></div><div style="font-size:10px;line-height:16.8px;letter-spacing:.2px;color:var(--ink-70)">Certify</div></div>
+      </div>
+
+      <h3 class="grp">Product UI scale</h3>
+      <div class="card" style="padding:4px 24px;font-family:var(--font-ui)">
+        <div class="spec"><div class="lbl">KPI value<small>38 / 1 · 700 · −0.04em · #2A2A2F</small></div><div style="font-size:38px;line-height:1;font-weight:700;letter-spacing:-.04em;color:var(--ui-ink)">B2</div></div>
+        <div class="spec"><div class="lbl">Chat text<small>13 / 1.45 · 400 · −0.1px · #2A2A2F</small></div><div style="font-size:13px;line-height:1.45;letter-spacing:-.1px;color:var(--ui-ink)">Your fluency improved. You paused a third less than in your last test.</div></div>
+        <div class="spec"><div class="lbl">UI label<small>12 / 1 · 500 · #2A2A2F</small></div><div style="font-size:12px;font-weight:500;color:var(--ui-ink)">Skills</div></div>
+        <div class="spec"><div class="lbl">Insight text<small>11 / 1.4 · 400 · #626266</small></div><div style="font-size:11px;line-height:1.4;color:var(--ui-ink-2)">Writing rose from B1 to B2 over three practice tests.</div></div>
+        <div class="spec"><div class="lbl">Axis / meta<small>11 / 1 · 400 · #9A9AA0</small></div><div style="font-size:11px;color:var(--ui-muted-2)">90 &nbsp; 70 &nbsp; 50 &nbsp; 30 &nbsp; 10</div></div>
+        <div class="spec"><div class="lbl">AI label (shimmer)<small>12–13 / 1 · 500 · gradient text</small></div><div><span class="ai-label" style="font-size:13px">Spica AI</span></div></div>
+      </div>
+    </section>
+
+    <!-- COLORS -->
+    <section id="colors">
+      <h2 class="sec">Colors</h2>
+      <p class="sec-note">A near-white page with very light grey grid lines. The color comes from the gradients and the product accents. Text is a single near-black ink, shown at 70% for body copy.</p>
+
+      <h3 class="grp">Core</h3>
+      <div class="grid g6" data-swatches='[
+        ["Ink","#1F2023","Headings, dark button"],
+        ["Ink 70","rgba(0,0,0,0.7)","Body copy, nav labels"],
+        ["Page","#FAFAFA","Page + section background"],
+        ["Surface","#FFFFFF","Cards, active nav item"],
+        ["Line","#EAEAEA","Grid lines, nav borders"],
+        ["Button soft","rgba(0,0,0,0.07)","Secondary button fill"]]'></div>
+
+      <h3 class="grp">Brand</h3>
+      <div class="grid g6" data-swatches='[
+        ["Violet","#7856FF","Measure accent, chart line"],
+        ["Violet deep","#5F41CF","Active tab (Measure)"],
+        ["Indigo","#4F44E0","Focus ring, user bubble tint"],
+        ["AI magenta","#C956FF","AI gradient start"],
+        ["AI orange","#FF834E","AI gradient end"],
+        ["User bubble","rgba(79,68,224,0.1)","Chat: user message"]]'></div>
+
+      <h3 class="grp">Product UI neutrals</h3>
+      <div class="grid g6" data-swatches='[
+        ["UI ink","#2A2A2F","Mockup primary text"],
+        ["UI ink 2","#626266","Secondary text"],
+        ["Muted","#8F8F91","Placeholders, meta"],
+        ["Muted 2","#9A9AA0","Axis labels"],
+        ["Dot","#B4B4BA","Kebab dots"],
+        ["Skeleton","#D9D9DE","Placeholder blocks"],
+        ["Skeleton 2","#E6E6E9","Placeholder lines"],
+        ["Border","#E9E9E9","Card borders"],
+        ["Grid","#F2F2F2","Chart gridlines"],
+        ["Fill","#F6F6F6","Inputs, chips"],
+        ["Chart area","rgba(120,86,255,0.4)","Area fill → 0 at 85%"],
+        ["Info tint","#F0F9FE","Recording panel"]]'></div>
+
+      <h3 class="grp">Status</h3>
+      <div class="grid g6" data-swatches='[
+        ["Positive","#219464","↑ deltas"],
+        ["Positive bg","#E7F5EE","Positive pill"],
+        ["Negative","#E34F2F","↓ deltas, alerts"],
+        ["Negative bg","#FBEBE7","Negative pill"],
+        ["Cursor · Reviewer","rgb(178,88,110)","Reviewer cursor"],
+        ["Cursor · Trainer","#0D7EA0","Trainer cursor"]]'></div>
+    </section>
+
+    <!-- PRODUCT PALETTES -->
+    <section id="palettes">
+      <h2 class="sec">Step palettes</h2>
+      <p class="sec-note">Each journey step has a badge (a 1px border wrapped around a light fill, with dark ink text), an accent used for the active rail icon and tab, and a 3–4 color Spica Flow palette for its panel background.</p>
+      <div class="card" id="palette-rows"></div>
+    </section>
+
+    <!-- GRADIENTS -->
+    <section id="gradients">
+      <h2 class="sec">Gradients</h2>
+      <p class="sec-note">The large color fields are the live <b>Spica Flow</b> wave (<code>spica-flow.js</code>, WebGL2), not static images. It is Spica’s own: soft tongues of colour that drift slowly, with a satin shine that slides across them. Each one below runs with the site presets. The smaller gradients are plain CSS.</p>
+
+      <h3 class="grp">Spica Flow waves (live)</h3>
+      <div class="grid g3" id="shader-grid"></div>
+
+      <h3 class="grp">Spica Flow: presets</h3>
+      <div class="card">
+        <table>
+          <tr><th>Use</th><th>Preset</th><th>Overrides</th><th>Colours</th></tr>
+          <tr><td>Homepage hero</td><td><code>hero</code></td><td>none</td><td><code>#D9713D #A95F43 #E0AA52 #DDA084</code></td></tr>
+          <tr><td>About hero</td><td><code>hero</code></td><td>none</td><td><code>#FF7366 #7856FF #AA4BF2 #E29EFF</code></td></tr>
+          <tr><td>Journey steps</td><td><code>step</code></td><td>none; palette swapped with <code>update({ colors })</code></td><td>the step’s wave palette (see Step palettes)</td></tr>
+          <tr><td>About closing banner</td><td><code>step</code></td><td>none</td><td><code>#FFBFB1 #7856FF #5F41CF</code></td></tr>
+          <tr><td>Homepage closing banner</td><td><code>step</code></td><td><code>heading: 20 · ripple: 2.2 · variant: 11</code></td><td><code>#A95F43 #4A6D3F #E0AA52 #8F4D34</code></td></tr>
+        </table>
+      </div>
+
+      <h3 class="grp">Spica Flow: settings</h3>
+      <div class="card">
+        <table>
+          <tr><th>Setting</th><th>What it does</th><th><code>hero</code></th><th><code>step</code></th></tr>
+          <tr><td><code>colors</code></td><td>Up to 4 colours (hex or rgb). With fewer, the last one repeats. The 4th shows only as a highlight.</td><td colspan="2">set per use</td></tr>
+          <tr><td><code>pace</code></td><td>Speed of the movement</td><td><code>2.2</code></td><td><code>1.4</code></td></tr>
+          <tr><td><code>gloss</code></td><td>Strength of the satin shine (0 = matte)</td><td><code>1</code></td><td><code>1</code></td></tr>
+          <tr><td><code>heading</code></td><td>Direction of the colour tongues, in degrees</td><td><code>272</code></td><td><code>282</code></td></tr>
+          <tr><td><code>ripple</code></td><td>How many tongues run across the field (0 = broad bands only)</td><td><code>0</code></td><td><code>5.6</code></td></tr>
+          <tr><td><code>zoom</code></td><td>Size of the shapes (higher = smaller)</td><td><code>1.2</code></td><td><code>1.3</code></td></tr>
+          <tr><td><code>flow</code></td><td>How strongly the field bends</td><td><code>0.4</code></td><td><code>0.6</code></td></tr>
+          <tr><td><code>edge</code></td><td>Softness of colour edges (higher = softer)</td><td><code>0.7</code></td><td><code>1.1</code></td></tr>
+          <tr><td><code>turn</code></td><td>How much the whole field slowly turns</td><td><code>0.1</code></td><td><code>0.08</code></td></tr>
+          <tr><td><code>bias</code></td><td>Shifts the bands toward the first two colours</td><td><code>0.35</code></td><td><code>0.55</code></td></tr>
+          <tr><td><code>stack</code></td><td>How many broad bands stack along the direction</td><td><code>3.2</code></td><td><code>1.15</code></td></tr>
+          <tr><td><code>lean</code></td><td>Fades from the 2nd colour to the 1st along the direction</td><td><code>-1.4</code></td><td><code>0</code></td></tr>
+          <tr><td><code>ridge</code></td><td>Holds the 3rd colour in a band across the middle</td><td><code>1</code></td><td><code>0</code></td></tr>
+          <tr><td><code>sink</code></td><td>Lets the 3rd and 4th colours settle toward the far end</td><td><code>0</code></td><td><code>0.9</code></td></tr>
+          <tr><td><code>variant</code></td><td>Changes the starting pattern</td><td><code>28</code></td><td><code>28</code></td></tr>
+          <tr><td><code>quality</code></td><td>Render scale (the field is soft, so half size looks the same)</td><td colspan="2"><code>0.5</code></td></tr>
+        </table>
+      </div>
+      <p class="comp-label" style="padding:10px 0 0">const wave = SpicaFlow.create(canvas, SpicaFlow.presets.step, { colors: [...] });<br/>wave.update({ colors: [...] }) · wave.pause() · wave.play() · wave.stop()<br/>Pauses itself off-screen · holds still for prefers-reduced-motion · falls back to a CSS gradient without WebGL2</p>
+
+      <h3 class="grp">Hero: Spica Flow seen through glass strips</h3>
+      <div class="glass-demo"><canvas id="glass-canvas"></canvas><div class="glass-strips"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <p class="comp-label" style="padding:10px 0 0">16 × 130px glass strips · backdrop-filter: blur(60px) · each strip: linear-gradient(-90deg, rgba(255,255,255,.3) 0%, transparent 79.5%) · wave at opacity .8</p>
+
+      <h3 class="grp">CSS gradients</h3>
+      <div class="grid g4">
+        <div class="gcard"><div class="gfill" style="background:linear-gradient(90deg,#C956FF,#FF834E,#C956FF);background-size:200% 100%;animation:shimmer 2.2s linear infinite"></div><div class="meta"><b>AI shimmer</b><div>linear-gradient(90deg, #C956FF, #FF834E, #C956FF)<br/>size 200% · shimmer 2.2s linear ∞</div></div></div>
+        <div class="gcard"><div class="gfill" style="background:linear-gradient(101deg,#C856FF 0%,#FF824D 100%)"></div><div class="meta"><b>AI border</b><div>linear-gradient(101deg, #C856FF, #FF824D)<br/>1px wrapper on badges + note cards</div></div></div>
+        <div class="gcard"><div class="gfill" style="background:linear-gradient(135deg,rgba(201,86,255,.10),rgba(255,131,78,.10));box-shadow:inset 0 0 0 1px rgba(201,86,255,.28)"></div><div class="meta"><b>AI message tint</b><div>linear-gradient(135deg, #C956FF 10%, #FF834E 10%)<br/>+ inset 1px rgba(201,86,255,.28)</div></div></div>
+        <div class="gcard"><div class="gfill" style="background:#fff;position:relative"><svg viewBox="0 0 300 170" preserveAspectRatio="none" style="width:100%;height:100%"><defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7856FF" stop-opacity=".4"/><stop offset=".85" stop-color="#7856FF" stop-opacity="0"/></linearGradient></defs><path d="M0 90 L60 75 L120 66 L180 120 L240 84 L300 70 L300 170 L0 170Z" fill="url(#ar)"/><path d="M0 90 L60 75 L120 66 L180 120 L240 84 L300 70" fill="none" stroke="#7856FF" stroke-width="2"/></svg></div><div class="meta"><b>Chart area</b><div>#7856FF 40% → 0% at 85%<br/>2px line, round joins</div></div></div>
+      </div>
+    </section>
+
+    <!-- COMPONENTS -->
+    <section id="components">
+      <h2 class="sec">Components</h2>
+      <p class="sec-note">The building blocks of the hero and the journey section.</p>
+
+      <div class="grid g2">
+        <div class="card">
+          <div class="comp">
+            <a class="btn dark" href="#">Book a demo<svg viewBox="0 0 15 12" fill="none"><path d="M5 1.5 9.5 6 5 10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn" href="#">Start free<svg viewBox="0 0 15 12" fill="none"><path d="M5 1.5 9.5 6 5 10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="comp-label">Buttons · h 40 · radius 100 · padding 8 8 8 14 · 16/16 500 · chevron nudges 2px on hover<br/>Primary #1F2023 / white · Secondary rgba(0,0,0,.07) / #1F2023</div>
+        </div>
+        <div class="card">
+          <div class="comp" id="tag-row"></div>
+          <div class="comp-label">Step badge · 1px border wrapper (radius 5) + fill (radius 4) · padding 4 10 4 4 · 22px icon · 14/21</div>
+        </div>
+        <div class="card">
+          <div class="comp"><div class="note-card"><div><a href="#">AI speaking feedback</a><p>See what to fix in your speaking, then try the same question type again.</p></div></div></div>
+          <div class="comp-label">Note card · AI gradient 1px border · radius 8/7 · padding 16 · white 90% over an 8% AI tint</div>
+        </div>
+        <div class="card">
+          <div class="comp" style="align-items:flex-start">
+            <div>
+              <div class="rail-item"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2.5" y="2.5" width="2.6" height="11" rx=".6" stroke="currentColor" stroke-width="1.1"/><rect x="6.7" y="6.5" width="2.6" height="7" rx=".6" stroke="currentColor" stroke-width="1.1"/><rect x="10.9" y="9.5" width="2.6" height="4" rx=".6" stroke="currentColor" stroke-width="1.1"/></svg>Measure</div>
+              <div class="rail-item on"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="6" y="1.8" width="4" height="3.6" rx=".7" stroke="currentColor" stroke-width="1.1"/><rect x="1.8" y="10.6" width="4" height="3.6" rx=".7" stroke="currentColor" stroke-width="1.1"/><rect x="10.2" y="10.6" width="4" height="3.6" rx=".7" stroke="currentColor" stroke-width="1.1"/><path d="M8 5.4v2.4M3.8 10.6V8.6c0-.4.3-.8.8-.8h6.8c.4 0 .8.4.8.8v2" stroke="currentColor" stroke-width="1.1"/></svg>Train</div>
+            </div>
+            <div class="comp-label" style="padding:0;max-width:260px">Step rail item · 88 × 69 · padding 16 8 · 1px #EAEAEA box, borders overlap by 1px · active: white fill + accent icon · sticky at top 62px</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="comp" style="background:linear-gradient(135deg,#ffb4a0,#ffd9b0);border-radius:12px 12px 0 0">
+            <div class="glass"><div><b>Overall level</b><div style="font-size:38px;font-weight:700;letter-spacing:-.04em;margin-top:28px;text-align:center">B2</div></div></div>
+          </div>
+          <div class="comp-label">Glass frame (488 × 488 in the journey) · radius 16 + inner 12 · padding 4 · bg rgba(250,250,250,.5)<br/>shadow: inset .5px white 20%, inset −2 −2 4 rgba(0,0,0,.05), inset 2 2 2 #FFF, 0 8 40 rgba(0,0,0,.1)</div>
+        </div>
+        <div class="card">
+          <div class="comp" style="flex-direction:column;align-items:stretch;gap:10px">
+            <div class="insight-card">
+              <div style="display:flex;gap:6px;align-items:center;margin-bottom:6px">
+                <svg width="16" height="16" viewBox="0 0 16 16" style="animation:sparkflip 2.6s ease-in-out infinite"><path d="M8 1c.3 3.7 3.3 6.7 7 7-3.7.3-6.7 3.3-7 7-.3-3.7-3.3-6.7-7-7 3.7-.3 6.7-3.3 7-7Z" fill="url(#sp)"/><defs><linearGradient id="sp" x1="0" x2="1"><stop stop-color="#C956FF"/><stop offset="1" stop-color="#FF834E"/></linearGradient></defs></svg>
+                <span class="ai-label">Spica AI</span>
+              </div>
+              <div style="font-size:11px;line-height:1.4;color:#626266">Speaking rose 12 points since the placement test.</div>
+              <div style="display:flex;gap:6px;margin-top:8px"><span class="pill" style="background:#E7F5EE;color:#219464">+12</span><span class="pill" style="background:#FBEBE7;color:#E34F2F">−4</span><span class="pill" style="background:#F6F6F6;color:#2A2A2F">+2</span></div>
+            </div>
+          </div>
+          <div class="comp-label">AI insight card · w 220–262 · radius 8 · white 80–85% + blur(10px) · shadow 0 0 10 rgba(0,0,0,.1)<br/>Delta pills · h 20 · radius 4 · 12px 500</div>
+        </div>
+        <div class="card">
+          <div class="comp" style="flex-direction:column;align-items:stretch;gap:12px">
+            <div class="bubble-ai"><span class="ai-label" style="font-size:13px">Spica AI</span><div style="margin-top:6px">Your speaking result is ready: B2 (64).</div></div>
+            <div class="bubble-user">Show me what to practise next.</div>
+          </div>
+          <div class="comp-label">Chat · AI message radius 10 + tint · user bubble radius 14 14 2 14, max-width 88%, rgba(79,68,224,.1)</div>
+        </div>
+        <div class="card">
+          <div class="comp" style="height:120px;position:relative">
+            <div style="position:absolute;left:30px;top:30px;animation:drift 15s ease-in-out infinite"><svg width="16" height="16" viewBox="0 0 20 20"><path d="M1.6.2C1.2-.1.6 0 .3.5.1.6 0 .8 0 1v14c0 .9 1.2 1.4 1.8.7l3.5-4.1c.3-.3.8-.5 1.2-.5H12c.9 0 1.4-1.2.6-1.8L1.6.2Z" fill="rgb(178,88,110)" transform="matrix(.966,-.259,.259,.966,3.15,4.01)"/></svg><span class="reviewer-tag" style="background:rgb(178,88,110);position:absolute;left:15px;top:8px">Reviewer</span></div>
+            <div style="position:absolute;left:200px;top:50px;animation:drift 16s ease-in-out infinite"><svg width="16" height="16" viewBox="0 0 20 20"><path d="M1.6.2C1.2-.1.6 0 .3.5.1.6 0 .8 0 1v14c0 .9 1.2 1.4 1.8.7l3.5-4.1c.3-.3.8-.5 1.2-.5H12c.9 0 1.4-1.2.6-1.8L1.6.2Z" fill="#0D7EA0" transform="matrix(.966,-.259,.259,.966,3.15,4.01)"/></svg><span class="reviewer-tag" style="background:#0D7EA0;position:absolute;left:15px;top:8px">Trainer</span></div>
+          </div>
+          <div class="comp-label">Reviewer cursors · 16px arrow + name pill (h 20, radius 20, 11px) · drift 15s / 16s so they never sync</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYOUT -->
+    <section id="layout">
+      <h2 class="sec">Spacing &amp; layout</h2>
+      <p class="sec-note">A 1344px content width inside 48px page gutters. The journey section is a grid of 1px #EAEAEA lines, with an 88px step rail and two 597px columns.</p>
+      <div class="card">
+        <table>
+          <tr><th>Token</th><th>Value</th><th>Where</th><th style="width:40%">Scale</th></tr>
+          <tr><td>Page gutter</td><td><code>48px</code> (40 @ ≤1440, 32 @ ≤1200, 16 mobile)</td><td>Hero, journey section</td><td><div class="space-bar" style="width:48px"></div></td></tr>
+          <tr><td>Content width</td><td><code>1344px</code></td><td>Hero inner</td><td><div class="space-bar" style="width:100%"></div></td></tr>
+          <tr><td>Hero padding</td><td><code>80px 48px</code></td><td>Hero</td><td><div class="space-bar" style="width:80px"></div></td></tr>
+          <tr><td>Hero gap</td><td><code>80px</code></td><td>Copy → demo</td><td><div class="space-bar" style="width:80px"></div></td></tr>
+          <tr><td>Note offset</td><td><code>40px</code></td><td>Step text → note card</td><td><div class="space-bar" style="width:40px"></div></td></tr>
+          <tr><td>Column inset</td><td><code>40px</code></td><td>Text column side padding</td><td><div class="space-bar" style="width:40px"></div></td></tr>
+          <tr><td>Stack</td><td><code>16px</code></td><td>Tag → headline → copy → button</td><td><div class="space-bar" style="width:16px"></div></td></tr>
+          <tr><td>Stage padding / gutter</td><td><code>16px</code></td><td>Pinned stage, column gap</td><td><div class="space-bar" style="width:16px"></div></td></tr>
+          <tr><td>Tight</td><td><code>8px</code></td><td>Headline → subhead, button group</td><td><div class="space-bar" style="width:8px"></div></td></tr>
+          <tr><td>Step rail</td><td><code>88px</code></td><td>Pinned step links</td><td><div class="space-bar" style="width:88px"></div></td></tr>
+          <tr><td>Journey track</td><td><code>4500px</code>, step markers every <code>707px</code></td><td>Journey section</td><td><span class="mono">switch when marker crosses 50% viewport</span></td></tr>
+          <tr><td>Pinned stage</td><td><code>900px</code> (≈100vh), top 0</td><td>Journey section</td><td></td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- RADIUS -->
+    <section id="radius">
+      <h2 class="sec">Radius &amp; elevation</h2>
+      <div class="grid g2">
+        <div class="card">
+          <table>
+            <tr><th>Radius</th><th>Sample</th><th>Use</th></tr>
+            <tr><td><code>100px</code></td><td><div class="rad" style="border-radius:100px"></div></td><td>Buttons, pills</td></tr>
+            <tr><td><code>16px</code></td><td><div class="rad" style="border-radius:16px"></div></td><td>Glass frame outer</td></tr>
+            <tr><td><code>14 14 2 14</code></td><td><div class="rad" style="border-radius:14px 14px 2px 14px"></div></td><td>User chat bubble</td></tr>
+            <tr><td><code>12px</code></td><td><div class="rad" style="border-radius:12px"></div></td><td>Frame inner, panels</td></tr>
+            <tr><td><code>10px</code></td><td><div class="rad" style="border-radius:10px"></div></td><td>AI message, mini cards</td></tr>
+            <tr><td><code>8px</code></td><td><div class="rad" style="border-radius:8px"></div></td><td>Note, insight cards</td></tr>
+            <tr><td><code>7 / 5 / 4px</code></td><td><div class="rad" style="border-radius:5px"></div></td><td>KPI cards, badges, chips</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <table>
+            <tr><th>Shadow</th><th>Sample</th></tr>
+            <tr><td><b>Glass frame</b><br/><code>inset 0 0 0 .5px #fff3, inset −2 −2 4 #0000000d, inset 2 2 2 #fff, 0 8 40 #0000001a</code></td><td><div class="shadow-box" style="box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),0 0 0 .5px rgba(255,255,255,.2),inset -2px -2px 4px rgba(0,0,0,.05),inset 2px 2px 2px #fff,0 8px 40px rgba(0,0,0,.1)"></div></td></tr>
+            <tr><td><b>Floating card</b><br/><code>0 0 10px rgba(0,0,0,.1)</code></td><td><div class="shadow-box" style="box-shadow:0 0 10px rgba(0,0,0,.1)"></div></td></tr>
+            <tr><td><b>KPI card</b><br/><code>inset 0 0 0 1px #E9E9E9, 0 6 20 −8 rgba(31,32,35,.16)</code></td><td><div class="shadow-box" style="box-shadow:inset 0 0 0 1px #E9E9E9,0 6px 20px -8px rgba(31,32,35,.16)"></div></td></tr>
+            <tr><td><b>Selected KPI</b><br/><code>inset 0 0 0 1.5px #7856FF, 0 0 0 4px rgba(120,86,255,.14)</code></td><td><div class="shadow-box" style="box-shadow:inset 0 0 0 1.5px #7856FF,0 0 0 4px rgba(120,86,255,.14),0 6px 20px -8px rgba(31,32,35,.16)"></div></td></tr>
+            <tr><td><b>Focus ring</b><br/><code>inset 0 0 0 2px #4F44E0, 0 0 0 4px rgba(79,68,224,.2)</code></td><td><div class="shadow-box" style="box-shadow:inset 0 0 0 2px #4F44E0,0 0 0 4px rgba(79,68,224,.2)"></div></td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTION -->
+    <section id="motion">
+      <h2 class="sec">Motion</h2>
+      <p class="sec-note">Elements enter by fading up a short distance with ease-out, staggered by 0.1–0.5s. Small cards pop in with a slight overshoot. Ambient loops run slowly and are deliberately out of sync. Switching sections rebuilds the content, so each intro plays from the start again. Press <b>Replay</b> to watch one.</p>
+      <div class="grid g4" id="motion-grid"></div>
+
+      <h3 class="grp">Timing reference</h3>
+      <div class="card">
+        <table>
+          <tr><th>Pattern</th><th>Value</th></tr>
+          <tr><td>Panel intro stagger</td><td><code>bg 0s → cards .6 / .95 / 1.1s → connectors 1.4s → AI card 1.5s → cursors 2.1s, 5.4s</code></td></tr>
+          <tr><td>AI chat scroll</td><td><code>transform .55s cubic-bezier(.4, 0, .2, 1)</code></td></tr>
+          <tr><td>Typing</td><td><code>phrase chunks (split on , . ; : —) every 140ms</code></td></tr>
+          <tr><td>Hero tab cycle</td><td><code>10s per tab · progress bar linear · hover pauses · click takes over</code></td></tr>
+          <tr><td>Chart reveal</td><td><code>clip width 0→100% · 1.3–1.5s · spline .4 0 .2 1 · begins .3s</code></td></tr>
+          <tr><td>Reviewer cursor</td><td><code>Catmull-Rom path · cosine ease · 7–9s · trail fades over 850ms</code></td></tr>
+          <tr><td>Wave speed</td><td><code>hero 1.79 · journey 1.2 (u_time in seconds)</code></td></tr>
+          <tr><td>Step switch</td><td><code>step marker crosses 50% of viewport, same both directions</code></td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- PRINCIPLES -->
+    <section id="principles">
+      <h2 class="sec">Principles</h2>
+      <div class="do-dont">
+        <div class="card"><h4>Do</h4><ul>
+          <li>Keep surfaces white or #FAFAFA. Let the Spica Flow wave supply the color.</li>
+          <li>Use one step accent per view, carried through its badge, rail icon and background.</li>
+          <li>Reserve the magenta→orange gradient for anything AI.</li>
+          <li>Divide space with 1px #EAEAEA lines rather than heavy cards.</li>
+          <li>Make motion explain a sequence: data first, then insight, then action.</li>
+        </ul></div>
+        <div class="card"><h4>Don’t</h4><ul>
+          <li>Put text directly on the gradient without a glass or white surface behind it.</li>
+          <li>Mix two step palettes in one panel.</li>
+          <li>Use the AI gradient for non-AI features.</li>
+          <li>Loop ambient motion faster than about 2s, or sync multiple loops together.</li>
+          <li>Go darker than #1F2023 or use pure black for text.</li>
+        </ul></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast">Copied</div>
+
+<script src="spica-flow.js"></script>
+<script>
+(() => {
+  const toast = document.getElementById("toast");
+  const copy = (v) => {
+    navigator.clipboard?.writeText(v).catch(() => {});
+    toast.textContent = "Copied " + v;
+    toast.classList.add("on");
+    clearTimeout(copy.t);
+    copy.t = setTimeout(() => toast.classList.remove("on"), 1200);
+  };
+
+  // ---------- swatch grids ----------
+  document.querySelectorAll("[data-swatches]").forEach((grid) => {
+    JSON.parse(grid.dataset.swatches).forEach(([name, val, use]) => {
+      const d = document.createElement("div");
+      d.className = "sw";
+      const translucent = /rgba/.test(val);
+      d.innerHTML = `<div class="chip ${translucent ? "check" : ""}"><i style="background:${val}"></i></div>
+        <div class="meta"><div class="name">${name}</div><div class="val">${val}</div><div class="use">${use}</div></div>`;
+      d.addEventListener("click", () => copy(val));
+      grid.appendChild(d);
+    });
+  });
+
+  // ---------- step palettes ----------
+  const STEPS = [
+    { name: "AI", accent: "#C956FF", tagBorder: "linear-gradient(101deg,#C856FF,#FF824D)", tagFill: "rgba(255,255,255,0.9)", tagInk: "AI gradient", tab: "AI gradient",
+      shader: ["rgb(250,87,72)", "rgb(120,86,255)", "rgb(170,75,242)", "rgb(226,158,255)"] },
+    { name: "Measure", accent: "#7856FF", tagBorder: "rgba(120,86,255,0.5)", tagFill: "#EEEAFB", tagInk: "#2E1670", tab: "#5F41CF",
+      shader: ["rgb(255,191,177)", "rgb(120,86,255)", "rgb(95,65,207)"] },
+    { name: "Improve", accent: "#72BEF4", tagBorder: "rgba(114,190,244,0.5)", tagFill: "#EDF4F9", tagInk: "#1D4B6D", tab: "#5698C7",
+      shader: ["rgb(219,247,244)", "rgb(114,190,244)", "rgb(86,152,199)"] },
+    { name: "Certify", accent: "#3BA974", tagBorder: "rgba(59,169,116,0.5)", tagFill: "#E8F2ED", tagInk: "#205F56", tab: "#2C885C",
+      shader: ["rgb(255,247,242)", "rgb(129,200,166)", "rgb(59,169,116)"] },
+    { name: "Train", accent: "#FF7557", tagBorder: "rgba(255,117,87,0.5)", tagFill: "#FBEDEA", tagInk: "#661D2D", tab: "#CC5849",
+      shader: ["rgb(253,236,200)", "rgb(255,166,147)", "rgb(255,117,87)"] },
+  ];
+  const rows = document.getElementById("palette-rows");
+  const tagRow = document.getElementById("tag-row");
+  const isGrad = (v) => /gradient/.test(v);
+  STEPS.forEach((p) => {
+    const ai = p.name === "AI";
+    const badge = `<span class="badge ${ai ? "ai" : ""}" style="--tb:${p.tagBorder};--tf:${p.tagFill};--ti:${ai ? "#C956FF" : p.tagInk}"><span>${ai ? "<em>Spica AI</em>" : p.name}</span></span>`;
+    tagRow.insertAdjacentHTML("beforeend", badge);
+    const cell = (label, val, note) => `<div class="mini" data-copy="${val}"><b style="background:${isGrad(val) || val === "AI gradient" ? "linear-gradient(101deg,#C856FF,#FF824D)" : val}"></b><em>${label}</em><span>${val}</span>${note ? `<em>${note}</em>` : ""}</div>`;
+    rows.insertAdjacentHTML("beforeend", `<div class="pal">
+      <div>${badge}</div>
+      <div class="pal-swatches">
+        ${cell("Accent / rail icon", p.accent)}
+        ${cell("Badge border", p.tagBorder)}
+        ${cell("Badge fill", p.tagFill)}
+        ${cell("Badge ink", p.tagInk)}
+        <div class="mini"><b style="background:linear-gradient(90deg,${p.shader.join(",")})"></b><em>Wave palette</em><span>${p.shader.map((c) => "#" + c.match(/\d+/g).map((n) => (+n).toString(16).padStart(2, "0")).join("").toUpperCase()).join(" ")}</span></div>
+      </div></div>`);
+  });
+  rows.querySelectorAll("[data-copy]").forEach((el) => el.addEventListener("click", () => copy(el.dataset.copy)));
+
+  // ---------- live Spica waves ----------
+  const HERO_COLORS = ["rgb(255,115,102)", "rgb(120,86,255)", "rgb(170,75,242)", "rgb(226,158,255)"];
+  const shaderGrid = document.getElementById("shader-grid");
+  const hex = (c) => "#" + c.match(/\d+/g).map((n) => (+n).toString(16).padStart(2, "0")).join("").toUpperCase();
+  const addShader = (title, preset, colors, desc) => {
+    const card = document.createElement("div");
+    card.className = "gcard";
+    card.innerHTML = `<canvas></canvas><div class="meta"><b>${title}</b><div>${desc}</div><div class="stops">${colors.map((c) => `<i title="${hex(c)}" style="background:${c}"></i>`).join("")}</div></div>`;
+    shaderGrid.appendChild(card);
+    SpicaFlow.create(card.querySelector("canvas"), SpicaFlow.presets[preset], { colors });
+  };
+  addShader("Hero", "hero", HERO_COLORS, "preset hero · pace 2.2 · ripple 0 · heading 272 · ridge 1 · gloss 1");
+  STEPS.forEach((p) => addShader(p.name + " step", "step", p.shader, "preset step · pace 1.4 · ripple 5.6 · heading 282 · sink .9 · gloss 1"));
+  SpicaFlow.create(document.getElementById("glass-canvas"), SpicaFlow.presets.hero, { colors: HERO_COLORS });
+
+  // ---------- motion demos ----------
+  const MOTION = [
+    ["enterUp", "enterUp .45s ease-out", "opacity 0 → 1 · y 12px → 0<br/>Cards, chat rows"],
+    ["cardPop", "cardPop .5s cubic-bezier(.34,1.4,.5,1)", "y 8px, scale .94 → 1<br/>AI insight cards (overshoot)"],
+    ["popIn", "popIn .35s ease-out", "scale .94, y 5px → 1<br/>Cursors, small chips"],
+    ["textIn", "textIn .5s cubic-bezier(.2,.7,.3,1)", "y 10px → 0<br/>Section copy on switch"],
+    ["fadeIn", "fadeIn .5s ease-out", "opacity only<br/>Backgrounds, connectors"],
+    ["sparkflip", "sparkflip 2.6s ease-in-out infinite", "rest 30% → spin 360° → rest<br/>AI sparkle icon"],
+    ["tabProgress", "tabProgress 10s linear", "width 0 → 100%<br/>Hero tab timer"],
+    ["drift", "drift 15s ease-in-out infinite", "4 rest points, eased hops<br/>Reviewer cursors"],
+  ];
+  const mg = document.getElementById("motion-grid");
+  MOTION.forEach(([name, anim, desc]) => {
+    const card = document.createElement("div");
+    card.className = "card mo";
+    let thing = `<div class="thing" style="animation:${anim} both"></div>`;
+    if (name === "tabProgress") thing = `<div style="width:80%;height:3px;background:#EAEAEA;border-radius:2px;overflow:hidden"><div class="thing" style="width:0;height:100%;border-radius:2px;background:#7856FF;box-shadow:none;animation:${anim} both"></div></div>`;
+    if (name === "sparkflip") thing = `<svg class="thing" width="40" height="40" viewBox="0 0 16 16" style="width:40px;height:40px;background:none;box-shadow:none;animation:${anim}"><path d="M8 1c.3 3.7 3.3 6.7 7 7-3.7.3-6.7 3.3-7 7-.3-3.7-3.3-6.7-7-7 3.7-.3 6.7-3.3 7-7Z" fill="#C956FF"/></svg>`;
+    if (name === "drift") thing = `<span class="thing reviewer-tag" style="width:auto;height:20px;box-shadow:none;background:#0D7EA0;animation:${anim}">Trainer</span>`;
+    card.innerHTML = `<div class="stage">${thing}</div><div class="meta"><b>${name}</b><div>${anim}<br/>${desc}</div></div><button type="button">Replay</button>`;
+    card.querySelector("button").addEventListener("click", () => {
+      const t = card.querySelector(".thing");
+      const a = t.style.animation;
+      t.style.animation = "none"; void t.offsetWidth; t.style.animation = a;
+    });
+    mg.appendChild(card);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+Page: content/recognition/recognition.html
+Title (57 chars): CEFR Certificate for Employers: Spica Recognition | Spica
+Meta  (154 chars): A Spica certificate is a CEFR certificate for employers: a level for each skill, a proctored test, and a code anyone can check online. See what it proves.
+H1 x1: ['A CEFR certificate for employers that anyone can check']
+
+Words 1074 (main content) · prose 806 words in 86 sentences · avg 9.4 words/sentence
+Flesch Reading Ease (prose): 75.4 (fairly easy)
+
+By section:
+    80.3  easy                87 w  (before first H2)
+    70.1  fairly easy        101 w  What does Spica English test recognition mean?
+    85.4  easy               111 w  What does a Spica CEFR certificate for employers show?
+    68.7  plain English       87 w  How do the CEFR levels match the Spica score?
+    70.1  fairly easy        121 w  Is an online English certificate valid for jobs?
+    78.8  fairly easy         55 w  How do employers check a Spica certificate?
+    71.5  fairly easy         84 w  Where does a Spica certificate not fit?
+    77.1  fairly easy        140 w  Questions people ask
+    77.4  fairly easy         20 w  Check a certificate, or earn one
+
+Primary: "CEFR certificate for employers"  count 3  density 1.12%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.37%  Spica English test recognition
+    1x   0.47%  English certificate recognized by employers
+    2x   1.12%  online English certificate valid for jobs
+    1x   0.47%  English test accepted by employers

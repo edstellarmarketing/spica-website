@@ -1,0 +1,31 @@
+Page: content/security/security.html
+Title (59 chars): Proctored English Test Online: Security and Privacy | Spica
+Meta  (152 chars): How Spica runs a proctored English test online: identity checks, camera and screen review by people, consent for face checks, and how long data is kept.
+H1 x1: ['A proctored English test online, with your data protected']
+
+Words 1062 (main content) · prose 795 words in 90 sentences · avg 8.8 words/sentence
+Flesch Reading Ease (prose): 72.5 (fairly easy)
+
+By section:
+    73.5  fairly easy         84 w  (before first H2)
+    80.6  easy               110 w  How does a proctored English test online work at Spica?
+    71.0  fairly easy        132 w  What is recorded, and who decides?
+    84.7  easy                68 w  Do I have to agree to face and voice checks?
+    78.2  fairly easy        100 w  How long does Spica keep test data?
+    60.4  plain English       96 w  What makes Spica a secure online English test?
+    81.8  easy                58 w  How do I report a problem or ask about my data?
+    59.9  fairly difficult   124 w  Questions people ask
+    70.1  fairly easy         23 w  Run secure English tests for your team
+
+Primary: "proctored English test online"  count 3  density 1.13%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.38%  remote proctored English test
+    2x   0.75%  online English test proctoring
+    2x   0.75%  English test data privacy
+    1x   0.38%  secure online English test

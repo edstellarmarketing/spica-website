@@ -1,0 +1,31 @@
+Page: content/organizations.training-providers/organizations.training-providers.html
+Title (57 chars): English Test for Language Schools: Before & After | Spica
+Meta  (155 chars): An English test for language schools and training providers: place learners, test before and after each course on one CEFR scale and show clients the gain.
+H1 x1: ['English test for language schools and training providers']
+
+Words 1008 (main content) · prose 654 words in 78 sentences · avg 8.4 words/sentence
+Flesch Reading Ease (prose): 84.0 (easy)
+
+By section:
+    76.5  fairly easy        116 w  (before first H2)
+    85.6  easy                61 w  Why test before and after each course?
+    76.9  fairly easy         53 w  How does the English test for language schools work?
+    95.7  very easy           15 w  What can training providers do with Spica?
+    85.6  easy                71 w  Which tests do training providers use?
+    77.8  fairly easy         62 w  What does a client report show?
+    93.2  very easy           93 w  How is Spica priced for training providers?
+    83.2  easy                46 w  Can your clients trust the results?
+    84.6  easy               119 w  Questions training providers ask
+    84.9  easy                18 w  Show every client the gain
+
+Primary: "English test for language schools"  count 2  density 0.99%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.3%  CEFR progress test
+    1x    0.5%  English test for training providers
+    1x    0.5%  before and after English test

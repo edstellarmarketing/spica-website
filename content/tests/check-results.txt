@@ -1,0 +1,30 @@
+Page: content/tests/tests.html
+Title (47 chars): Online English Tests for Work and Study | Spica
+Meta  (151 chars): Spica's online English tests check speaking, listening, reading and writing. Six tests, one 10–90 scale and a CEFR level from A1 to C2 for every skill.
+H1 x1: ['Online English tests for work and study']
+
+Words 1397 (main content) · prose 943 words in 98 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 79.2 (fairly easy)
+
+By section:
+    81.6  easy               100 w  (before first H2)
+    78.2  fairly easy        103 w  Which of our online English tests do I need?
+    90.4  very easy          145 w  Compare all six tests
+    77.5  fairly easy         71 w  What does a Spica score mean?
+    72.1  fairly easy        118 w  How do Spica tests work?
+    74.1  fairly easy         70 w  English tests for work and study
+    78.6  fairly easy        127 w  How do I pay for a test?
+    74.7  fairly easy        190 w  Questions people ask
+    85.9  easy                19 w  Find your level, then pick your test
+
+Primary: "online English tests"  count 3  density 0.64%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.29%  types of English tests
+    2x   0.86%  English tests for work and study
+    1x   0.21%  AI-scored English test

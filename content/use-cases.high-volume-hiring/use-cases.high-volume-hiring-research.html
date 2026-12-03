@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High-volume Hiring Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · High-volume hiring · batch 4 · 2 December 2026</div>
+  <h1>High-volume hiring: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free in one pass. The user pre-approved every stage decision in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>High-volume hiring: <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/high-volume-hiring</code></h2></div>
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul>
+      <li>Batch 4 brief; Q5 template (problem → 3 steps → which test → sample report → results placeholder → FAQ → CTA).</li>
+      <li><code>research.html</code> Q5: job to be done "Screen hundreds of applicants a week for spoken English"; best test Speaking &amp; Listening; features "Spreadsheet invites (up to 200), credits, fast AI scoring"; audiences B3, B2; Q5 also lists it as a <b>launch</b> page.</li>
+      <li><code>solutions.ts</code> (recruiters steps, features, example), <code>solutionExtras.ts</code> (recruiters FAQ), <code>tests.ts</code> (Speaking &amp; Listening: 42 questions, 20–35 min, 2 credits), <code>prices.ts</code> (credit bands, <code>SHOW_PRICES=false</code>, pilot).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th></tr></thead>
+      <tbody>
+        <tr><td><b>Audience</b></td><td>BPOs and contact centers (B3), recruiters filling volume roles (B2)</td></tr>
+        <tr><td><b>Job of the page</b></td><td>Own "high-volume English screening"; show bulk invites, a spoken test, cost control and fairness at scale; CTA Book a demo</td></tr>
+        <tr><td><b>Boundary</b></td><td>"BPO English test" belongs to <code>/organizations/bpo-contact-centers</code>; used here only as link text ("BPO and contact centers")</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note"><b>Fact note:</b> Q5 lists "fast AI scoring", but no source states how quickly results arrive. The page says "AI scores every spoken answer" and makes no speed claim.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1:</b> use-case page at <b>/use-cases/high-volume-hiring</b> for BPO and volume recruiters. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul>
+      <li>Five standard US searches on 2 December 2026: "high-volume English screening", "English assessment for high volume hiring", "English screening test volume hiring candidates at scale AI scored", "English language screening for mass recruitment", "volume hiring English test spoken English screening call center".</li>
+      <li><b>No paid SEO tool</b>: volume unknown; difficulty estimated from who appears; search API, not live Google. Check in Google Keyword Planner (US).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead>
+      <tbody>
+        <tr><td><b>high-volume English screening</b> (register)</td><td>Transparent, EduSynch ("English Screening for … High-Volume Hiring"), Pearson Versant PDFs; plus K-12 learner-screening noise</td><td>Buying (B2B)</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low–medium</span></td><td>Exact; only one vendor page uses the phrase</td></tr>
+        <tr><td>English assessment for high-volume hiring</td><td>Pearson Versant (many country copies), eSkill</td><td>Buying</td><td><span class="tag warn">Medium–hard</span></td><td>Pearson-dominated → secondary</td></tr>
+        <tr><td>English language screening for mass recruitment</td><td>Transparent, Pearson blog copies, TestGorilla blog</td><td>Mixed</td><td><span class="tag">Medium</span></td><td>"Mass recruitment" is less common in US English</td></tr>
+        <tr><td>spoken English screening (call center)</td><td>Hirevire article, SmallTalk2Me, Mettl, Talkpush and Testlify case studies, Hyring blog</td><td>Buying + guides</td><td><span class="tag">Medium</span></td><td>Good variant → secondary</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why keep the register keyword</h4><ul>
+        <li>Few provider pages target it; Pearson owns the "assessment" variant.</li>
+        <li>It names the job exactly, and Spica's bulk invites, credits back and spoken test fit it.</li>
+      </ul></div>
+      <div class="card"><h4>Risks</h4><ul>
+        <li>Search results mix in school "English learner screening"; the title adds "for Hiring at Scale" to make intent clear.</li>
+        <li>Volume is unknown; confirm in Keyword Planner.</li>
+      </ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary: "high-volume English screening"</b> (unchanged).<br><b>Secondary:</b> English assessment for high-volume hiring · spoken English screening · volume hiring · screen candidates at scale. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for high-volume English screening, and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Stage 2 searches reused. Six pages read with WebFetch on 2 December 2026 (EduSynch and HackerEarth shared with the pre-employment page).</li>
+      <li><b>Excluded:</b> Pearson Versant PDFs (documents), Pearson blog copies (articles), Hirevire (a long promotional article, kept as a reference only), Testlify / Talkpush / SHL case studies (case-study pages), SmallTalk2Me and Hyring blog posts, K-12 screening reports. Transparent's corporate page redirected to a near-empty page.</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Volume features</th><th>Proof</th><th>FAQ</th></tr></thead>
+      <tbody>
+        <tr><td><b>EduSynch</b></td><td>English Screening for Talent Acquisition and High-Volume Hiring</td><td>~700 · 7</td><td>No setup or grading; large pipelines; any ATS</td><td>Brand logos, SOC 2</td><td>4 Qs</td></tr>
+        <tr><td><b>Pearson Versant</b> (HR professionals)</td><td>Versant by Pearson</td><td>~350 · 3</td><td>"3 million tests a year", results within minutes, remote monitoring</td><td>19 logos, 2 testimonials</td><td>None</td></tr>
+        <tr><td><b>Harver</b> Writing Assessment</td><td>Why Customer Service Teams Can't Afford to Skip Written English Screening</td><td>~550 · 6</td><td>Automated written scoring at any volume, CEFR A1–C2, AI-answer detection</td><td>None</td><td>None</td></tr>
+        <tr><td><b>Mettl</b> Spoken English</td><td>Spoken English Assessment…</td><td>~1,100 · 6</td><td>"Mass assessments" for BPO; AI proctoring</td><td>6,000+ companies, ISO badges</td><td>12 Qs</td></tr>
+        <tr><td><b>HackerEarth</b></td><td>English Proficiency Test: Hire Confident Communicators…</td><td>~1,900 · 14</td><td>50+ ATS integrations</td><td>Logos, % claims</td><td>6 Qs</td></tr>
+        <tr><td><b>Hirevire</b> <small>(reference only)</small></td><td>Call Center &amp; BPO Hiring at Scale…</td><td>~4,000 · 11</td><td>Async voice answers, knockout questions, AI scorecards with human decision</td><td>Third-party stats, ratings</td><td>10 Qs</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Common pattern</h4><ul>
+        <li>Lead with scale ("millions of tests", "thousands a month") and speed</li>
+        <li>ATS integration and proctoring as standard claims</li>
+        <li>Few explain cost control or fairness for applicants</li>
+      </ul></div>
+      <div class="card"><h4>Gaps Spica can fill with real facts</h4><ul>
+        <li><b>Cost control</b>: credits per applicant, credits back for expired invitations and tests stopped before the first question</li>
+        <li><b>Spoken test detail</b>: 42 spoken questions, named question types</li>
+        <li><b>Fairness at scale</b>: same timers, recordings play once, people review every flag, one review request</li>
+        <li><b>A clear 3-step workflow</b> with bulk invites of up to 200</li>
+      </ul></div>
+    </div>
+    <div class="note"><b>Do not copy:</b> scale numbers, speed claims ("results within minutes") and integration counts. Spica has no confirmed figures for these.</div>
+    <h3>Decision</h3>
+    <div class="note good">About <b>950–1,100 words</b> in the Q5 template plus a cost section and a fairness section. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stages 2–3)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://edusynch.com/cefr-level-testing/corporate">EduSynch</a> · <a href="https://www.pearson.com/languages/hr-professionals/versant.html">Pearson Versant HR</a> · <a href="https://harver.com/resources/product-updates/why-customer-service-teams-cant-afford-to-skip-written-english-screening/">Harver</a> · <a href="https://mettl.com/en/test/spoken-english-proficiency-test/">Mettl Spoken English</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a> · <a href="https://hirevire.com/articles/call-center-bpo-hiring">Hirevire</a></li>
+      <li>Excluded: <a href="https://www.pearson.com/content/dam/global-store/global/resources/work/Versant-LSA-English-Writing-Test-Screener-Product-Snapshot.pdf">Versant PDF</a> · <a href="https://testlify.com/customer-success-stories/focus-services/">Testlify case study</a> · <a href="https://www.talkpush.com/case-studies/from-apply-to-job-offer-in-under-24-hours---how-iqor-used-talkscore-ai-to-win-the-race-of-talent">Talkpush case study</a> · <a href="https://www.transparent.com/white-papers/language-screening-tests">Transparent white paper</a></li>
+    </ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes where?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title (57)</td><td>High-Volume English Screening for Hiring at Scale | Spica</td><td>Primary (start)</td></tr>
+        <tr><td>Meta (140)</td><td>High-volume English screening with Spica: invite 200 applicants at a time, test spoken English in 20–35 minutes and shortlist by CEFR level.</td><td>Primary · CEFR</td></tr>
+        <tr><td>Schema</td><td>Organization · BreadcrumbList · Service · HowTo · FAQPage</td><td>Primary as Service name</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Hero + answer block</td><td><b>H1: High-volume English screening for voice and support roles</b></td><td>Primary</td><td>H1 · answer block</td></tr>
+        <tr><td>2</td><td>The problem</td><td>H2: Why is English screening hard at volume?</td><td>English assessment for high-volume hiring</td><td>Pain box</td></tr>
+        <tr><td>3</td><td>3 steps</td><td><b>H2: How does high-volume English screening work?</b></td><td>Primary · screen candidates at scale</td><td>H2 · intro · HowTo · /developers</td></tr>
+        <tr><td>4</td><td>Which test</td><td>H2: Which test works best for volume hiring?</td><td>volume hiring · spoken English screening</td><td>H2 · lead · table · question types</td></tr>
+        <tr><td>5</td><td>Sample report</td><td>H2: What does each applicant report show?</td><td>—</td><td>Ticks · report mock · /samples</td></tr>
+        <tr><td>6</td><td>Cost control (gap)</td><td>H2: How do you keep screening costs under control?</td><td>—</td><td>3 cards · /pricing</td></tr>
+        <tr><td>7</td><td>Fairness (gap)</td><td>H2: Is screening at scale fair to applicants?</td><td>CEFR</td><td>Ticks · CEFR link · /how-ai-is-used, /test-quality</td></tr>
+        <tr><td>8</td><td>Results</td><td>H2: Results from hiring teams at scale</td><td>—</td><td>Labelled example (solutions.ts) · placeholders</td></tr>
+        <tr><td>9</td><td>FAQ (7)</td><td>H2: Questions about screening at volume</td><td>—</td><td>FAQPage</td></tr>
+        <tr><td>10</td><td>CTA</td><td>H2: Screen every applicant the same way</td><td>—</td><td>Book a demo · related links</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Decision</h3>
+    <div class="note good">10 sections; primary in title, meta, H1, answer block and one H2. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>Copy checked for readability, keywords, AEO and GEO</h2></div>
+    <div class="card"><ul><li>Full copy: <code>content/use-cases.high-volume-hiring/content.md</code> · raw results: <code>check-results.txt</code></li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>71.3</b> · lowest 61.9 (hero)</td></tr>
+        <tr><td>Average sentence</td><td>≤ 18 words</td><td><b>9.5</b> · none over 25</td></tr>
+        <tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>0.92 %</b> (3 uses in 974 words)</td></tr>
+        <tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr>
+        <tr><td>Secondary</td><td>1–3 each</td><td>1 · 1 · 2 · 1</td></tr>
+        <tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>57 / 140</b></td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="card"><h4>Fixes after the first run</h4><ul>
+      <li>"English assessment for high-volume hiring" was missing; added to the problem section.</li>
+      <li>"volume hiring" was used 4 times (headings and a table caption); two reworded, now 2.</li>
+      <li>CTA band text scored 50.7; rewritten in shorter words (78.2).</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good">Content ready. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.high-volume-hiring/use-cases.high-volume-hiring.html</code>. Shell from <code>content/home/home.html</code>; Sign in → <code>https://spica.edstellar.com/app/login</code>; no draft banner.</li>
+      <li>Breadcrumbs + BreadcrumbList; dark hero with a decorative bulk-invite card (sample data); steps, test table, question types, report mock, credit cards, fairness list, labelled example and placeholders, FAQ, CTA.</li>
+      <li>JSON-LD: Organization, BreadcrumbList, Service, HowTo, FAQPage.</li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>content_check.py</td><td>Flesch 71.3 · primary 0.92 % · 57 / 140 · all placements OK</td></tr>
+        <tr><td>HTML parse + JSON-LD</td><td>Parses; 5 JSON-LD blocks valid (batch script)</td></tr>
+        <tr><td>Browser 1440 / 390</td><td>Not run: starting the local server on port 8804 was refused by the permission system, and Playwright blocks file:// pages. Layout uses the home page's tested grid and components; run the check before launch.</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>Replace the case-study and quote placeholders, or hide the results block.</li>
+      <li>Confirm whether a single public job link has any applicant limit (the page makes no limit claim).</li>
+      <li>If prices are switched on, the credit card can show "from $3 per credit at 500+ credits".</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b> <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

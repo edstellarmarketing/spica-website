@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact page | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Batch 8 · Contact · 2 December 2026</div>
+  <h1>Contact page: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free on 2 December 2026 with every decision pre-approved by the user. Light research, as the batch brief asked.</p>
+  <div class="pipeline"><a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a><a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a><a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a><a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a><a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a><a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a></div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Contact: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/contact</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 8 input: "contact: Edstellar address and contact details from website/lib/edstellar.ts and site.ts. Light research."</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>website/lib/site.ts</code> (<code>company</code>: legal name Edstellar Inc., address 2785 Rockbrook Dr., Suite 204, Lewisville, Texas 75067, United States; phone +1 682 297 4830; support, sales, privacy and security emails are <b>placeholders</b>)</li><li><code>website/lib/edstellar.ts</code> (Edstellar's other platforms; used only for the "about Edstellar" link context, not listed on this page)</li><li><code>website/app/(site)/contact/page.tsx</code> and <code>components/ContactForm.tsx</code> (live topics: demo, sales, support, privacy; Grievance Officer (India) placeholder)</li><li><code>research.html</code> Q3 (spica.partners@ mailbox for partners), Q5 (Contact /contact · Exists, under Company)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/contact</code>; breadcrumb Home › About › Contact</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>Everyone: buyers, test takers, verifiers, partners, privacy requests</td><td>Q3</td></tr><tr><td><b>Job</b></td><td>Route people to self-serve answers first, then to the right team; show the legal entity and address</td><td>live page</td></tr><tr><td><b>CTA</b></td><td>Write to us (form) · Book a demo</td><td>live page</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul><li>Added a <b>Partners</b> topic and team (new /partners page).</li><li>Kept the live page's Grievance Officer (India) row as a placeholder.</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> /contact routes visitors, offers a fields-only form, and shows Edstellar Inc.'s address and phone.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the contact page rank for?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Starting primary: <b>"contact Spica (brand)"</b>. Light research: two US searches on 2 December 2026.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>WebSearch: "contact Spica English test", "Spica by Edstellar"</li><li>No paid SEO tool. Brand searches have no measurable volume yet.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>What appears</th><th>Note</th></tr></thead><tbody><tr><td>contact Spica English test</td><td>Cambridge Linguaskill and Skills Test contact/enquiry forms, Tracktest providers page, an Upwork forum post</td><td>Spica is not yet indexed for its own name</td></tr><tr><td>Spica by Edstellar</td><td>The star Spica (astronomy sites), a lamp, a wire-harness company, a rocket project</td><td>"Spica" alone is crowded by other meanings, so "Spica by Edstellar" must appear on the page as an entity</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul><li>"contact Spica" stays the primary: it is what a visitor who knows the brand types.</li><li>Pair it with "Spica by Edstellar" and "Edstellar Inc." so search engines link the brand to the company, not the star.</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "contact Spica"</b> (brand; unchanged).<br><b>Secondary:</b> Spica by Edstellar · Edstellar Inc. · send us a message<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking providers</div><h2>Top-ranking service providers</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Brand-only utility page: <b>no service providers rank</b> for "contact Spica". Per the brief, no provider pages were read.</li><li>Pattern reference only (from search snippets): Cambridge English uses a topic-based enquiry form per product; Tracktest lists regional providers and a support email.</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><a href="https://www.cambridgeenglish.org/exams-and-tests/cambridge-english-skills-test/enquiry-form/">Cambridge English Skills Test enquiry form</a> · <a href="https://tracktest.eu/regional-english-test-providers/">Tracktest regional providers</a> (snippets only)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card"><ul><li>Topic select at the top of the form (as Cambridge does) so messages reach the right team</li><li>Self-serve answers before the form (verify, invited, how to take a test, FAQ) to cut support email</li></ul></div>
+    <h3>Analysis</h3>
+    
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>No provider benchmark needed.</b> Short page (about 550 words) with routing, form, address and team list.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Primary 2 words; ~560 words → 2–4 uses.</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>Stage 2</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th><th>Where</th></tr></thead><tbody><tr><td>–</td><td>Head</td><td>Title: Contact Spica | English Tests by Edstellar (42) · Meta (147)</td><td><b>Primary</b> · Spica by Edstellar</td><td>title, meta</td></tr><tr><td>1</td><td>Hero</td><td>H1: Contact Spica</td><td><b>Primary</b> · Spica by Edstellar</td><td>H1, 41-word answer with phone</td></tr><tr><td>2</td><td>Routing</td><td>H2: How can we help?</td><td>–</td><td>6 cards</td></tr><tr><td>3</td><td>Form + address</td><td>H2: Send us a message</td><td>send us a message · Edstellar Inc.</td><td>form (6 topics), address block</td></tr><tr><td>4</td><td>Teams</td><td>H2: Contact Spica by team</td><td><b>Primary</b></td><td>6 team cards (emails are placeholders)</td></tr><tr><td>5</td><td>FAQ (5)</td><td>H2: Questions people ask</td><td>Edstellar Inc.</td><td>FAQPage</td></tr><tr><td>6</td><td>CTA</td><td>H2: Not sure where to start?</td><td>–</td><td>Start free · Book a demo</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><h4>Form fields (no backend)</h4><p style="margin:0">Topic* (Book a demo · Pricing or a quote · Help with my account or a test · Privacy or my data · Becoming a partner · Something else) · Name* · Email* · Organization (optional) · Message* · Consent*</p></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>6 sections</b>; primary in title, meta, H1, answer and one H2.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The contact copy, checked</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Copy: <code>content/contact/content.md</code> · results: <code>content/contact/check-results.txt</code></li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code></li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch</td><td>≥ 60; no section &lt; 50</td><td><b>77.5</b> · lowest 71.6</td></tr><tr><td>Avg sentence</td><td>≤ 18</td><td><b>8.4</b></td></tr><tr><td>Primary density</td><td>0.5–1.5%</td><td><b>1.07%</b> (3 uses, 560 words)</td></tr><tr><td>Placement</td><td>all</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3</td><td>Spica by Edstellar 2 · Edstellar Inc. 3 · send us a message 1</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>42 / 147</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fix after the first run</h4><ul><li>Primary was in no H2; the team section heading is now "Contact Spica by team"</li></ul></div><div class="card"><h4>AEO / GEO</h4><ul><li>41-word answer block with the phone number</li><li>Entity clarity: Spica by Edstellar, Edstellar Inc., Lewisville, Texas</li><li>ContactPage JSON-LD with address and telephone; FAQPage</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Copy approved for build.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built contact page</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li><b>File:</b> <code>content/contact/contact.html</code>; shell from home; Sign in → <code>https://spica.edstellar.com/app/login</code></li><li>Breadcrumbs: Home › About › Contact</li><li>JSON-LD: Organization, BreadcrumbList, ContactPage (Edstellar Inc. address and telephone), FAQPage</li><li>Address in an <code>&lt;address&gt;</code> element; phone as a <code>tel:</code> link</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code>; Python parse and JSON-LD check</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Flesch</td><td>77.5</td></tr><tr><td>Primary</td><td>1.07%, all OK</td></tr><tr><td>Title / meta</td><td>42 / 147</td></tr><tr><td>HTML / JSON-LD</td><td>Parses; 4 blocks valid</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="note"><b>Before it goes live:</b><ul><li>Fill <b>[sales email]</b>, <b>[support email]</b>, <b>[privacy email]</b>, <b>[security email]</b> (all placeholders in <code>site.ts</code>) and <b>[partners email]</b></li><li>Name the <b>Grievance Officer (India)</b> and their email</li><li>Connect the form (the live site opens a mailto link; this build shows a "not connected yet" message)</li><li>Confirm the phone line is staffed for Spica enquiries</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Contact page built and verified.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

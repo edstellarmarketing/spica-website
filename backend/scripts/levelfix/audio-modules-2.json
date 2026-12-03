@@ -1,0 +1,1535 @@
+[
+ {
+  "replaces": "f6db078c-fed8-470f-9f3e-fb68b062fc0c",
+  "content": {
+   "story": "Paradoxically, the town's tourism revenue rose even as visitor numbers fell, since those who did come tended to stay considerably longer and spend more lavishly.",
+   "question": "Why did revenue rise even though fewer people visited?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "visitors stayed longer and spent more",
+    "they stayed longer",
+    "people stayed longer and spent more",
+    "longer stays",
+    "visitors spent more"
+   ]
+  }
+ },
+ {
+  "replaces": "56a65f05-279c-4fcb-a0f2-1d998783c959",
+  "content": {
+   "text": "The little dog barks at the cat."
+  },
+  "answer_set": {
+   "exact": "The little dog barks at the cat."
+  }
+ },
+ {
+  "replaces": "96a0e97a-ffc0-4bd6-96d0-06626fa06e05",
+  "content": {
+   "text": "She's allergic to nuts, so she never eats cake."
+  },
+  "answer_set": {
+   "exact": "She's allergic to nuts, so she never eats cake."
+  }
+ },
+ {
+  "replaces": "48957e81-0610-4d25-a57f-2d54bf112703",
+  "content": {
+   "text": "I'd have finished the report if the printer hadn't broken."
+  },
+  "answer_set": {
+   "exact": "I'd have finished the report if the printer hadn't broken."
+  }
+ },
+ {
+  "replaces": "fa610409-2842-4d75-b294-d4de3c86dfc6",
+  "content": {
+   "text": "The car broke down, so we had to call a mechanic to tow it away."
+  },
+  "answer_set": {
+   "exact": "The car broke down, so we had to call a mechanic to tow it away."
+  }
+ },
+ {
+  "replaces": "06063a0d-f52f-4d94-ad88-1fc8d76ccc48",
+  "content": {
+   "text": "The children were made to tidy their rooms before going out."
+  },
+  "answer_set": {
+   "exact": "The children were made to tidy their rooms before going out."
+  }
+ },
+ {
+  "replaces": "fccf2d9e-384c-47b6-afd0-10e5572b7336",
+  "content": {
+   "text": "The factory has managed to cut its energy bills by a third."
+  },
+  "answer_set": {
+   "exact": "The factory has managed to cut its energy bills by a third."
+  }
+ },
+ {
+  "replaces": "d1181935-059c-42fa-951c-5ec9e798f7a4",
+  "content": {
+   "text": "The library has started lending out laptops to students."
+  },
+  "answer_set": {
+   "exact": "The library has started lending out laptops to students."
+  }
+ },
+ {
+  "replaces": "ba5bde4e-c0c7-4f0c-86f7-958a53c87f50",
+  "content": {
+   "text": "The new office is far more convenient for those who commute by train."
+  },
+  "answer_set": {
+   "exact": "The new office is far more convenient for those who commute by train."
+  }
+ },
+ {
+  "replaces": "5be28571-2274-418a-ae1d-f01e6dcc1c2a",
+  "content": {
+   "text": "The results are expected to be published at the end of the month."
+  },
+  "answer_set": {
+   "exact": "The results are expected to be published at the end of the month."
+  }
+ },
+ {
+  "replaces": "0ab17ef5-f0c1-41c3-afdc-88c4f13a3d11",
+  "content": {
+   "text": "Visitors are kindly requested not to use flash photography."
+  },
+  "answer_set": {
+   "exact": "Visitors are kindly requested not to use flash photography."
+  }
+ },
+ {
+  "replaces": "c2227ec9-2d9c-4c7b-a969-f94b21cd2a5c",
+  "content": {
+   "text": "Unless you book in advance, you're unlikely to get a seat."
+  },
+  "answer_set": {
+   "exact": "Unless you book in advance, you're unlikely to get a seat."
+  }
+ },
+ {
+  "replaces": "8791418b-8602-4013-9435-93dc4729caeb",
+  "content": {
+   "text": "The committee has deferred any decision until the consultation has closed."
+  },
+  "answer_set": {
+   "exact": "The committee has deferred any decision until the consultation has closed."
+  }
+ },
+ {
+  "replaces": "af5f2b3f-05dd-4dc8-bce5-b2f6f5c98530",
+  "content": {
+   "text": "The renovation ended up costing twice as much as originally envisaged."
+  },
+  "answer_set": {
+   "exact": "The renovation ended up costing twice as much as originally envisaged."
+  }
+ },
+ {
+  "replaces": "1903685c-02d7-4981-84af-f131bcb90c2b",
+  "content": {
+   "text": "The unexpected surge in demand caught the suppliers completely off guard."
+  },
+  "answer_set": {
+   "exact": "The unexpected surge in demand caught the suppliers completely off guard."
+  }
+ },
+ {
+  "replaces": "70007547-81e5-49a7-8bfd-d429ea0ef254",
+  "content": {
+   "text": "He maintained an inscrutable silence throughout the entire hearing."
+  },
+  "answer_set": {
+   "exact": "He maintained an inscrutable silence throughout the entire hearing."
+  }
+ },
+ {
+  "replaces": "f244f4d4-a640-4559-a764-08770941e826",
+  "content": {
+   "text": "My cousin sought to minimise the significance of the damning report."
+  },
+  "answer_set": {
+   "exact": "My cousin sought to minimise the significance of the damning report."
+  }
+ },
+ {
+  "replaces": "ad5b06f0-80bf-488f-9d30-6cc5ece7475f",
+  "content": {
+   "text": "My neighbour pointedly declined to elaborate on the glaring discrepancy."
+  },
+  "answer_set": {
+   "exact": "My neighbour pointedly declined to elaborate on the glaring discrepancy."
+  }
+ },
+ {
+  "replaces": "e3cd8bd6-a4e9-4d27-9288-5cc6fbd3b542",
+  "content": {
+   "text": "Only with hindsight did the sheer magnitude of the blunder become apparent."
+  },
+  "answer_set": {
+   "exact": "Only with hindsight did the sheer magnitude of the blunder become apparent."
+  }
+ },
+ {
+  "replaces": "9afce21e-c5d1-4285-bd42-048c8a7cb54b",
+  "content": {
+   "text": "The data are tantalisingly suggestive but by no means conclusive."
+  },
+  "answer_set": {
+   "exact": "The data are tantalisingly suggestive but by no means conclusive."
+  }
+ },
+ {
+  "replaces": "bd093a57-b210-450e-9b6c-bae01912a2b2",
+  "content": {
+   "text": "The witness remained studiously silent when pressed on the matter."
+  },
+  "answer_set": {
+   "exact": "The witness remained studiously silent when pressed on the matter."
+  }
+ },
+ {
+  "replaces": "a19d207a-7308-43c0-a6c5-faa013ba9a13",
+  "content": {
+   "text": "The engineer dismissed the explanation as specious at best."
+  },
+  "answer_set": {
+   "exact": "The engineer dismissed the explanation as specious at best."
+  }
+ },
+ {
+  "replaces": "e755d057-12b0-49b2-9607-375c81c6d418",
+  "content": {
+   "text": "The engineer performed an abrupt volte-face on her earlier assertion."
+  },
+  "answer_set": {
+   "exact": "The engineer performed an abrupt volte-face on her earlier assertion."
+  }
+ },
+ {
+  "replaces": "96cb6eee-f4c4-49d2-809b-8c01b5233f08",
+  "content": {
+   "text": "The festival has become a casualty of its own runaway success."
+  },
+  "answer_set": {
+   "exact": "The festival has become a casualty of its own runaway success."
+  }
+ },
+ {
+  "replaces": "9936a04b-b2ea-4ef5-91d5-2e4bcae5aa17",
+  "content": {
+   "text": "The manager condemned the excuse as flimsy and disingenuous."
+  },
+  "answer_set": {
+   "exact": "The manager condemned the excuse as flimsy and disingenuous."
+  }
+ },
+ {
+  "replaces": "fe96cd70-d541-4e4b-ad85-3fab02f93ec1",
+  "content": {
+   "text": "The manager quietly backtracked on her earlier, more categorical claim."
+  },
+  "answer_set": {
+   "exact": "The manager quietly backtracked on her earlier, more categorical claim."
+  }
+ },
+ {
+  "replaces": "ce7ae906-1844-45fd-9a16-136e17ee4e67",
+  "content": {
+   "text": "The proposal was greeted with polite but unmistakable apathy."
+  },
+  "answer_set": {
+   "exact": "The proposal was greeted with polite but unmistakable apathy."
+  }
+ },
+ {
+  "replaces": "c4f1babe-7044-425a-b2ae-a35845820678",
+  "content": {
+   "text": "The student sought to play down the import of the discovery."
+  },
+  "answer_set": {
+   "exact": "The student sought to play down the import of the discovery."
+  }
+ },
+ {
+  "replaces": "0eb168e4-a927-4e5f-98c4-5e4cb1092299",
+  "content": {
+   "text": "The waiter was conspicuously evasive about the disputed charge."
+  },
+  "answer_set": {
+   "exact": "The waiter was conspicuously evasive about the disputed charge."
+  }
+ },
+ {
+  "replaces": "06d8ee6e-08d1-4c96-bdb2-95c962499db1",
+  "content": {
+   "text": "Shall we meet outside the cinema at seven?",
+   "options": [
+    "I went to the cinema last week.",
+    "Yes, that works for me.",
+    "The film is two hours long."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "4eb25e17-fd53-430b-ba70-c815301859bf",
+  "content": {
+   "text": "Do you know if the warehouse is open on Saturday?",
+   "options": [
+    "It's a very big warehouse.",
+    "I think it's only open in the morning.",
+    "I bought it on Saturday."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "504b3e2d-4c45-4937-aa7a-5e6f6f092a71",
+  "content": {
+   "text": "Could you pick up some milk on your way home?",
+   "options": [
+    "I don't drink tea.",
+    "Sure, I'll stop at the shop near the station.",
+    "The milk was cold."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "5c87fd80-f76e-40e4-8397-32e05c950826",
+  "content": {
+   "text": "Have you been shown how to use the new scanner?",
+   "options": [
+    "Yes, Sarah gave me a quick demonstration this morning.",
+    "The scanner is new.",
+    "I scanned it yesterday."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 0
+  }
+ },
+ {
+  "replaces": "47394eed-7919-4f21-b720-98ce571d8d43",
+  "content": {
+   "text": "The client is threatening to cancel the contract.",
+   "options": [
+    "Then we'd better arrange a meeting before they make a final decision.",
+    "The contract was signed last year.",
+    "Clients are always right."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 0
+  }
+ },
+ {
+  "replaces": "f2f11840-48b5-4c09-bbe2-869317c04ba5",
+  "content": {
+   "text": "These figures don't seem to tally with last quarter's report.",
+   "options": [
+    "The report has twenty pages.",
+    "Let me cross-check them against the original data.",
+    "Last quarter was very busy."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "0de2f32b-e586-459d-983a-1d28275f5de6",
+  "content": {
+   "text": "The guest is complaining that her room hasn't been cleaned.",
+   "options": [
+    "I'll send someone up to see to it straight away.",
+    "Rooms are cleaned every day.",
+    "She arrived yesterday."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 0
+  }
+ },
+ {
+  "replaces": "2b4f5798-2978-4b0e-b4a9-8c77cf8847ee",
+  "content": {
+   "text": "The shipment has been held up at customs again.",
+   "options": [
+    "Customs are very strict.",
+    "Do we know how long the delay is likely to be?",
+    "I shipped it last week."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "0e51dd83-69de-4c3a-93e3-a1e273489634",
+  "content": {
+   "text": "I'm afraid the venue has double-booked our conference room.",
+   "options": [
+    "Then we'll need to find an alternative at short notice.",
+    "The conference was very interesting.",
+    "I booked it twice."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 0
+  }
+ },
+ {
+  "replaces": "13d6fe10-dab9-4e5f-93aa-d227b977b6c9",
+  "content": {
+   "text": "I'm not convinced the new recruit is pulling his weight.",
+   "options": [
+    "He started on Monday.",
+    "Have you broached the subject with him directly?",
+    "Weight training is good exercise."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "fad70733-605b-43a7-913d-7d5753d86745",
+  "content": {
+   "text": "Our report's impartiality has been called into question by the press.",
+   "options": [
+    "We should issue a statement setting out our methodology.",
+    "The press is always busy.",
+    "Reports are usually long."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 0
+  }
+ },
+ {
+  "replaces": "1258def1-510e-4d56-b9c4-c43b5ec58b2d",
+  "content": {
+   "text": "Their latest offer is a far cry from what they proposed in the spring.",
+   "options": [
+    "Spring is my favourite season.",
+    "So it seems they've had second thoughts about the deal.",
+    "They offered us coffee."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "4fcd63a0-6dc5-465a-94cb-1bccc330aa7b",
+  "content": {
+   "groups": [
+    "for two years",
+    "he has",
+    "worked here"
+   ]
+  },
+  "answer_set": {
+   "correct": "He has worked here for two years.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "9cad8ec5-98d5-45ed-a62e-1e3f92801da1",
+  "content": {
+   "groups": [
+    "asked for",
+    "he",
+    "a refund"
+   ]
+  },
+  "answer_set": {
+   "correct": "He asked for a refund.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "b5267b31-a267-4d10-b85c-33928e662e75",
+  "content": {
+   "groups": [
+    "is on",
+    "the meeting",
+    "Monday"
+   ]
+  },
+  "answer_set": {
+   "correct": "The meeting is on Monday.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "c7bfb7cb-384a-4cfd-9c9e-5df2f79bd457",
+  "content": {
+   "groups": [
+    "finished",
+    "they",
+    "the race"
+   ]
+  },
+  "answer_set": {
+   "correct": "They finished the race.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "b54400ed-6fae-413f-b453-d50b457db256",
+  "content": {
+   "groups": [
+    "before the meeting",
+    "she had",
+    "finished the report"
+   ]
+  },
+  "answer_set": {
+   "correct": "She had finished the report before the meeting.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "bda5349e-22e4-4fc8-96a9-2d8efc985506",
+  "content": {
+   "groups": [
+    "is held",
+    "the festival",
+    "every August"
+   ]
+  },
+  "answer_set": {
+   "correct": "The festival is held every August.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "78e1b5c1-6e14-46b7-b58e-f1c1e5c4954a",
+  "content": {
+   "groups": [
+    "managed to finish",
+    "the team",
+    "the report early"
+   ]
+  },
+  "answer_set": {
+   "correct": "The team managed to finish the report early.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "cd0e776b-45ce-4fe7-9f6c-86f65f56adba",
+  "content": {
+   "groups": [
+    "was postponed",
+    "the launch",
+    "until further notice"
+   ]
+  },
+  "answer_set": {
+   "correct": "The launch was postponed until further notice.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "f6a3ce7a-eb6b-414c-ac6e-5a8bd4160e78",
+  "content": {
+   "groups": [
+    "is expected",
+    "the decision",
+    "to be announced tomorrow"
+   ]
+  },
+  "answer_set": {
+   "correct": "The decision is expected to be announced tomorrow.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "7f8d2316-6d14-4631-9b22-1f9ffcc4a16d",
+  "content": {
+   "groups": [
+    "would rather",
+    "many employees",
+    "work flexible hours"
+   ]
+  },
+  "answer_set": {
+   "correct": "Many employees would rather work flexible hours.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "28fc44fd-2daf-4b90-82f8-e49d53e63f9f",
+  "content": {
+   "groups": [
+    "was met with",
+    "the new dress code",
+    "mixed reactions"
+   ]
+  },
+  "answer_set": {
+   "correct": "The new dress code was met with mixed reactions.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "ce055241-ae7e-4de5-b466-091e59e6c85f",
+  "content": {
+   "groups": [
+    "not only",
+    "did sales rise",
+    "but profits also improved"
+   ]
+  },
+  "answer_set": {
+   "correct": "Not only did sales rise, but profits also improved.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "9eef7657-0f3c-4f93-9848-5df6505ae0bc",
+  "content": {
+   "groups": [
+    "should the deal",
+    "fall through",
+    "we'll need a backup plan"
+   ]
+  },
+  "answer_set": {
+   "correct": "Should the deal fall through, we'll need a backup plan.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "c856f13c-44fd-48ec-91cc-e11358639c0b",
+  "content": {
+   "groups": [
+    "raises",
+    "the article",
+    "some thought-provoking questions"
+   ]
+  },
+  "answer_set": {
+   "correct": "The article raises some thought-provoking questions.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "679faf19-5aad-4cc4-9728-6fb57cac10c8",
+  "content": {
+   "groups": [
+    "was persuaded",
+    "to lower the rent",
+    "the landlord"
+   ]
+  },
+  "answer_set": {
+   "correct": "The landlord was persuaded to lower the rent.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "09133ccb-ab06-438c-a9a9-8b62919233d8",
+  "content": {
+   "groups": [
+    "has been diverted",
+    "the marathon route",
+    "because of roadworks"
+   ]
+  },
+  "answer_set": {
+   "correct": "The marathon route has been diverted because of roadworks.",
+   "alternates": [
+    "Because of roadworks, the marathon route has been diverted."
+   ]
+  }
+ },
+ {
+  "replaces": "963e0c57-e750-4cde-ab33-d2aac15237f3",
+  "content": {
+   "groups": [
+    "kept me awake",
+    "the noise",
+    "all night long"
+   ]
+  },
+  "answer_set": {
+   "correct": "The noise kept me awake all night long.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "cdb95f2f-46d1-418b-a488-9283e9770c3d",
+  "content": {
+   "groups": [
+    "is believed",
+    "the update",
+    "to have caused the problem"
+   ]
+  },
+  "answer_set": {
+   "correct": "The update is believed to have caused the problem.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "d7927de3-ae89-41ee-8439-19524a8aa6f6",
+  "content": {
+   "groups": [
+    "had already begun",
+    "the keynote speech",
+    "by the time we arrived"
+   ]
+  },
+  "answer_set": {
+   "correct": "The keynote speech had already begun by the time we arrived.",
+   "alternates": [
+    "By the time we arrived, the keynote speech had already begun."
+   ]
+  }
+ },
+ {
+  "replaces": "9d08ed9a-4c5c-4045-81c6-531d0d4d125d",
+  "content": {
+   "groups": [
+    "has soared",
+    "demand for electric cars",
+    "in recent years"
+   ]
+  },
+  "answer_set": {
+   "correct": "Demand for electric cars has soared in recent years.",
+   "alternates": [
+    "In recent years, demand for electric cars has soared."
+   ]
+  }
+ },
+ {
+  "replaces": "373a5f81-3588-4657-b4d0-1c88769f8f7e",
+  "content": {
+   "groups": [
+    "are encouraged",
+    "employees",
+    "to voice their concerns"
+   ]
+  },
+  "answer_set": {
+   "correct": "Employees are encouraged to voice their concerns.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "a4e9f62a-6bca-41dd-a40d-ec64b5fb09df",
+  "content": {
+   "groups": [
+    "was both",
+    "her argument",
+    "concise and compelling"
+   ]
+  },
+  "answer_set": {
+   "correct": "Her argument was both concise and compelling.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "5f85910d-d195-4d80-925d-600ace950d55",
+  "content": {
+   "groups": [
+    "not only",
+    "was the plan approved",
+    "but it was also praised"
+   ]
+  },
+  "answer_set": {
+   "correct": "Not only was the plan approved, but it was also praised.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "a3c8f8a6-531f-47cc-acc6-d08ede1dbfdf",
+  "content": {
+   "groups": [
+    "are pricing",
+    "soaring rents",
+    "young people out of the city"
+   ]
+  },
+  "answer_set": {
+   "correct": "Soaring rents are pricing young people out of the city.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "553cd7d0-51fe-4e6f-a6f3-66922f0fcfde",
+  "content": {
+   "groups": [
+    "held the audience",
+    "the performance",
+    "spellbound"
+   ]
+  },
+  "answer_set": {
+   "correct": "The performance held the audience spellbound.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "fe95fa2a-ed00-433b-ac98-3adc7243e4e2",
+  "content": {
+   "groups": [
+    "was scrutinised",
+    "the annual budget",
+    "line by line"
+   ]
+  },
+  "answer_set": {
+   "correct": "The annual budget was scrutinised line by line.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "7985c68f-91ff-41a1-b5ef-d9d535d23775",
+  "content": {
+   "groups": [
+    "so engrossing",
+    "was the lecture",
+    "that nobody noticed the time"
+   ]
+  },
+  "answer_set": {
+   "correct": "So engrossing was the lecture that nobody noticed the time.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "70b842c0-bb8e-41c1-9997-fe79c4aa8bf7",
+  "content": {
+   "groups": [
+    "the longer we delay",
+    "the costlier",
+    "the repairs will be"
+   ]
+  },
+  "answer_set": {
+   "correct": "The longer we delay, the costlier the repairs will be.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "f0599002-26fa-42b6-a2f8-26ca50e0cc69",
+  "content": {
+   "groups": [
+    "has injected",
+    "the new manager",
+    "fresh energy into the team"
+   ]
+  },
+  "answer_set": {
+   "correct": "The new manager has injected fresh energy into the team.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "fb6f1ded-6f7e-4082-b63a-0e4dbf4957ca",
+  "content": {
+   "groups": [
+    "far exceeded",
+    "the cost of the renovation",
+    "the original estimate"
+   ]
+  },
+  "answer_set": {
+   "correct": "The cost of the renovation far exceeded the original estimate.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "5be33af4-2c74-40a4-969c-f9e98dee18f5",
+  "content": {
+   "groups": [
+    "had been submitted",
+    "the report",
+    "before the deadline was extended"
+   ]
+  },
+  "answer_set": {
+   "correct": "The report had been submitted before the deadline was extended.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "4c73e757-14a1-44f0-a204-783355481121",
+  "content": {
+   "groups": [
+    "raises",
+    "the study",
+    "pertinent questions about privacy"
+   ]
+  },
+  "answer_set": {
+   "correct": "The study raises pertinent questions about privacy.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "1d751d48-c628-4e9d-a409-a5cd7c2d35ef",
+  "content": {
+   "groups": [
+    "was utterly unprepared",
+    "the board",
+    "for the backlash"
+   ]
+  },
+  "answer_set": {
+   "correct": "The board was utterly unprepared for the backlash.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "378f9bfe-1dce-4359-9ced-606cb46192d6",
+  "content": {
+   "groups": [
+    "voiced misgivings",
+    "the lawyer",
+    "only after scrutinising the contract"
+   ]
+  },
+  "answer_set": {
+   "correct": "The lawyer voiced misgivings only after scrutinising the contract.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "82596173-abb1-4995-bcb4-dce84e83a1aa",
+  "content": {
+   "groups": [
+    "was plunged into darkness",
+    "the meeting",
+    "moments after it began"
+   ]
+  },
+  "answer_set": {
+   "correct": "The meeting was plunged into darkness moments after it began.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "668f32e7-a853-40c1-a2a7-f8f07b207ece",
+  "content": {
+   "groups": [
+    "draws heavily",
+    "the novelist",
+    "on her itinerant childhood"
+   ]
+  },
+  "answer_set": {
+   "correct": "The novelist draws heavily on her itinerant childhood.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "4ea4bd0f-8482-4119-863a-d84d065854a0",
+  "content": {
+   "groups": [
+    "has been sculpted",
+    "the coastline",
+    "by millennia of erosion"
+   ]
+  },
+  "answer_set": {
+   "correct": "The coastline has been sculpted by millennia of erosion.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "fa85a32e-d2f3-4e63-8a05-dad63b02e698",
+  "content": {
+   "groups": [
+    "is receding",
+    "the glacier",
+    "at an alarming rate"
+   ]
+  },
+  "answer_set": {
+   "correct": "The glacier is receding at an alarming rate.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "985830a8-ca74-48a9-82f5-6914af1f97ef",
+  "content": {
+   "groups": [
+    "remain",
+    "the ramifications of the policy",
+    "largely unexplored"
+   ]
+  },
+  "answer_set": {
+   "correct": "The ramifications of the policy remain largely unexplored.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "b875d5d9-21a5-45a4-ba8f-c4192ed5cb9a",
+  "content": {
+   "groups": [
+    "must on no account",
+    "the samples",
+    "be left unrefrigerated"
+   ]
+  },
+  "answer_set": {
+   "correct": "The samples must on no account be left unrefrigerated.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "6698fe51-fe3e-41e8-8f32-65b8f1d52dfa",
+  "content": {
+   "question": "What do you call the money you keep in a bank for the future?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "savings",
+    "your savings"
+   ]
+  }
+ },
+ {
+  "replaces": "d9b975c8-34be-4bd3-95fb-fd600138f8f1",
+  "content": {
+   "question": "What do you call the person who checks tickets on a train?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "conductor",
+    "ticket inspector",
+    "inspector",
+    "guard"
+   ]
+  }
+ },
+ {
+  "replaces": "ff17c41e-98b8-46e9-93a3-ade70e986270",
+  "content": {
+   "question": "What is the word for the money you borrow from a bank to buy a house?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "mortgage",
+    "a mortgage",
+    "home loan"
+   ]
+  }
+ },
+ {
+  "replaces": "573a6308-a912-44c5-8001-aaf29df634c2",
+  "content": {
+   "question": "What is the word for a person who buys and uses goods or services?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "consumer",
+    "customer",
+    "a consumer"
+   ]
+  }
+ },
+ {
+  "replaces": "7d1e8ce7-b71f-43ba-8023-9e6419b5ac3f",
+  "content": {
+   "question": "What do you call the money a company has left after paying all its costs?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "profit",
+    "profits",
+    "net profit"
+   ]
+  }
+ },
+ {
+  "replaces": "143c6c72-2bec-4705-98ed-68a47e45efdf",
+  "content": {
+   "question": "What is the word for a formal written request, for example for a job?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "application",
+    "an application"
+   ]
+  }
+ },
+ {
+  "replaces": "11a21318-76f8-4eec-be58-40c8be480216",
+  "content": {
+   "question": "What is the word for a long period without rain, when crops fail?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "drought",
+    "a drought"
+   ]
+  }
+ },
+ {
+  "replaces": "c2fffc67-9981-4c74-83e2-c6d595c332c1",
+  "content": {
+   "question": "What do you call a person who sees a crime or an accident happen?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "witness",
+    "a witness",
+    "eyewitness"
+   ]
+  }
+ },
+ {
+  "replaces": "57c69766-436c-4e68-9afd-65152c3e9703",
+  "content": {
+   "question": "What is the word for the fixed amount of money someone is paid for their job each year?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "salary",
+    "a salary",
+    "wage",
+    "pay"
+   ]
+  }
+ },
+ {
+  "replaces": "9c4b75df-5511-4e11-9de7-f29c9de7a436",
+  "content": {
+   "question": "What do you call the group of people in court who decide if someone is guilty?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "jury",
+    "the jury",
+    "a jury"
+   ]
+  }
+ },
+ {
+  "replaces": "abd466d8-d05a-4aa2-99f1-30b53a4aefb2",
+  "content": {
+   "question": "What is the word for the air, water and land in which people, animals and plants live?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "environment",
+    "the environment",
+    "nature"
+   ]
+  }
+ },
+ {
+  "replaces": "7b0233a7-50ec-44a8-bc07-3cf26a685dcf",
+  "content": {
+   "question": "What is the word for a sudden, violent shaking of the ground?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "earthquake",
+    "an earthquake",
+    "quake"
+   ]
+  }
+ },
+ {
+  "replaces": "e2503952-2d36-47d8-8de2-65efe0acfb71",
+  "content": {
+   "question": "What is the word for a feeling of worry about something that might happen?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "anxiety",
+    "worry",
+    "nervousness",
+    "unease"
+   ]
+  }
+ },
+ {
+  "replaces": "5a857d6a-4b34-4e18-a897-c149577160f5",
+  "content": {
+   "question": "What is the word for an official document that allows you to drive or to sell alcohol?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "licence",
+    "license",
+    "a licence",
+    "permit"
+   ]
+  }
+ },
+ {
+  "replaces": "f1d9bc50-23cf-41d5-98fa-cf487c751db3",
+  "content": {
+   "question": "What kind of weather do we have when small balls of ice fall from the sky?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "hail",
+    "hailstones",
+    "a hailstorm"
+   ]
+  }
+ },
+ {
+  "replaces": "5fa37fee-cce5-4d1a-9d5a-46293850f17a",
+  "content": {
+   "question": "What adjective describes a person who can speak several languages fluently?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "multilingual",
+    "polyglot"
+   ]
+  }
+ },
+ {
+  "replaces": "7f56e5cc-28f7-458d-b2d4-0b5c9b15cf5d",
+  "content": {
+   "question": "What is the word for a sudden, automatic reaction of the body, such as blinking?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "reflex",
+    "a reflex"
+   ]
+  }
+ },
+ {
+  "replaces": "983ef89e-9559-4bd3-9647-b7821eb41b6a",
+  "content": {
+   "question": "What is the term for the curved path a planet follows around the sun?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "orbit",
+    "its orbit"
+   ]
+  }
+ },
+ {
+  "replaces": "975693f7-0b60-40a7-8aa4-72e54e516eb6",
+  "content": {
+   "question": "What is the word for the gradual wearing away of land by water or wind?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "erosion"
+   ]
+  }
+ },
+ {
+  "replaces": "fbbdcc8d-46d3-42b1-9e86-4c4cc693e8c5",
+  "content": {
+   "question": "What do you call a person who gives money or blood to help others?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "donor",
+    "a donor",
+    "benefactor"
+   ]
+  }
+ },
+ {
+  "replaces": "55d25c3d-f7bc-4e2a-9a9a-11d140f8da3b",
+  "content": {
+   "question": "What is the word for an official count of a country's population?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "census",
+    "a census"
+   ]
+  }
+ },
+ {
+  "replaces": "80b66c9c-4808-4617-8cf9-687e88bd643c",
+  "content": {
+   "question": "What is the word for a sentimental longing for the past?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "nostalgia"
+   ]
+  }
+ },
+ {
+  "replaces": "0266c060-ab45-42e4-9b5d-8bbe4f3e5b37",
+  "content": {
+   "question": "What is the term for a period when a country's economy shrinks for several months?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "recession",
+    "a recession",
+    "downturn",
+    "slump"
+   ]
+  }
+ },
+ {
+  "replaces": "914e7d29-9012-4434-9203-6efdb2362c7b",
+  "content": {
+   "question": "What do you call a person who believes that war and violence are always wrong?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pacifist",
+    "a pacifist"
+   ]
+  }
+ },
+ {
+  "replaces": "3f2a0dd2-0b67-4633-ab58-7db15fe76f1f",
+  "content": {
+   "question": "What adjective describes a judge who does not favour either side?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "impartial",
+    "neutral",
+    "unbiased",
+    "objective"
+   ]
+  }
+ },
+ {
+  "replaces": "7ec8dbe7-52aa-4bb7-b8bf-98def1b166b0",
+  "content": {
+   "question": "What adjective describes someone who is excessively eager to please people in authority?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "obsequious",
+    "sycophantic",
+    "servile",
+    "fawning"
+   ]
+  }
+ },
+ {
+  "replaces": "4d9e676b-8a29-410c-ae2a-136bde3dba5c",
+  "content": {
+   "question": "What word describes something that seems to be found everywhere at the same time?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ubiquitous",
+    "omnipresent"
+   ]
+  }
+ },
+ {
+  "replaces": "d5aa8382-6128-41d4-b523-8921ba0bd271",
+  "content": {
+   "question": "What adjective describes a remark that expresses a great deal in very few words?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pithy",
+    "succinct",
+    "terse",
+    "laconic"
+   ]
+  }
+ },
+ {
+  "replaces": "c7248345-1ef2-4727-981b-d2409ef582b1",
+  "content": {
+   "question": "What is the word for a person who habitually puts off tasks until the last minute?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "procrastinator",
+    "a procrastinator"
+   ]
+  }
+ },
+ {
+  "replaces": "25fba556-31e3-48c9-8e62-ced6523d49fd",
+  "content": {
+   "question": "What adjective describes someone who habitually says very little?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "taciturn",
+    "reticent",
+    "laconic"
+   ]
+  }
+ },
+ {
+  "replaces": "04b69784-ada0-4f9a-9a37-a4dd1830e981",
+  "content": {
+   "question": "What noun describes the use of humour and exaggeration to ridicule people's vices?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "satire"
+   ]
+  }
+ },
+ {
+  "replaces": "802f4b14-a9a5-4406-8c55-d351a00a2217",
+  "content": {
+   "question": "What is the word for a statement so obviously true that it is not worth saying?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "truism",
+    "a truism",
+    "platitude"
+   ]
+  }
+ },
+ {
+  "replaces": "89b04a49-cb9b-4980-8f8b-053363327a56",
+  "content": {
+   "question": "What adjective describes behaviour that is arrogantly superior and disdainful?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "haughty",
+    "supercilious",
+    "condescending",
+    "imperious"
+   ]
+  }
+ },
+ {
+  "replaces": "b890177e-6b18-410e-8e26-b390ac86f611",
+  "content": {
+   "question": "What adjective describes an argument that seems plausible but is actually false?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "specious",
+    "fallacious",
+    "spurious"
+   ]
+  }
+ },
+ {
+  "replaces": "1351d524-e542-47d4-a08f-7ad66d6c6031",
+  "content": {
+   "question": "What adjective describes someone who is far too ready to believe what they are told?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "credulous",
+    "gullible"
+   ]
+  }
+ },
+ {
+  "replaces": "3f258fab-3ab7-4edc-b814-160275cbc1a2",
+  "content": {
+   "question": "What is the word for a temporary official ban on an activity, such as building or trading?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "moratorium",
+    "a moratorium",
+    "embargo"
+   ]
+  }
+ },
+ {
+  "replaces": "07758deb-3b26-4fee-ae67-aec303549b01",
+  "content": {
+   "question": "What adjective describes a person who is extremely unwilling to spend money?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "parsimonious",
+    "miserly",
+    "stingy",
+    "tight-fisted",
+    "frugal"
+   ]
+  }
+ },
+ {
+  "replaces": "3ee69ebb-8394-44b1-9185-3ddb77bfe102",
+  "content": {
+   "question": "What is the word for a formal expression of strong official disapproval?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "censure",
+    "rebuke",
+    "reprimand",
+    "reproach"
+   ]
+  }
+ },
+ {
+  "replaces": "02e40281-fb2c-461b-9aa7-f316106e6508",
+  "content": {
+   "question": "What adjective describes something that lasts only a very short time?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ephemeral",
+    "fleeting",
+    "transient",
+    "transitory"
+   ]
+  }
+ },
+ {
+  "replaces": "31bc7f4f-1bd5-471f-9f03-01c60f720709",
+  "content": {
+   "question": "What adjective describes behaviour that shows a lack of respect for things people consider serious or sacred?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "irreverent",
+    "disrespectful",
+    "flippant"
+   ]
+  }
+ },
+ {
+  "replaces": "023f7ca0-a0be-48c3-860a-14c9733a4b73",
+  "content": {
+   "question": "What adjective describes someone who refuses to compromise or change their position?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "intransigent",
+    "uncompromising",
+    "obstinate",
+    "inflexible",
+    "adamant"
+   ]
+  }
+ }
+]

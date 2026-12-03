@@ -1,0 +1,630 @@
+[
+ {
+  "replaces": "be2c34cb-f023-4273-b6cb-b8733d95e647",
+  "content": {
+   "sentence": "If I ___ (have) more free time, I would learn to play the guitar.",
+   "hint_word": "have"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had"
+   ]
+  }
+ },
+ {
+  "replaces": "01d11084-d8cb-46b2-8c45-394984cb435e",
+  "content": {
+   "sentence": "By the time we arrived at the cinema, the film ___ (already/start).",
+   "hint_word": "already/start",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had already started"
+   ]
+  }
+ },
+ {
+  "replaces": "ba6286c2-5fd0-4c01-8cb1-7f186f77d5ba",
+  "content": {
+   "sentence": "Were the company ___ (relocate) abroad, most of its staff would lose their jobs.",
+   "hint_word": "relocate",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to relocate"
+   ]
+  }
+ },
+ {
+  "replaces": "6e1801d2-4fea-4470-974c-637eed6f7b0f",
+  "content": {
+   "sentence": "The minister refused to comment, ___ (fuel) speculation that she was about to resign.",
+   "hint_word": "fuel"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "fuelling",
+    "fueling"
+   ]
+  }
+ },
+ {
+  "replaces": "091fe536-8d51-4b4c-b129-428d170d56cd",
+  "content": {
+   "sentence": "The council has been criticised for its ___ in dealing with residents' complaints.",
+   "hint_word": "complacent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "complacency"
+   ]
+  }
+ },
+ {
+  "replaces": "0de49334-4c47-4fc8-a95e-a825e33e24e1",
+  "content": {
+   "sentence": "The figures ___ (must/misread); the real numbers are much lower.",
+   "hint_word": "must/misread",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "must have been misread"
+   ]
+  }
+ },
+ {
+  "replaces": "b4713dc1-3599-44c7-b935-85ba7d52eb5f",
+  "content": {
+   "sentence": "The new manager's ___ approach to problems quickly won the trust of the team.",
+   "hint_word": "pragmatism"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pragmatic"
+   ]
+  }
+ },
+ {
+  "replaces": "e4a3c6f2-bed5-41d5-a6f4-8f4f92dd8e3a",
+  "content": {
+   "sentence": "It was not until she read the contract carefully ___ she noticed the hidden fees.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "that"
+   ]
+  }
+ },
+ {
+  "replaces": "2d76dd09-1bb9-4228-ad6b-533c86b4b374",
+  "content": {
+   "sentence": "Rarely ___ (the company/fail) to meet a deadline in its fifty-year history.",
+   "hint_word": "the company/fail",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "has the company failed"
+   ]
+  }
+ },
+ {
+  "replaces": "424e02ac-a273-4109-8780-3d71b4542aff",
+  "content": {
+   "sentence": "The chief executive's ___ remarks about a rival firm were widely reported.",
+   "hint_word": "disparage"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "disparaging"
+   ]
+  }
+ },
+ {
+  "replaces": "33b2f6fb-dc93-408f-8fb7-1c97ccf5453a",
+  "content": {
+   "sentence": "The report was criticised for its ___: it gave no clear answer to any of the questions.",
+   "hint_word": "equivocate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "equivocation"
+   ]
+  }
+ },
+ {
+  "replaces": "d3fddf76-4485-40b4-9ce0-a92c87f302cf",
+  "content": {
+   "sentence": "His ___ attitude to safety rules eventually led to a serious accident.",
+   "hint_word": "nonchalance"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "nonchalant"
+   ]
+  }
+ },
+ {
+  "replaces": "5507cd09-093d-400e-be3f-a894e693d600",
+  "content": {
+   "sentence": "The company's apparently ___ growth came to an abrupt halt last year.",
+   "hint_word": "inexorably"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "inexorable"
+   ]
+  }
+ },
+ {
+  "replaces": "6f774413-97ca-4f0a-8ec9-fdf76c1b3ac5",
+  "content": {
+   "sentence": "The defence lawyer tried to ___ the issue by raising a series of irrelevant details.",
+   "hint_word": "obfuscation"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "obfuscate"
+   ]
+  }
+ },
+ {
+  "replaces": "4fee90d1-83c7-4d37-8696-c5d28f2bbb1c",
+  "content": {
+   "sentence": "The new findings ___ the long-held belief that the disease is purely genetic.",
+   "hint_word": "confounding"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "confound",
+    "confounds"
+   ]
+  }
+ },
+ {
+  "replaces": "52b5d76f-5244-4bd4-bc62-5e5222fe8c04",
+  "content": {
+   "sentence": "Many viewers found the film's ending ___ and deeply unsatisfying.",
+   "hint_word": "contrive"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "contrived"
+   ]
+  }
+ },
+ {
+  "replaces": "b709bde2-0cc8-4550-9bdd-acf935900094",
+  "content": {
+   "sentence": "The union's ___ prolonged the strike by several weeks.",
+   "hint_word": "intransigent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "intransigence"
+   ]
+  }
+ },
+ {
+  "replaces": "7cf201de-3174-4820-aaf8-d0d64a11b43f",
+  "content": {
+   "sentence": "She bore years of hostile criticism with remarkable ___.",
+   "hint_word": "stoic"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "stoicism"
+   ]
+  }
+ },
+ {
+  "replaces": "97b61543-e9d1-4c00-b304-ae952b656fbb",
+  "content": {
+   "sentence": "The inspector gave the documents only a ___ glance before signing them.",
+   "hint_word": "cursorily"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "cursory"
+   ]
+  }
+ },
+ {
+  "replaces": "460d0313-e420-474e-8bed-a411eebe37e4",
+  "content": {
+   "sentence": "The new chairman is known for his ___: he rarely says more than is strictly necessary.",
+   "hint_word": "taciturn"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "taciturnity"
+   ]
+  }
+ },
+ {
+  "replaces": "1cf901bc-5dc5-4f43-b593-9468a8fc18af",
+  "content": {
+   "sentence": "The novel's plot is so ___ that every twist can be seen coming from the first chapter.",
+   "hint_word": "formula"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "formulaic"
+   ]
+  }
+ },
+ {
+  "replaces": "b6975339-ab13-4003-b395-147d3063d5ae",
+  "content": {
+   "sentence": "The proposal was greeted with open ___ by most of the staff.",
+   "hint_word": "derisive"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "derision"
+   ]
+  }
+ },
+ {
+  "replaces": "c40dcc8b-bfb4-4704-af08-7d463b431147",
+  "content": {
+   "sentence": "Their ___ of the agreement led to a lengthy court case.",
+   "hint_word": "repudiate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "repudiation"
+   ]
+  }
+ },
+ {
+  "replaces": "025bed35-1c42-4c70-bea3-f3194b956fe7",
+  "content": {
+   "sentence": "The accounts had been ___ altered to hide the losses from investors.",
+   "hint_word": "surreptitious"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "surreptitiously"
+   ]
+  }
+ },
+ {
+  "replaces": "c26d83e0-54dd-4077-9d33-f4258f071fad",
+  "content": {
+   "sentence": "The museum ___ (visit) by thousands of tourists every year.",
+   "hint_word": "visit",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "is visited"
+   ]
+  }
+ },
+ {
+  "replaces": "5355cdad-ee8f-478e-852a-24e2eea54696",
+  "content": {
+   "sentence": "We need to find a ___ to this problem before Friday.",
+   "hint_word": "solve"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "solution"
+   ]
+  }
+ },
+ {
+  "replaces": "ee6f8994-7e5a-4b11-a9ed-366ec3bb97ed",
+  "content": {
+   "sentence": "Not only ___ (the hotel/offer) free parking, but it also provides airport transfers.",
+   "hint_word": "the hotel/offer",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "does the hotel offer"
+   ]
+  }
+ },
+ {
+  "replaces": "781e4241-8c02-4fea-8cce-e5df71414113",
+  "content": {
+   "sentence": "The new regulations have had a ___ effect on small businesses.",
+   "hint_word": "detriment"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "detrimental"
+   ]
+  }
+ },
+ {
+  "replaces": "ca747c8d-6012-42cb-a287-00878d685069",
+  "content": {
+   "sentence": "The two sides remain far apart, and a ___ seems unlikely before the summer.",
+   "hint_word": "reconcile"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "reconciliation"
+   ]
+  }
+ },
+ {
+  "replaces": "8a2e83d4-6341-44fe-ab83-0b8a58fd2ef5",
+  "content": {
+   "sentence": "The festival's ___ has grown so much that it now attracts visitors from all over the world.",
+   "hint_word": "renowned"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "renown"
+   ]
+  }
+ },
+ {
+  "replaces": "4e46ef89-7d85-4306-a598-e5db69c25a34",
+  "content": {
+   "sentence": "She ___ (promote) last year had she not turned down the offer.",
+   "hint_word": "promote",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "would have been promoted"
+   ]
+  }
+ },
+ {
+  "replaces": "3d59963b-d586-46a6-ac8e-8ea2da0612d6",
+  "content": {
+   "sentence": "The report highlights the ___ between what the company promised and what it delivered.",
+   "hint_word": "discrepant"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "discrepancy"
+   ]
+  }
+ },
+ {
+  "replaces": "ba60a0a2-f651-4b0a-b4e3-29aff8c4e751",
+  "content": {
+   "sentence": "It is essential that the contract ___ (sign) before the end of the month.",
+   "hint_word": "sign",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "be signed"
+   ]
+  }
+ },
+ {
+  "replaces": "1cd065bb-510e-4a6a-8ece-66b33b670d56",
+  "content": {
+   "sentence": "The rumours about the merger proved completely ___.",
+   "hint_word": "found"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unfounded"
+   ]
+  }
+ },
+ {
+  "replaces": "c440d9a2-ce0c-4208-a00a-be41bda1a9a8",
+  "content": {
+   "passage": "Far from being the overnight success it is often portrayed as, the company spent almost a decade on the brink of insolvency. Its founders repeatedly mortgaged their homes to keep it afloat, and two prospective buyers walked away after scrutinising its accounts. Only when a little-known regulation was overturned did demand for its product surge, transforming it within eighteen months into the market leader."
+  },
+  "answer_set": {
+   "key_points": [
+    "the company was not an overnight success: it was close to insolvency for nearly ten years",
+    "the founders mortgaged their homes to keep it running",
+    "two potential buyers withdrew after examining its accounts",
+    "demand rose only after a regulation was overturned, and it became the market leader within eighteen months"
+   ]
+  }
+ },
+ {
+  "replaces": "237e2a40-371b-496a-852f-fe4e55b40bf3",
+  "content": {
+   "passage": "Ostensibly introduced to curb congestion, the city's new levy on private cars has had a more equivocal effect than its proponents anticipated. Traffic in the centre has indeed abated, but much of it has simply been displaced to residential streets on the periphery, where residents now complain of noise and fumes. Critics contend that, absent a commensurate investment in public transport, the scheme penalises those with no viable alternative."
+  },
+  "answer_set": {
+   "key_points": [
+    "the charge on private cars was meant to reduce congestion",
+    "traffic in the city centre has fallen",
+    "much of the traffic has moved to residential streets on the edge of the city, where residents complain",
+    "critics say that without more investment in public transport it punishes people with no other option"
+   ]
+  }
+ },
+ {
+  "replaces": "920137b2-f3e6-4ac6-8e87-85f830be4935",
+  "content": {
+   "sentence": "The committee's report was an ___ critique of the government's handling of the crisis.",
+   "hint_word": "excoriate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "excoriating"
+   ]
+  }
+ },
+ {
+  "replaces": "a4f61f2c-2c3b-4ab5-bdd2-5f8f64355b91",
+  "content": {
+   "sentence": "Her ___ manner masked a fierce determination to win.",
+   "hint_word": "self-effacement"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "self-effacing"
+   ]
+  }
+ },
+ {
+  "replaces": "ac0b3383-b38b-4b52-8286-9d03f66acbbb",
+  "content": {
+   "sentence": "Critics praised the author's ___ prose, which conveys complex ideas in remarkably few words.",
+   "hint_word": "pith"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pithy"
+   ]
+  }
+ },
+ {
+  "replaces": "3ede958b-af4c-4150-b908-b7809c4b280b",
+  "content": {
+   "sentence": "The minister's ___ answers left journalists none the wiser.",
+   "hint_word": "prevaricate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "prevaricating"
+   ]
+  }
+ },
+ {
+  "replaces": "e2a3256e-1cc1-4e00-bf5d-52b5549eeecd",
+  "content": {
+   "sentence": "Years of ___ had left the historic building close to collapse.",
+   "hint_word": "dilapidated"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "dilapidation"
+   ]
+  }
+ },
+ {
+  "replaces": "a7d8a2f1-4a0b-43d2-b91f-19872d267646",
+  "content": {
+   "sentence": "The firm's ___ pricing drove several smaller competitors out of business.",
+   "hint_word": "predator"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "predatory"
+   ]
+  }
+ },
+ {
+  "replaces": "58f3d1a1-fbd8-4535-bf7e-8b2316c14a8a",
+  "content": {
+   "sentence": "Despite the ___ evidence found at his home, the jury found him not guilty.",
+   "hint_word": "incriminate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "incriminating"
+   ]
+  }
+ },
+ {
+  "replaces": "faba23ef-58a5-4bf4-b500-ac8a8e4d1755",
+  "content": {
+   "sentence": "The proposal was ___ dismissed by the board without any discussion.",
+   "hint_word": "summary"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "summarily"
+   ]
+  }
+ },
+ {
+  "replaces": "aaca927d-1c71-433d-9daf-489de5e0401e",
+  "content": {
+   "sentence": "If I ___ (know) you were in town, I would have invited you to dinner.",
+   "hint_word": "know",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had known"
+   ]
+  }
+ },
+ {
+  "replaces": "0e2c84f6-28b4-4108-95f0-68f91f950c59",
+  "content": {
+   "sentence": "The company's ___ to the new regulations has been slow and grudging.",
+   "hint_word": "acquiesce"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "acquiescence"
+   ]
+  }
+ },
+ {
+  "replaces": "4a868562-eb07-4b14-aa4e-86c07fb02dc3",
+  "content": {
+   "sentence": "The results ___ (seem/improve) since the new manager took over.",
+   "hint_word": "seem/improve",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "seem to have improved"
+   ]
+  }
+ },
+ {
+  "replaces": "cafc433f-5467-4aa7-8b6e-d1a3c4180890",
+  "content": {
+   "sentence": "The town's economy is ___ dependent on summer tourism.",
+   "hint_word": "precarious"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "precariously"
+   ]
+  }
+ },
+ {
+  "replaces": "75190d22-69a2-4787-bd2f-452d23d461a6",
+  "content": {
+   "sentence": "The families dismissed the minister's apology as ___.",
+   "hint_word": "ingenuous"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "disingenuous"
+   ]
+  }
+ },
+ {
+  "replaces": "218f8fe7-e999-4b7e-b91d-b0bb17acbe8a",
+  "content": {
+   "sentence": "The building's ___ facade gave no hint of the luxury inside.",
+   "hint_word": "prepossess"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unprepossessing"
+   ]
+  }
+ },
+ {
+  "replaces": "71138ad5-a657-4229-a0e4-2fd34c43f004",
+  "content": {
+   "sentence": "The plan, though ambitious, was ultimately ___ by a lack of funding.",
+   "hint_word": "scupper"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "scuppered"
+   ]
+  }
+ }
+]

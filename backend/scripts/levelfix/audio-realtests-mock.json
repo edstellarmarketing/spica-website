@@ -1,0 +1,957 @@
+[
+ {
+  "replaces": "f726069c-aeec-4557-9cd3-c360c9ccf3e4",
+  "content": {
+   "dialogue": "A: Did you manage to book a hotel for the conference? B: Yes, but the one near the venue was full, so we're staying by the station. A: That's a bit of a walk.",
+   "question": "Where are they staying?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "by the station",
+    "near the station",
+    "at a hotel by the station",
+    "at a hotel near the station",
+    "next to the station"
+   ]
+  }
+ },
+ {
+  "replaces": "9c71b35b-fee6-4177-926b-cfa9479ccab5",
+  "content": {
+   "dialogue": "A: You look tired. B: I've been working late all week because two colleagues are off sick. A: I hope they're back soon.",
+   "question": "Why has B been working late?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "because two colleagues are off sick",
+    "two colleagues are off sick",
+    "two colleagues are ill",
+    "colleagues are off sick",
+    "because colleagues are ill",
+    "two people are off sick"
+   ]
+  }
+ },
+ {
+  "replaces": "fb472378-6ee4-4aa6-84db-4491113fb890",
+  "content": {
+   "dialogue": "A: I gather the merger's back on. B: Ostensibly, though both boards are still haggling over who gets the top job. A: So it could still unravel?",
+   "question": "What could still make the merger fail?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the argument over who gets the top job",
+    "disagreement over who gets the top job",
+    "haggling over the top job",
+    "who gets the top job",
+    "the dispute over the top job",
+    "arguing about the top job"
+   ]
+  }
+ },
+ {
+  "replaces": "5317f068-8852-42ee-b20b-bfaa2d49359b",
+  "content": {
+   "dialogue": "A: How did the chairman take the auditors' report? B: With his usual sangfroid, though I gather he gave the finance team a fearful dressing-down afterwards. A: So the calm was just for show?",
+   "question": "How did the chairman react in private?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "he gave the finance team a dressing-down",
+    "he criticised the finance team severely",
+    "he told off the finance team",
+    "he was angry with the finance team",
+    "he reprimanded the finance team",
+    "he shouted at the finance team"
+   ]
+  }
+ },
+ {
+  "replaces": "a09db5c7-0cc6-4e20-809a-b11fcde5bca5",
+  "content": {
+   "dialogue": "A: Did your pitch to the investors go down well? B: They were scrupulously polite, which in my experience is the kiss of death. A: You think they'll pass, then?",
+   "question": "What does B expect the investors to do?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "turn it down",
+    "reject the pitch",
+    "not invest",
+    "pass",
+    "decline",
+    "say no",
+    "reject it"
+   ]
+  }
+ },
+ {
+  "replaces": "512db7ab-d5e6-4198-9897-60560d2baf65",
+  "content": {
+   "dialogue": "A: Is the renovation nearly done? B: Far from it. Every wall they open seems to harbour some fresh calamity, and the budget's been blown twice over. A: Sounds like a money pit.",
+   "question": "What has happened to the budget?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "it has been exceeded twice over",
+    "it has been blown twice over",
+    "they have spent twice the budget",
+    "it has been overspent twice",
+    "it has gone far over",
+    "it has been exceeded"
+   ]
+  }
+ },
+ {
+  "replaces": "0c47ae41-8ded-4977-9e78-69099b191ef6",
+  "content": {
+   "dialogue": "A: Should we announce the closures before the holidays? B: I'd counsel against it; morale's already fragile, and it would cast a pall over the whole season. A: After the break, then?",
+   "question": "Why does B advise waiting until after the holidays?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "morale is already fragile",
+    "because morale is fragile",
+    "it would spoil the holiday season",
+    "it would cast a pall over the season",
+    "staff morale is low",
+    "it would ruin the holidays"
+   ]
+  }
+ },
+ {
+  "replaces": "19a2a770-fb6c-4819-97e2-47406d55ab45",
+  "content": {
+   "text": "I've been learning Spanish since I moved to Madrid."
+  },
+  "answer_set": {
+   "exact": "I've been learning Spanish since I moved to Madrid."
+  }
+ },
+ {
+  "replaces": "9dec0006-62e6-457e-ac14-62d4d651a3d9",
+  "content": {
+   "text": "If the weather is nice, we'll have a barbecue."
+  },
+  "answer_set": {
+   "exact": "If the weather is nice, we'll have a barbecue."
+  }
+ },
+ {
+  "replaces": "e4c1428c-0cd2-4742-8062-77cc91377d24",
+  "content": {
+   "text": "She asked me whether I had finished the report."
+  },
+  "answer_set": {
+   "exact": "She asked me whether I had finished the report."
+  }
+ },
+ {
+  "replaces": "6fca6a6f-7d27-4271-8528-936448fc58da",
+  "content": {
+   "text": "The museum was built more than two hundred years ago."
+  },
+  "answer_set": {
+   "exact": "The museum was built more than two hundred years ago."
+  }
+ },
+ {
+  "replaces": "36a58b4c-1863-4060-841a-bec0b6d46876",
+  "content": {
+   "text": "He used to play the piano when he was younger."
+  },
+  "answer_set": {
+   "exact": "He used to play the piano when he was younger."
+  }
+ },
+ {
+  "replaces": "280a5203-1c15-4e95-add2-5bb1c4e194d0",
+  "content": {
+   "text": "We had to wait an hour because our flight was delayed."
+  },
+  "answer_set": {
+   "exact": "We had to wait an hour because our flight was delayed."
+  }
+ },
+ {
+  "replaces": "0c7f8fa0-4bf4-4b4e-8e4a-c1934c5c02a0",
+  "content": {
+   "text": "I'm not sure whether the shop is open on Sundays."
+  },
+  "answer_set": {
+   "exact": "I'm not sure whether the shop is open on Sundays."
+  }
+ },
+ {
+  "replaces": "94eb9b67-08d9-41f6-a89c-ef3a6f5cf1ce",
+  "content": {
+   "text": "You'd better take an umbrella in case it rains."
+  },
+  "answer_set": {
+   "exact": "You'd better take an umbrella in case it rains."
+  }
+ },
+ {
+  "replaces": "72a042b5-9405-42ef-b75f-ebd6d376266f",
+  "content": {
+   "text": "The film was so boring that I fell asleep."
+  },
+  "answer_set": {
+   "exact": "The film was so boring that I fell asleep."
+  }
+ },
+ {
+  "replaces": "8f568e63-c530-4bca-a6f4-ad18119aa38d",
+  "content": {
+   "text": "Have you ever been to a concert in the open air?"
+  },
+  "answer_set": {
+   "exact": "Have you ever been to a concert in the open air?"
+  }
+ },
+ {
+  "replaces": "538387e3-1200-493c-827b-55680082ad6b",
+  "content": {
+   "text": "My brother, who lives in Canada, is visiting next month."
+  },
+  "answer_set": {
+   "exact": "My brother, who lives in Canada, is visiting next month."
+  }
+ },
+ {
+  "replaces": "371c9de3-2abc-485d-841d-7cd147964954",
+  "content": {
+   "text": "It's the first time I've tried Japanese food."
+  },
+  "answer_set": {
+   "exact": "It's the first time I've tried Japanese food."
+  }
+ },
+ {
+  "replaces": "911ad936-aac0-4223-bce1-0b9d7fd90126",
+  "content": {
+   "text": "The tickets were cheaper than we had expected."
+  },
+  "answer_set": {
+   "exact": "The tickets were cheaper than we had expected."
+  }
+ },
+ {
+  "replaces": "683dbecc-4b53-4d01-977a-4c4e7fb20fae",
+  "content": {
+   "text": "I'd like to know what time the last train leaves."
+  },
+  "answer_set": {
+   "exact": "I'd like to know what time the last train leaves."
+  }
+ },
+ {
+  "replaces": "e5fbac43-5e9c-47fa-9128-72f57de475e7",
+  "content": {
+   "text": "If I'd known the road was closed, I'd have taken the train."
+  },
+  "answer_set": {
+   "exact": "If I'd known the road was closed, I'd have taken the train."
+  }
+ },
+ {
+  "replaces": "304b3d53-2460-40e7-a294-0df9217fbfbe",
+  "content": {
+   "text": "The proposal is likely to be approved at next week's meeting."
+  },
+  "answer_set": {
+   "exact": "The proposal is likely to be approved at next week's meeting."
+  }
+ },
+ {
+  "replaces": "83d063b8-1746-48b8-afab-7bda751bfa10",
+  "content": {
+   "text": "She's used to working long hours, but this week has been exhausting."
+  },
+  "answer_set": {
+   "exact": "She's used to working long hours, but this week has been exhausting."
+  }
+ },
+ {
+  "replaces": "9929b7f4-b611-4f4c-ab25-cb3c6b6b4308",
+  "content": {
+   "text": "Despite the heavy traffic, we managed to arrive on time."
+  },
+  "answer_set": {
+   "exact": "Despite the heavy traffic, we managed to arrive on time."
+  }
+ },
+ {
+  "replaces": "55454191-8927-4908-bde1-912cec55dd0a",
+  "content": {
+   "text": "The new manager is said to be very demanding but fair."
+  },
+  "answer_set": {
+   "exact": "The new manager is said to be very demanding but fair."
+  }
+ },
+ {
+  "replaces": "57eb8227-cf86-4cf1-b23a-ee73eb0ebdfc",
+  "content": {
+   "text": "Unless the weather improves, the match will have to be postponed."
+  },
+  "answer_set": {
+   "exact": "Unless the weather improves, the match will have to be postponed."
+  }
+ },
+ {
+  "replaces": "fc21729e-23fb-4bcf-9a27-7d359ec7a2dd",
+  "content": {
+   "text": "Soaring property prices have pushed many first-time buyers out of the market altogether."
+  },
+  "answer_set": {
+   "exact": "Soaring property prices have pushed many first-time buyers out of the market altogether."
+  }
+ },
+ {
+  "replaces": "998e6ea6-abd9-4404-970c-6a2ab4b3877e",
+  "content": {
+   "text": "The council's decision to close the library provoked a fierce backlash from residents."
+  },
+  "answer_set": {
+   "exact": "The council's decision to close the library provoked a fierce backlash from residents."
+  }
+ },
+ {
+  "replaces": "ab1cf05d-ce2e-4322-b2c0-0a8e4530e652",
+  "content": {
+   "text": "The findings cast serious doubt on the effectiveness of the current treatment."
+  },
+  "answer_set": {
+   "exact": "The findings cast serious doubt on the effectiveness of the current treatment."
+  }
+ },
+ {
+  "replaces": "8bd5b310-cc25-41af-a344-e68eb0e900ee",
+  "content": {
+   "text": "Had the problem been identified earlier, the damage could have been contained."
+  },
+  "answer_set": {
+   "exact": "Had the problem been identified earlier, the damage could have been contained."
+  }
+ },
+ {
+  "replaces": "a1d20a5c-1929-4f8f-84e4-2b3200d84a1c",
+  "content": {
+   "text": "The auditors unearthed a litany of irregularities that had been concealed for years."
+  },
+  "answer_set": {
+   "exact": "The auditors unearthed a litany of irregularities that had been concealed for years."
+  }
+ },
+ {
+  "replaces": "6eb3c238-9722-44e1-97c1-27366db9bb71",
+  "content": {
+   "text": "Management seemed oblivious to the mounting disquiet among its most loyal staff."
+  },
+  "answer_set": {
+   "exact": "Management seemed oblivious to the mounting disquiet among its most loyal staff."
+  }
+ },
+ {
+  "replaces": "92b8290c-2fef-43d7-bcd5-494020d7d6e4",
+  "content": {
+   "text": "I'd rather stay in tonight because I'm really tired."
+  },
+  "answer_set": {
+   "exact": "I'd rather stay in tonight because I'm really tired."
+  }
+ },
+ {
+  "replaces": "3008bbd3-c97f-49be-9246-93f630fb2d78",
+  "content": {
+   "text": "If I'd known about the traffic, I would have left much earlier."
+  },
+  "answer_set": {
+   "exact": "If I'd known about the traffic, I would have left much earlier."
+  }
+ },
+ {
+  "replaces": "ba56d558-4d65-4058-98f5-6cce4fcc8300",
+  "content": {
+   "text": "The report needs to be checked by someone from the legal team."
+  },
+  "answer_set": {
+   "exact": "The report needs to be checked by someone from the legal team."
+  }
+ },
+ {
+  "replaces": "7022b9f4-a876-4c5e-ac3d-b82953fd2746",
+  "content": {
+   "text": "She's used to giving presentations, so she wasn't nervous at all."
+  },
+  "answer_set": {
+   "exact": "She's used to giving presentations, so she wasn't nervous at all."
+  }
+ },
+ {
+  "replaces": "887770ec-c929-465c-9e39-d14f63ab7902",
+  "content": {
+   "text": "It's no use complaining now; the decision has already been made."
+  },
+  "answer_set": {
+   "exact": "It's no use complaining now; the decision has already been made."
+  }
+ },
+ {
+  "replaces": "37ebc2a2-24f1-4f90-b7e0-531843d2e450",
+  "content": {
+   "text": "The minister's remarks were widely construed as a thinly veiled rebuke to her predecessor."
+  },
+  "answer_set": {
+   "exact": "The minister's remarks were widely construed as a thinly veiled rebuke to her predecessor."
+  }
+ },
+ {
+  "replaces": "1cc650da-9576-49e5-a6e0-6944d17dbaa7",
+  "content": {
+   "text": "His penchant for grandiose projects left the company perilously overextended."
+  },
+  "answer_set": {
+   "exact": "His penchant for grandiose projects left the company perilously overextended."
+  }
+ },
+ {
+  "replaces": "cff74b18-9e5a-4ec7-b228-85a4d452420a",
+  "content": {
+   "text": "Her unflappable demeanour under hostile questioning won her grudging admiration."
+  },
+  "answer_set": {
+   "exact": "Her unflappable demeanour under hostile questioning won her grudging admiration."
+  }
+ },
+ {
+  "replaces": "2d68423c-d9ca-4be8-99d3-5c70dcb626dd",
+  "content": {
+   "text": "The new manager wasted no time in dismantling the department's entrenched hierarchy."
+  },
+  "answer_set": {
+   "exact": "The new manager wasted no time in dismantling the department's entrenched hierarchy."
+  }
+ },
+ {
+  "replaces": "a7ecb874-7ec5-4837-bbcb-1beb51e9dc1f",
+  "content": {
+   "text": "I can't shake the feeling that we're tinkering at the margins of a much deeper problem."
+  },
+  "answer_set": {
+   "exact": "I can't shake the feeling that we're tinkering at the margins of a much deeper problem."
+  }
+ },
+ {
+  "replaces": "bee006ce-4df3-4520-b539-45e8f1654ea1",
+  "content": {
+   "text": "Someone of her calibre should have seen through such a transparent ploy immediately."
+  },
+  "answer_set": {
+   "exact": "Someone of her calibre should have seen through such a transparent ploy immediately."
+  }
+ },
+ {
+  "replaces": "7c9b3740-aa19-429e-bafc-d799654af057",
+  "content": {
+   "text": "Given the litany of changes foisted on staff, it's scarcely surprising that morale has slumped."
+  },
+  "answer_set": {
+   "exact": "Given the litany of changes foisted on staff, it's scarcely surprising that morale has slumped."
+  }
+ },
+ {
+  "replaces": "c6f993b6-e6c3-4830-b811-faad1b476179",
+  "content": {
+   "text": "Let's not get mired in minutiae before we've settled on the broad direction."
+  },
+  "answer_set": {
+   "exact": "Let's not get mired in minutiae before we've settled on the broad direction."
+  }
+ },
+ {
+  "replaces": "0616c4ca-b991-45e2-aa17-908cfe8abec3",
+  "content": {
+   "text": "The negotiations were scuttled by a last-minute dispute over seemingly trivial clauses."
+  },
+  "answer_set": {
+   "exact": "The negotiations were scuttled by a last-minute dispute over seemingly trivial clauses."
+  }
+ },
+ {
+  "replaces": "64d199ba-db97-4992-8fee-afb960514fa2",
+  "content": {
+   "text": "The ceremony descended into farce when the projector malfunctioned yet again."
+  },
+  "answer_set": {
+   "exact": "The ceremony descended into farce when the projector malfunctioned yet again."
+  }
+ },
+ {
+  "replaces": "bbecec5e-39d3-440c-bccb-e55ef22f7a92",
+  "content": {
+   "text": "The full extent of the losses only came to light once the forensic audit was complete."
+  },
+  "answer_set": {
+   "exact": "The full extent of the losses only came to light once the forensic audit was complete."
+  }
+ },
+ {
+  "replaces": "40a1e4ce-f398-4f20-8408-edc652219762",
+  "content": {
+   "text": "Leaving confidential papers on shared desks is an egregious breach of protocol."
+  },
+  "answer_set": {
+   "exact": "Leaving confidential papers on shared desks is an egregious breach of protocol."
+  }
+ },
+ {
+  "replaces": "773e9a91-1218-4e66-a9a5-3420705c787e",
+  "content": {
+   "text": "Should you need any further clarification, my assistant will be only too happy to oblige."
+  },
+  "answer_set": {
+   "exact": "Should you need any further clarification, my assistant will be only too happy to oblige."
+  }
+ },
+ {
+  "replaces": "18b38c23-4b8b-4269-be79-5840a71263ac",
+  "content": {
+   "text": "The ensuing furore prompted the company to withdraw the advertisement within hours."
+  },
+  "answer_set": {
+   "exact": "The ensuing furore prompted the company to withdraw the advertisement within hours."
+  }
+ },
+ {
+  "replaces": "86dcbc9f-75f5-48d5-a971-7cef505402d5",
+  "content": {
+   "text": "The new regulations threaten to impose an onerous burden on smaller businesses."
+  },
+  "answer_set": {
+   "exact": "The new regulations threaten to impose an onerous burden on smaller businesses."
+  }
+ },
+ {
+  "replaces": "0a5f3bd9-dcc4-4a82-bed1-690f3c6f5c13",
+  "content": {
+   "text": "Their prevarication suggests they're quietly courting offers from our competitors."
+  },
+  "answer_set": {
+   "exact": "Their prevarication suggests they're quietly courting offers from our competitors."
+  }
+ },
+ {
+  "replaces": "e1e23587-1345-4bf8-8c66-c88ab3657da1",
+  "content": {
+   "text": "We're amenable to some flexibility on timing, but the price is non-negotiable."
+  },
+  "answer_set": {
+   "exact": "We're amenable to some flexibility on timing, but the price is non-negotiable."
+  }
+ },
+ {
+  "replaces": "0b830d72-8ee6-4431-b9aa-fd4a578aee09",
+  "content": {
+   "text": "Another quarter of declining figures would render the entire strategy untenable."
+  },
+  "answer_set": {
+   "exact": "Another quarter of declining figures would render the entire strategy untenable."
+  }
+ },
+ {
+  "replaces": "8d999889-7572-441f-bbec-2f8325542227",
+  "content": {
+   "text": "What struck me was the cavalier disregard for costs that permeated the whole proposal."
+  },
+  "answer_set": {
+   "exact": "What struck me was the cavalier disregard for costs that permeated the whole proposal."
+  }
+ },
+ {
+  "replaces": "277f3157-8bd5-4c13-9477-1c9a3af9c832",
+  "content": {
+   "text": "Would you mind if I left a bit early today?",
+   "options": [
+    "I left early yesterday.",
+    "Not at all, as long as the report is finished.",
+    "Today is Tuesday."
+   ]
+  },
+  "answer_set": {
+   "correctIndex": 1
+  }
+ },
+ {
+  "replaces": "bed8b2cc-f013-494c-bb54-d86643346370",
+  "content": {
+   "groups": [
+    "since last summer",
+    "I haven't seen",
+    "my cousins"
+   ]
+  },
+  "answer_set": {
+   "correct": "I haven't seen my cousins since last summer.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "02d8db80-56a2-45da-92ba-998c20750ea5",
+  "content": {
+   "groups": [
+    "was built",
+    "the old bridge",
+    "two hundred years ago"
+   ]
+  },
+  "answer_set": {
+   "correct": "The old bridge was built two hundred years ago.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "4b4f186d-21c9-480a-8879-df353b4d4cd7",
+  "content": {
+   "groups": [
+    "unless it stops raining",
+    "we'll have to",
+    "cancel the picnic"
+   ]
+  },
+  "answer_set": {
+   "correct": "Unless it stops raining, we'll have to cancel the picnic.",
+   "alternates": [
+    "We'll have to cancel the picnic unless it stops raining."
+   ]
+  }
+ },
+ {
+  "replaces": "f7dfe51c-050c-4e20-afd5-d8eff06eb4d8",
+  "content": {
+   "groups": [
+    "used to live",
+    "my parents",
+    "in a small village"
+   ]
+  },
+  "answer_set": {
+   "correct": "My parents used to live in a small village.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "99822e9f-dea5-4f81-aa43-248fce603f93",
+  "content": {
+   "groups": [
+    "is expected",
+    "to be completed",
+    "the new stadium",
+    "by next summer"
+   ]
+  },
+  "answer_set": {
+   "correct": "The new stadium is expected to be completed by next summer.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "996b3aeb-2ea2-4b04-bccd-e6f0c1c5795b",
+  "content": {
+   "groups": [
+    "had the car",
+    "checked",
+    "before the trip",
+    "we"
+   ]
+  },
+  "answer_set": {
+   "correct": "We had the car checked before the trip.",
+   "alternates": [
+    "Before the trip, we had the car checked."
+   ]
+  }
+ },
+ {
+  "replaces": "9de33705-42c5-412a-bb07-97911df57375",
+  "content": {
+   "groups": [
+    "belied",
+    "her calm demeanour",
+    "the turmoil",
+    "she felt inside"
+   ]
+  },
+  "answer_set": {
+   "correct": "Her calm demeanour belied the turmoil she felt inside.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "3d8a08ab-e412-4473-a43d-653462659ca2",
+  "content": {
+   "groups": [
+    "was scuppered",
+    "the deal",
+    "at the eleventh hour",
+    "by a legal technicality"
+   ]
+  },
+  "answer_set": {
+   "correct": "The deal was scuppered at the eleventh hour by a legal technicality.",
+   "alternates": [
+    "The deal was scuppered by a legal technicality at the eleventh hour.",
+    "At the eleventh hour, the deal was scuppered by a legal technicality."
+   ]
+  }
+ },
+ {
+  "replaces": "0e28f150-9b1c-4391-a2ba-cea923998b55",
+  "content": {
+   "groups": [
+    "went unheeded",
+    "the repeated warnings",
+    "with disastrous consequences"
+   ]
+  },
+  "answer_set": {
+   "correct": "The repeated warnings went unheeded, with disastrous consequences.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "f95dbe5a-acae-4d10-8c3a-6c17659f9174",
+  "content": {
+   "groups": [
+    "was hammered out",
+    "a compromise",
+    "in the small hours"
+   ]
+  },
+  "answer_set": {
+   "correct": "A compromise was hammered out in the small hours.",
+   "alternates": [
+    "In the small hours, a compromise was hammered out."
+   ]
+  }
+ },
+ {
+  "replaces": "771ad698-6e04-437c-86c5-58644283863b",
+  "content": {
+   "groups": [
+    "remained blissfully unaware",
+    "the staff",
+    "of the impending audit"
+   ]
+  },
+  "answer_set": {
+   "correct": "The staff remained blissfully unaware of the impending audit.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "479d5134-c0ea-47cc-b9dc-dfa81d568f54",
+  "content": {
+   "groups": [
+    "had barely dried",
+    "the ink on the contract",
+    "when prices soared"
+   ]
+  },
+  "answer_set": {
+   "correct": "The ink on the contract had barely dried when prices soared.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "28b21411-6207-44f4-b327-abc46414c307",
+  "content": {
+   "groups": [
+    "was haemorrhaging",
+    "the firm",
+    "talent and market share"
+   ]
+  },
+  "answer_set": {
+   "correct": "The firm was haemorrhaging talent and market share.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "430e597a-aa1a-4180-a88b-60f6e56b9f9e",
+  "content": {
+   "groups": [
+    "hinged on",
+    "the firm's survival",
+    "drastic cost-cutting"
+   ]
+  },
+  "answer_set": {
+   "correct": "The firm's survival hinged on drastic cost-cutting.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "f10beb2a-bd4e-4829-a8ee-1724ef1cb84c",
+  "content": {
+   "groups": [
+    "laid bare",
+    "the published figures",
+    "the scale of the malaise"
+   ]
+  },
+  "answer_set": {
+   "correct": "The published figures laid bare the scale of the malaise.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "76d7b42e-1f93-4706-ac15-465307cc2a0f",
+  "content": {
+   "groups": [
+    "is reputed",
+    "to have spurned",
+    "she",
+    "several lucrative offers"
+   ]
+  },
+  "answer_set": {
+   "correct": "She is reputed to have spurned several lucrative offers.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "f5421aa0-e62d-4ea2-b935-655627b4e6a8",
+  "content": {
+   "groups": [
+    "so cogent",
+    "was his argument",
+    "that nobody demurred"
+   ]
+  },
+  "answer_set": {
+   "correct": "So cogent was his argument that nobody demurred.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "6fc0a425-3c0d-4d1b-8653-0edcd3ab00f1",
+  "content": {
+   "groups": [
+    "prompted",
+    "the clamour for tickets",
+    "the addition of a second show"
+   ]
+  },
+  "answer_set": {
+   "correct": "The clamour for tickets prompted the addition of a second show.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "74ebc2c5-238c-4f20-b9aa-3ceef27e9539",
+  "content": {
+   "groups": [
+    "must never be",
+    "the fire doors",
+    "left ajar"
+   ]
+  },
+  "answer_set": {
+   "correct": "The fire doors must never be left ajar.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "7fa23ae4-ef96-4c80-b08f-1b78cb45e43f",
+  "content": {
+   "groups": [
+    "but for",
+    "the volunteers",
+    "the festival would have foundered"
+   ]
+  },
+  "answer_set": {
+   "correct": "But for the volunteers, the festival would have foundered.",
+   "alternates": [
+    "The festival would have foundered but for the volunteers."
+   ]
+  }
+ },
+ {
+  "replaces": "8e427889-548e-4c68-8240-c8e79aa17310",
+  "content": {
+   "groups": [
+    "glosses over",
+    "the report",
+    "the cost of inaction"
+   ]
+  },
+  "answer_set": {
+   "correct": "The report glosses over the cost of inaction.",
+   "alternates": []
+  }
+ },
+ {
+  "replaces": "a3320574-3d6e-46ef-a163-8a5e24a59e71",
+  "content": {
+   "question": "What do you call the money you pay every month to live in a flat that belongs to someone else?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "rent",
+    "the rent"
+   ]
+  }
+ },
+ {
+  "replaces": "53e9e895-ad9e-428a-991e-ced316a4d352",
+  "content": {
+   "question": "What do you call the time in your life when you stop working because you are older?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "retirement"
+   ]
+  }
+ },
+ {
+  "replaces": "2c1b6cce-8380-4a8b-8f33-b54b61818c48",
+  "content": {
+   "question": "What is the word for a formal written agreement between two or more countries?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "treaty",
+    "a treaty"
+   ]
+  }
+ },
+ {
+  "replaces": "763655c3-f101-4e09-8038-fd624e8f8a26",
+  "content": {
+   "question": "What is the term for the money a company receives from selling its goods, before any costs are taken off?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "revenue",
+    "turnover",
+    "sales revenue",
+    "sales"
+   ]
+  }
+ },
+ {
+  "replaces": "678ab3a4-893c-47ea-b926-47f12fcda440",
+  "content": {
+   "question": "What do you call a remark that seems to praise someone but is really a criticism?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "backhanded compliment",
+    "a backhanded compliment",
+    "left-handed compliment"
+   ]
+  }
+ }
+]

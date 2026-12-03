@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training Needs Analysis Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Use cases · Training needs analysis · 2 December 2026</div>
+  <h1>Training needs analysis: research &amp; content pipeline</h1>
+  <p class="lead">Batch 5 (workforce and education use cases), run hands-free. All six stages were pre-approved by the user in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Training needs analysis <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/training-needs-analysis</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 5 brief: build the use-case page for "Training needs analysis" using the Q5 use-case template (problem → how it works in 3 steps → which test → sample report → results / case study → FAQ → CTA).</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul>
+      <li><code>research.html</code> Q3 (audience B1: Head of L&amp;D / HR, and the L&amp;D coordinator), Q5 use-case table and hierarchy</li>
+      <li><code>website/lib/solutions.ts</code> (companies), <code>solutionExtras.ts</code>, <code>tests.ts</code>, <code>samples.ts</code>, <code>prices.ts</code>, <code>edstellar.ts</code>; <code>understanding-your-score</code> page (report contents)</li>
+      <li><code>content/_pipeline/keyword-register.md</code> (starting primary: "English training needs analysis")</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td><b>URL</b></td><td><code>/use-cases/training-needs-analysis</code> · breadcrumb Home › Use cases › Training needs analysis</td><td>Q5</td></tr>
+        <tr><td><b>Job to be done</b></td><td>Find out who needs English training, and in which skill</td><td>Q5 use-case table</td></tr>
+        <tr><td><b>Audience</b></td><td>B1 Head of L&amp;D / HR (buyer, Tier 1) and the L&amp;D coordinator who shortlists tools</td><td>Q3</td></tr>
+        <tr><td><b>Best test</b></td><td>English Placement (Q5), with 4 Skills Essentials, Professional English and Level Tests as options</td><td>Q5, tests.ts</td></tr>
+        <tr><td><b>Spica features</b></td><td>Bulk or HR-system invites, batches and managers, goal comparison per skill, reports by person, batch and skill, CSV/PDF export</td><td>solutions.ts, score report page</td></tr>
+        <tr><td><b>CTAs</b></td><td><b>Book a demo</b> · <b>Start a 30-day pilot</b> (10 licenses)</td><td>Q3, prices.ts</td></tr>
+        <tr><td><b>Must link to</b></td><td>Test pages, /samples, /organizations/companies, sibling use cases (programs, training impact), /levels</td><td>Q5</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why this page matters</h4><ul><li>Q5 lists it as one of the 3 launch use-case pages (fits Tier 1 B1).</li><li>The Companies page owns "English assessment for employees"; this page owns the TNA job.</li></ul></div>
+      <div class="card"><h4>Constraints</h4><ul><li>No customer results yet: case study is a placeholder.</li><li><code>SHOW_PRICES</code> is false: no figures.</li><li>The codebase doesn't say organizations get a free placement test, so the page doesn't promise one.</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> use-case page for L&amp;D and HR buyers who need to find English gaps before buying training. Main CTA Book a demo, second CTA Start a 30-day pilot.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul>
+      <li>Five standard US web searches on 2 December 2026, one per candidate below.</li>
+      <li><b>No paid SEO tool was available</b>, so search volume is unknown and difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the pick in <b>Google Keyword Planner</b>.</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead>
+      <tbody>
+        <tr><td><b>English training needs analysis</b></td><td>Academic papers (ESP needs analysis), British Council guide articles, few vendor pages</td><td>Learning + buying (HR)</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact job to be done</td></tr>
+        <tr><td>English language needs assessment for employees</td><td>British Council articles, EF assessments, ETS/Cambridge reports, ATD article</td><td>Mixed</td><td><span class="tag">Medium</span></td><td>Good secondary</td></tr>
+        <tr><td>Corporate English level assessment before training</td><td>British Council, EF SET corporate, Cambridge Linguaskill, Preply listicle, London School blog</td><td>Buying</td><td><span class="tag">Medium–hard</span></td><td>Exam brands dominate</td></tr>
+        <tr><td>Language training needs analysis employees</td><td>Preply checklist, ALTA, Council of Europe planning tools, EF</td><td>Learning</td><td><span class="tag">Low–medium</span></td><td>Secondary (language-neutral)</td></tr>
+        <tr><td>English skills gap analysis workforce</td><td>UK government skills reports, OECD, Bell Foundation</td><td>Policy research</td><td><span class="tag">Low</span> but off-intent</td><td>Use as secondary only</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why the register keyword holds</h4><ul><li>Few vendor landing pages target it: results are mostly articles and theses, so a focused page can compete.</li><li>Matches the buyer's own words (Q3 B1 searches list it).</li><li>No collision: Companies owns "English assessment for employees".</li></ul></div>
+      <div class="card"><h4>Risks</h4><ul><li>Volume is probably low and partly academic. The page answers "what is it" clearly so AI answer engines can quote it.</li><li>"Skills gap analysis" searches lean to UK policy reports; use it only as a heading variant.</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "English training needs analysis"</b> (unchanged from the register).<br><b>Secondary:</b> English skills gap analysis · English proficiency audit · English language needs assessment · language training needs analysis<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://englishonline.britishcouncil.org/corporate-communication/articles/how-to-run-an-english-language-proficiency-audit-in-your-team/">British Council: proficiency audit</a> · <a href="https://englishonline.britishcouncil.org/corporate-communication/articles/what-is-english-language-training-for-employees/">British Council: English training for employees</a> · <a href="https://www.td.org/insights/workforce-english-training-customization-to-improve-job-performance-and-achieve-high-roi">ATD</a></li>
+      <li><a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate</a> · <a href="https://www.cambridgeenglish.org/de/exams-and-tests/linguaskill/corporate/">Cambridge Linguaskill</a> · <a href="https://preply.com/en/blog/how-to-identify-language-skills-gaps-in-employees/">Preply checklist</a> · <a href="https://altalang.com/language-testing/definition-process/">ALTA</a> · <a href="https://rm.coe.int/tools-for-planning-language-training/1680886e90">Council of Europe</a></li>
+      <li><a href="https://www.gov.uk/government/publications/skills-england-annual-skills-report-and-sectoral-skills-needs-assessments-2026/skills-england-annual-skills-report-2026">Skills England 2026</a> · <a href="https://www.bell-foundation.org.uk/news/plugging-the-skills-gap-six-esol-recommendations-for-skills-england/">Bell Foundation</a></li>
+    </ul></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "English training needs analysis", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Three searches: the primary plus "…service for companies CEFR level test employees skills gap report", "language needs analysis corporate language training provider assessment" and "employee English assessment platform identify training needs by team placement report".</li>
+      <li><b>Shared read:</b> these six provider pages also serve <code>use-cases.english-training-programs</code> and <code>use-cases.client-facing-readiness</code> (same buyer, same providers).</li>
+      <li><b>Excluded:</b> academic papers and theses; British Council, Preply, Busuu, Bridge and Pearson blog articles; ETS/Cambridge PDF reports; UK government and OECD reports; Preply listicle. The British Council corporate testing page timed out twice; Speexx and Pipplet pages returned 404.</li>
+      <li>"Appears in results", not "ranks #N". Recommend a manual incognito US Google check.</li>
+    </ul></div>
+    <h3>Findings: 6 provider pages</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider page</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>CTA</th><th>FAQ</th></tr></thead>
+      <tbody>
+        <tr><td><b>EF Corporate Learning</b><br><small>/solutions/assessments</small></td><td>Language assessments for organizations at scale</td><td>~650 · 5</td><td>2.2M test takers, 113 countries; anonymous client story (32,000 testers)</td><td>Get started · Book a demo</td><td>None</td></tr>
+        <tr><td><b>Cambridge Linguaskill</b> for employers</td><td>Linguaskill for employers</td><td>~480 · 7</td><td>9 client logos; ALTE, BSI logos; results "from three working days"</td><td>Contact us</td><td>None</td></tr>
+        <tr><td><b>Tracktest</b> English for companies</td><td>English tests for companies</td><td>~400 · 4</td><td>12 client logos, "1,000+ companies", Eaquals/ALTE, one testimonial, GDPR</td><td>Start the free company trial</td><td>None</td></tr>
+        <tr><td><b>ALTA</b> Language Needs Analysis</td><td>Language Needs Analysis</td><td>~500 · 2</td><td>None in body (3-step method: skills per job → level per job → select people)</td><td>Get a free quote</td><td>None</td></tr>
+        <tr><td><b>Versant by Pearson</b> corporate</td><td>Versant by Pearson</td><td>~450 · 2</td><td>~19 client logos, 2 named testimonials, "3 million tests a year", Credly badges</td><td>Speak to an expert</td><td>None</td></tr>
+        <tr><td><b>Edstellar</b> English proficiency assessment services <span class="tag">Sister brand</span></td><td>English Proficiency Assessment Services</td><td>~3,000 · 10</td><td>13,650+ assessments, 200+ clients, ISO 9001/27001, 16 logos; uses third-party tests (Aptis, Versant, EnglishScore, IELTS)</td><td>Book a consultation</td><td>11 Qs</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What they share</h4><ul><li>Short pages (400–650 words) except Edstellar (~3,000)</li><li>Logos and scale numbers as proof; CEFR on all</li><li>One CTA: contact / demo / free trial</li><li>Only EF and ALTA describe a needs-analysis method; only Edstellar has a FAQ</li></ul></div>
+      <div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>Goal comparison per skill</b> (above / meets / below) on every report: none show it</li><li><b>Manager views by batch</b> and CSV/PDF export</li><li><b>Test choice table</b> with times: none compare their own tests for TNA</li><li><b>From gaps to training</b> on the same licenses (study plans, reminders)</li><li><b>FAQ</b> answering "what is a TNA" for AI engines</li></ul></div>
+    </div>
+    <div class="note"><b>Sister-brand overlap (business decision):</b> Edstellar's own "English Proficiency Assessment Services" page sells consultant-led TNA using third-party tests and lists Spica only in its footer. The two pages may compete for the same searches. Decide whether Edstellar's page should link to or recommend Spica.</div>
+    <div class="note"><b>Not copied:</b> scale claims, logo walls, ISO badges and testimonials; Spica has none approved.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> 900–1,200 words, longer and clearer than most competitors, built on the Q5 template plus one extra section ("What happens after you find the gaps?") because the gap-to-training link is Spica's edge.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title</td><td>English Training Needs Analysis for Teams | Spica</td><td>Primary (start)</td></tr>
+        <tr><td>Meta</td><td>Run an English training needs analysis online…</td><td>Primary</td></tr>
+        <tr><td>URL</td><td><code>/use-cases/training-needs-analysis</code></td><td>Partial primary</td></tr>
+        <tr><td>Schema</td><td>Organization · BreadcrumbList · Service · HowTo · FAQPage</td><td>Primary as Service name</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Hero + answer block</td><td><b>H1: English training needs analysis by person, team and skill</b></td><td>Primary</td><td>H1, first 100 words (answer block)</td></tr>
+        <tr><td>2</td><td>Problem</td><td>H2: Why do English training budgets miss the real gaps?</td><td>language training needs analysis · English language needs assessment</td><td>Closing paragraph</td></tr>
+        <tr><td>3</td><td>How it works (3 steps, HowTo)</td><td><b>H2: How does an English training needs analysis work in Spica?</b></td><td>Primary</td><td>H2</td></tr>
+        <tr><td>4</td><td>Which test (table)</td><td>H2: Which test should you use for an English skills gap analysis?</td><td>English skills gap analysis</td><td>H2</td></tr>
+        <tr><td>5</td><td>Sample report</td><td>H2: What does the needs analysis report show?</td><td>CEFR, 10–90</td><td>Report card + checklist</td></tr>
+        <tr><td>6</td><td>After the analysis (gap)</td><td>H2: What happens after you find the gaps?</td><td>Link text only: English training programs, measure training impact</td><td>List + link cards</td></tr>
+        <tr><td>7</td><td>Results / case study</td><td>H2: What does a needs analysis look like in practice?</td><td>—</td><td>Example + placeholders</td></tr>
+        <tr><td>8</td><td>FAQ (7)</td><td>H2: Questions HR teams ask</td><td>Primary (Q1) · English proficiency audit (Q2)</td><td>FAQPage</td></tr>
+        <tr><td>9</td><td>Final CTA</td><td>H2: Find your team's English gaps</td><td>—</td><td>Book a demo · Start a 30-day pilot</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Decision</h3>
+    <div class="note good">9 sections; primary in title, meta, H1, first 100 words, one H2 and FAQ Q1. Each secondary has one home section. Other pages' keywords appear only as link text.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Findings: check results</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch Reading Ease</td><td>≥ 60; no section &lt; 50</td><td><b>78.6</b> · lowest section 74.3</td></tr>
+        <tr><td>Average sentence</td><td>≤ 18 words</td><td><b>10.1</b> · none over 25</td></tr>
+        <tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.11 %</b> (3 uses in 1,083 words)</td></tr>
+        <tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr>
+        <tr><td>Secondary</td><td>1–3 each</td><td>1 · 2 · 1 · 1</td></tr>
+        <tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>49 / 141</b></td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes after the first run</h4><ul><li>Meta cut from 162 to 141 characters</li><li>Primary density was 1.48% (4 uses); the answer block now opens "A training needs analysis for English…", giving 1.11%</li></ul></div>
+      <div class="card"><h4>AEO / GEO: done</h4><ul><li>55-word answer block; question H2s with direct answers</li><li>Citable facts (A1–C2, 10–90, test times, 48-hour reminders, pilot)</li><li>Table + lists; FAQPage, Service, HowTo, BreadcrumbList, Organization</li><li>"Last updated" date; links to tests, samples, levels, siblings</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good">Copy final: <code>content.md</code>. All facts from the codebase; example labeled "Example"; case study is a placeholder.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.training-needs-analysis/use-cases.training-needs-analysis.html</code>, standalone</li>
+      <li>Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega menu, mobile menu, footer, sticky CTA, theme switch). Sign in → <code>https://spica.edstellar.com/app/login</code>. Draft banner removed.</li>
+      <li>Breadcrumbs below the header (Home › Use cases › Training needs analysis) with BreadcrumbList JSON-LD</li>
+      <li>Dark hero (same streak background and pause button as home) with a decorative example report; report card, steps, table, FAQ and CTA band from <code>spica-components.html</code></li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>content_check.py</td><td>Flesch 78.6 · density 1.11% · placement all OK · 49 / 141</td></tr>
+        <tr><td>HTML parse</td><td>No unclosed or mismatched tags · one H1 · no duplicate IDs</td></tr>
+        <tr><td>JSON-LD</td><td>5 blocks (Organization, BreadcrumbList, Service, HowTo, FAQPage), all valid JSON</td></tr>
+        <tr><td>Links</td><td>Only site URLs from the Q5 hierarchy</td></tr>
+        <tr><td>Browser</td><td>Not run: the local server on port 8805 was blocked by the permission system (see batch log). Static checks only: the wide table scrolls inside its own container.</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>[Case study — needs client approval] and [Customer quote — needs approval]</li>
+      <li>Confirm whether organizations get a free placement test (not stated in the codebase)</li>
+      <li>Decide the Edstellar TNA page overlap (see stage 3)</li>
+      <li>Header mega menu (copied from home) lists 6 of the 9 use cases; add Client-facing readiness, Employability certification and Campus hiring when the menu is finalized</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

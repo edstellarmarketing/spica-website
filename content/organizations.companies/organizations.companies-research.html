@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companies Page Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+.appr { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+.card p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Companies · batch 3 · 2 December 2026</div>
+  <h1>Companies: research &amp; content pipeline</h1>
+  <p class="lead">Six stages for <code>/organizations/companies</code>, run hands-free on 2 December 2026. The user pre-approved every stage decision. Each stage follows Scope → Sources → Findings → Analysis → Decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Companies: <code style="background:rgba(255,255,255,.15);color:inherit">/organizations/companies</code></h2></div>
+
+    <h3>Scope</h3>
+    <div class="card"><p>Batch 3 page 2: <b>/organizations/companies</b>. No extra notes from the user.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q3 (B1: Head of L&amp;D / HR, L&amp;D coordinator, team manager, employee), Q5 (Companies shows use cases: training needs analysis, English programs, client-facing readiness), Q6 (workforce subscription; pilot → annual contract)</li><li><code>solutions.ts</code> and <code>solutionExtras.ts</code> (companies), <code>tests.ts</code>, <code>prices.ts</code></li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody>
+      <tr><td><b>URL</b></td><td><code>/organizations/companies</code> (today <code>/solutions/companies</code>)</td><td>Q5</td></tr>
+      <tr><td><b>Audience</b></td><td>B1 buyer: Head of L&amp;D / HR / CHRO at mid-size to large employers with global teams (Tier 1, many already Edstellar clients). Also the L&amp;D coordinator and team managers who run it daily</td><td>Q3</td></tr>
+      <tr><td><b>Job of the page</b></td><td>Show how Spica finds who needs English training, runs it and proves it worked; explain licenses; start a pilot</td><td>solutions.ts, Q3</td></tr>
+      <tr><td><b>Primary CTA</b></td><td><b>Start a 30-day pilot</b> (10 licenses) → /demo; secondary <b>Book a demo</b></td><td>Q6, prices.ts</td></tr>
+      <tr><td><b>Use-case cards</b></td><td>Training needs analysis · English training programs · Client-facing readiness · Measuring training impact</td><td>Q5</td></tr>
+    </tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Buyer pains (Q3)</h4><ul><li>Courses show attendance, not improvement</li><li>One tool to test, another to train, a third to report</li><li>Must pass IT, legal and procurement</li></ul></div><div class="card"><h4>Constraints</h4><ul><li>No logos or case studies approved: placeholders</li><li>Prices hidden; the example (team of 40) is the product's own illustrative example from solutions.ts, labeled "For example"</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the Companies page for HR and L&amp;D buyers. Job: test → train → prove; CTA <b>Start a 30-day pilot</b>.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the Companies page rank for?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Starting candidate (register): <b>English assessment for employees</b>. Four standard US searches on 2 December 2026, plus the hub's searches. No paid SEO tool: volume unknown; difficulty estimated from who appears. Search API results, not live Google positions.</li><li>Not eligible (other pages): "English training needs analysis", "corporate English training program", "business English test", "English assessment for organizations".</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody>
+      <tr><td><b>English assessment for employees</b></td><td>Mostly articles: British Council knowledge post, Pearson blog and PDF, Bridge blog, Cambridge Linguaskill employers, ETS Global companies</td><td>Buying + research (HR)</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low–medium</span></td><td>Exact; few provider landing pages</td></tr>
+      <tr><td>Corporate English test for employees online</td><td>EF SET for companies, Tracktest, Cambridge Linguaskill, Preply (free test + listicle), London School, ITEP</td><td>Buying</td><td><span class="tag">Medium</span></td><td>Good secondary ("corporate English test")</td></tr>
+      <tr><td>Employee English proficiency assessment (L&amp;D, CEFR)</td><td><b>Edstellar</b> English Proficiency Assessment Services (parent company), Bridge, EF, iMocha blog</td><td>Buying (services)</td><td><span class="tag">Medium</span></td><td>Overlaps Edstellar's own page, so avoid as primary</td></tr>
+      <tr><td>English level test for staff</td><td>Preply, Tracktest, EF, Cambridge, Berlitz, British Council Aptis, Bridge</td><td>Buying (placement)</td><td><span class="tag">Medium</span></td><td>Secondary ("English test for staff")</td></tr>
+    </tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why keep the register keyword</h4><ul><li>Results are mostly articles; only a few vendors have a landing page for the phrase, so a focused page can compete.</li><li>Matches B1's own search (Q3) and the page's job exactly.</li></ul></div><div class="card"><h4>Watch-outs</h4><ul><li>Edstellar's services page targets "English proficiency assessment" for the same buyers. Keep Spica on "for employees" and link the two.</li><li>Confirm volume in Google Keyword Planner.</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary: "English assessment for employees"</b> (unchanged).<br><b>Secondary:</b> corporate English test · English proficiency test for employees · employee English training · English test for staff.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://corporateenglishnews.britishcouncil.org/knowledge/how-do-you-assess-the-english-proficiency-of-our-employees">British Council knowledge post</a> · <a href="https://pearson.com/languages/community/blogs/what-english-do-my-staff-need-11-24.html">Pearson blog</a> · <a href="https://www.cambridgeenglish.org/in/exams-and-tests/Linguaskill/information-for-employers">Linguaskill for employers</a> · <a href="https://www.etsglobal.org/nc/en/profile/companies">ETS Global companies</a></li><li><a href="https://www.ef.edu/corporatelp/efset">EF SET for companies</a> · <a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://preply.com/en/english-level-test-for-companies">Preply for companies</a> · <a href="https://new.itepexam.com/career-testing/">iTEP career testing</a></li><li><a href="https://www.edstellar.com/talent-assessment-services/english-proficiency-assessment">Edstellar English Proficiency Assessment Services</a> · <a href="https://www.berlitz.com/en-uy/business/testing-assessment">Berlitz testing</a></li></ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "English assessment for employees"?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches from stage 2 reused (primary + "corporate English test for employees online" + "English level test for staff company language assessment platform").</li><li><b>6 provider pages:</b> EF SET for companies, Preply free test for companies, Edstellar English Proficiency Assessment Services (read 2 Dec 2026), plus Tracktest, Cambridge Linguaskill for employers (read for the hub) and EF Corporate Learning (read for home). Berlitz returned a truncated page and is not counted.</li><li><b>Excluded:</b> British Council knowledge post, Pearson blog and PDF, Bridge blogs, Preply and London School listicles/guides, iMocha CEFR blog.</li><li>"Appears in results for", not "ranks #N"; check in an incognito US Google search.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof</th><th>CTA</th><th>FAQ · prices</th><th>Training follow-up?</th></tr></thead><tbody>
+      <tr><td><b>EF SET</b> for companies</td><td>English testing for companies</td><td>~230 · 1</td><td>"2,500+ companies"</td><td>Language training link, phone</td><td>None · free</td><td>Reporting center; no progress tracking</td></tr>
+      <tr><td><b>Preply</b></td><td>Free English testing for companies</td><td>~300 · 2</td><td>6 logos, "36 questions, ~20 min"</td><td>Get the test (form)</td><td>None · free</td><td>Results by email only</td></tr>
+      <tr><td><b>Edstellar</b> (parent)</td><td>English Proficiency Assessment Services</td><td>~2,200 · 11</td><td>Edstellar stats, ISO 9001/27001, 16 logos</td><td>Book a consultation</td><td>11 Qs · quote</td><td>Pre/post reports, reassessment step</td></tr>
+      <tr><td><b>Tracktest</b></td><td>English tests for companies</td><td>~400 · 3</td><td>Logos, 1,000+ companies</td><td>Free company trial</td><td>None · separate page</td><td>No</td></tr>
+      <tr><td><b>Cambridge</b> Linguaskill</td><td>Linguaskill for employers</td><td>~550 · 7</td><td>9 logos, ALTE/BSI</td><td>Contact us</td><td>None · no</td><td>Links to learning</td></tr>
+      <tr><td><b>EF Corporate</b></td><td>Language assessments for organizations at scale</td><td>~700 · 5</td><td>Scale numbers</td><td>Contact</td><td>None · no</td><td>Links to EF training</td></tr>
+    </tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Common ground</h4><ul><li>Free or quick testing as the hook (EF, Preply, Tracktest)</li><li>CEFR levels; results for managers</li><li>Logos and big numbers as proof</li></ul></div><div class="card"><h4>Gaps Spica fills with real features</h4><ul><li><b>Test → train → certify in one product</b>: only Edstellar's service page describes pre/post testing, and as a consulting service</li><li><b>Manager views by batch</b> and reminders</li><li><b>Shared license pool</b> explained</li><li><b>FAQ</b> (only Edstellar has one)</li><li><b>Pilot</b> before buying</li></ul></div></div>
+    <div class="note"><b>Do not copy:</b> Edstellar's "13,650+ assessments / 200+ clients" and ISO badges belong to Edstellar's services, not to Spica, so they are not used here.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Direction:</b> 1,200–1,500 words; lead with the test → train → prove path, show manager views, licenses and the pilot, answer HR's operational questions in an FAQ.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.ef.edu/corporatelp/efset">EF SET for companies</a> · <a href="https://preply.com/en/english-level-test-for-companies">Preply</a> · <a href="https://www.edstellar.com/talent-assessment-services/english-proficiency-assessment">Edstellar</a> · <a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-for-employers/">Linguaskill for employers</a> · <a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate</a></li></ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+
+    <h3>Inputs</h3>
+    <div class="card"><ul><li><b>Primary:</b> English assessment for employees (4 words; 2–5 body uses at 0.5–1.5%). <b>Secondary:</b> corporate English test · English proficiency test for employees · employee English training · English test for staff.</li><li>Use-case and test names appear as link text only.</li></ul></div>
+    <h3>Head</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th></tr></thead><tbody>
+      <tr><td>Title (60)</td><td>English Assessment for Employees: Test, Train, Prove | Spica</td></tr>
+      <tr><td>Meta</td><td>English assessment for employees: place staff with one test, give each a study plan, track progress by team and certify the result. Try a 30-day pilot.</td></tr>
+      <tr><td>Schema</td><td>Organization · BreadcrumbList · Service ("English assessment for employees") · FAQPage</td></tr>
+    </tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th><th>Where</th></tr></thead><tbody>
+      <tr><td>1</td><td>Hero + answer block</td><td><b>H1: English assessment for employees that shows real progress</b></td><td>Primary</td><td>H1 · answer block · alt text</td></tr>
+      <tr><td>2</td><td>Proof bar</td><td>—</td><td>—</td><td>Edstellar line · [Client logo] × 6 · 4 facts</td></tr>
+      <tr><td>3</td><td>Problem + 3 gains</td><td>H2: Why test your employees' English?</td><td>employee English training</td><td>Lead paragraph · cards from solutionExtras</td></tr>
+      <tr><td>4</td><td>How it works</td><td><b>H2: How does English assessment for employees work?</b></td><td>Primary (H2)</td><td>3 steps from solutions.ts</td></tr>
+      <tr><td>5</td><td>Use cases (Q5)</td><td>H2: What can your company do with Spica?</td><td>English test for staff</td><td>4 cards → /use-cases/*</td></tr>
+      <tr><td>6</td><td>Tests</td><td>H2: Which test should your employees take?</td><td>corporate English test</td><td>Lead · table of 3 tests · pass rule</td></tr>
+      <tr><td>7</td><td>Features + example</td><td>H2: What does Spica give your L&amp;D team?</td><td>—</td><td>6 features · example · quote placeholder</td></tr>
+      <tr><td>8</td><td>Licenses</td><td>H2: How are licenses priced?</td><td>—</td><td>Starter / Business / Enterprise thresholds; prices tagged</td></tr>
+      <tr><td>9</td><td>Trust</td><td>H2: Is it fair to your people and safe for your data?</td><td>English proficiency test for employees</td><td>3 cards · CEFR link · 18+</td></tr>
+      <tr><td>10</td><td>FAQ (7)</td><td>H2: Questions HR and L&amp;D teams ask</td><td>Primary (Q1)</td><td>From solutionExtras + pilot + visa</td></tr>
+      <tr><td>11</td><td>CTA</td><td>H2: Find out who needs English training</td><td>—</td><td>Pilot · demo · link to hub</td></tr>
+    </tbody></table></div>
+    <div class="note">"English test for staff" sits in the use-case lead ("Companies use Spica as an English test for staff…").</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>11 sections</b>; primary in title, meta, H1, answer block, one H2, alt and FAQ.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The Companies copy, checked</h2></div>
+
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul><li>Copy written from the stage 4 map for HR and L&amp;D buyers. Facts: steps, features, example (<code>solutions.ts</code>); gains and FAQ (<code>solutionExtras.ts</code>); tests, times and pass rule (<code>tests.ts</code>); tiers, thresholds, pilot (<code>prices.ts</code>); DPA, consent, review (<code>security</code>, <code>how-ai-is-used</code>).</li><li>Full copy: <code>content/organizations.companies/content.md</code>.</li></ul></div>
+    <h3>Findings: check results (final)</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>77.2</b> (fairly easy); lowest section 64.7 (Why test your employees&#x27; English?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.5</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.05 %</b> (3 uses in 1,138 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>corporate English test 1 · English proficiency test for employees 1 · employee English training 1 · English test for staff 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>60 / 151</b></td></tr><tr><td>Word count</td><td>1,200–1,500</td><td><b>1,138</b> (main content)</td></tr></tbody></table></div>
+    <div class="card tbl"><table><thead><tr><th>Section</th><th>Flesch</th><th>Words (prose)</th></tr></thead><tbody><tr><td>(before first H2)</td><td>72.5</td><td>111</td></tr><tr><td>Why test your employees&#x27; English?</td><td>64.7</td><td>79</td></tr><tr><td>How does English assessment for employees work?</td><td>72.6</td><td>68</td></tr><tr><td>What can your company do with Spica?</td><td>94.8</td><td>19</td></tr><tr><td>Which test should your employees take?</td><td>80.6</td><td>81</td></tr><tr><td>What does Spica give your L&amp;D team?</td><td>72.1</td><td>108</td></tr><tr><td>How are licenses priced?</td><td>91.6</td><td>87</td></tr><tr><td>Is it fair to your people and safe for your data?</td><td>65.9</td><td>83</td></tr><tr><td>Questions HR and L&amp;D teams ask</td><td>83.8</td><td>154</td></tr><tr><td>Find out who needs English training</td><td>87.6</td><td>20</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul><li>AEO/GEO done: answer block, question H2s, one fact per sentence, table and lists, CEFR link, FAQPage/Service/BreadcrumbList JSON-LD, Last updated.</li><li>Price figures are tagged and drop out while <code>SHOW_PRICES</code> is false; tier names and thresholds stay.</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready for the build.</b></div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built Companies page</h2></div>
+
+    <h3>What was built</h3>
+    <div class="card"><ul><li><code>content/organizations.companies/organizations.companies.html</code>: home shell (Sign in → <code>https://spica.edstellar.com/app/login</code>), breadcrumbs Home › For Organizations › Companies, dark hero with a sample team report, 11 sections.</li><li>JSON-LD: Organization, BreadcrumbList, Service, FAQPage (7). "Last updated: 2 December 2026".</li></ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>77.2</b> (fairly easy); lowest section 64.7 (Why test your employees&#x27; English?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.5</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.05 %</b> (3 uses in 1,138 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>corporate English test 1 · English proficiency test for employees 1 · employee English training 1 · English test for staff 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>60 / 151</b></td></tr><tr><td>Word count</td><td>1,200–1,500</td><td><b>1,138</b> (main content)</td></tr></tbody></table></div>
+    <div class="card"><ul><li>HTML parses; one H1; JSON-LD valid (Python check). Browser check: see batch log.</li></ul></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>Logos and quote placeholders</li><li>Prices: switch on or keep "ask for a quote"</li><li>Agree cross-linking with Edstellar's English Proficiency Assessment Services page</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Companies page built and checked.</b></div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+</div>
+</body>
+</html>

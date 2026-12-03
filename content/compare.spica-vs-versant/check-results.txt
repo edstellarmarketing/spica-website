@@ -1,0 +1,29 @@
+Page: content/compare.spica-vs-versant/compare.spica-vs-versant.html
+Title (56 chars): Versant Alternative: Spica vs Versant by Pearson | Spica
+Meta  (152 chars): Looking for a Versant alternative? Compare Spica and Versant by Pearson on test length, scoring, proctoring and price. Public facts, checked 2 Dec 2026.
+H1 x1: ['Spica vs Versant: a Versant alternative for hiring and training']
+
+Words 1117 (main content) · prose 777 words in 101 sentences · avg 7.7 words/sentence
+Flesch Reading Ease (prose): 78.0 (fairly easy)
+
+By section:
+    71.2  fairly easy         65 w  (before first H2)
+    73.2  fairly easy        234 w  Spica vs Versant at a glance
+    82.8  easy               134 w  When is Spica a good Versant alternative?
+    78.4  fairly easy         64 w  When might Versant suit you better?
+    89.8  easy                62 w  How can you try Spica next to your current test?
+    78.1  fairly easy         75 w  Where do these facts come from?
+    78.0  fairly easy        124 w  Questions about Spica and Versant
+    81.4  easy                19 w  Try Spica with your own candidates
+
+Primary: "Versant alternative"  count 4  density 0.72%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    3x   0.81%  Spica vs Versant
+    1x   0.27%  Versant test alternative
+    1x   0.27%  Versant English test

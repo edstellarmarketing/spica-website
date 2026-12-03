@@ -1,0 +1,32 @@
+Page: content/organizations.companies/organizations.companies.html
+Title (60 chars): English Assessment for Employees: Test, Train, Prove | Spica
+Meta  (151 chars): English assessment for employees: place staff with one test, give each a study plan, track progress by team and certify the result. Try a 30-day pilot.
+H1 x1: ['English assessment for employees that shows real progress']
+
+Words 1138 (main content) · prose 810 words in 95 sentences · avg 8.5 words/sentence
+Flesch Reading Ease (prose): 77.2 (fairly easy)
+
+By section:
+    72.5  fairly easy        111 w  (before first H2)
+    64.7  plain English       79 w  Why test your employees' English?
+    72.6  fairly easy         68 w  How does English assessment for employees work?
+    94.8  very easy           19 w  What can your company do with Spica?
+    80.6  easy                81 w  Which test should your employees take?
+    72.1  fairly easy        108 w  What does Spica give your L&D team?
+    91.6  very easy           87 w  How are licenses priced?
+    65.9  plain English       83 w  Is it fair to your people and safe for your data?
+    83.8  easy               154 w  Questions HR and L&D teams ask
+    87.6  easy                20 w  Find out who needs English training
+
+Primary: "English assessment for employees"  count 3  density 1.05%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.26%  corporate English test
+    1x   0.44%  English proficiency test for employees
+    1x   0.26%  employee English training
+    1x   0.35%  English test for staff

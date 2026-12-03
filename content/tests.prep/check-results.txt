@@ -1,0 +1,31 @@
+Page: content/tests.prep/tests.prep.html
+Title (51 chars): English Test Practice and Mock Tests Online | Spica
+Meta  (138 chars): English test practice for every Spica test: practice for each question type, feedback after every answer and timed mock tests. Start free.
+H1 x1: ['English test practice that feels like the real test']
+
+Words 1038 (main content) · prose 772 words in 78 sentences · avg 9.9 words/sentence
+Flesch Reading Ease (prose): 86.7 (easy)
+
+By section:
+    73.7  fairly easy         95 w  (before first H2)
+    83.8  easy                90 w  What is in Spica's English test practice?
+    96.1  very easy           59 w  Practice test or mock test: what is the difference?
+    80.8  easy               134 w  Which plan fits you?
+    82.1  easy                94 w  Spoken English test practice for an employer's test
+    97.6  very easy           88 w  Which test are you preparing for?
+    82.1  easy                59 w  How should I prepare?
+    95.8  very easy          135 w  Questions people ask
+    80.2  easy                18 w  Practice today, pass with confidence
+
+Primary: "English test practice"  count 4  density 1.16%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.39%  spoken English test practice
+    1x   0.29%  English mock test
+    1x   0.29%  English practice test
+    1x   0.29%  English test preparation

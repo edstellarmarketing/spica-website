@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Cases Hub Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Use cases hub · batch 4 · 2 December 2026</div>
+  <h1>Use cases hub: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free in one pass. The user pre-approved every stage decision in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Use cases hub: <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 4 brief: build the use-case hub that lists all 9 use cases in three groups (Hiring · Workforce · Education), linking to <code>/use-cases/&lt;name&gt;</code>.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul>
+      <li><code>research.html</code> Q5 (use-case table, hierarchy "By use case /use-cases", use-case template), Q3 (audiences B1–B5)</li>
+      <li><code>content/_pipeline/BRIEF.md</code>, <code>keyword-register.md</code></li>
+      <li><code>website/lib/solutions.ts</code>, <code>solutionExtras.ts</code>, <code>tests.ts</code>, <code>prices.ts</code></li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td><b>URL</b></td><td><code>https://spica.edstellar.com/use-cases</code>; breadcrumb Home › For Organizations › Use cases</td><td>Q5</td></tr>
+        <tr><td><b>Job of the page</b></td><td>Route organization buyers to the one use case that matches their job to be done; rank for the umbrella "use cases" query; give AI engines one quotable list of what Spica is used for.</td><td>Q5</td></tr>
+        <tr><td><b>Audience</b></td><td>Organization buyers: companies / L&amp;D (B1), recruiters (B2), BPOs (B3), training providers (B4), universities (B5)</td><td>Q3</td></tr>
+        <tr><td><b>Primary CTA</b></td><td>Book a demo (/demo) · secondary: See sample reports (/samples)</td><td>Q5</td></tr>
+        <tr><td><b>Must link to</b></td><td>All 9 use-case pages, /tests, /samples, /how-ai-is-used, the 5 organization pages, /organizations</td><td>Q5</td></tr>
+        <tr><td><b>Groups</b></td><td>Hiring: pre-employment screening, high-volume hiring, campus hiring · Workforce: training needs analysis, English training programs, client-facing readiness · Education: admissions screening, measure training impact, employability certification</td><td>Q5, brief</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul>
+      <li>Q5 "Course placement" is covered by <code>/tests/english-placement</code>, so it is not a hub card (avoids competing with the test page).</li>
+      <li>Six of the nine pages are scheduled for "first 90 days" in Q5; the hub links to all nine, so those pages must be live before the hub goes live (or the cards are hidden until they are).</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1:</b> hub page at <b>/use-cases</b> for organization buyers, 9 cards in 3 groups, CTA Book a demo. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the hub rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul>
+      <li>US web searches on 2 December 2026 (shared across batch 4): "English assessment use cases hiring training education", "English language testing for organizations: recruitment, training, admissions solutions", plus the hiring searches recorded on the three hiring pages.</li>
+      <li><b>No paid SEO tool</b> was available: volume is unknown and difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the pick in Google Keyword Planner (US).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead>
+      <tbody>
+        <tr><td><b>English assessment use cases</b> (register)</td><td>Pearson guides and PDFs, British Council corporate, ETS TOEIC blog, EF Corporate, Edstellar's own assessment-services page; no page uses the exact phrase as a heading</td><td>Research / buying</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact match for a hub of uses</td></tr>
+        <tr><td>English language testing for organizations</td><td>Cambridge (employers), British Council, ETS TOEIC, Pearson</td><td>Buying (B2B)</td><td><span class="tag">Medium–hard</span></td><td>Too close to /organizations ("English assessment for organizations")</td></tr>
+        <tr><td>English test for hiring and training</td><td>TestGorilla, Pearson, EduSynch</td><td>Buying</td><td><span class="tag">Medium</span></td><td>Leans to hiring; overlaps pre-employment page</td></tr>
+        <tr><td>Uses of English proficiency tests</td><td>Blogs and guides only</td><td>Informational</td><td><span class="tag">Low</span></td><td>No buying intent</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why keep the register keyword</h4><ul>
+        <li>Describes the page exactly and matches the Q5 menu label "By use case".</li>
+        <li>Barely contested: big brands group uses inside audience pages (Cambridge, British Council, ETS) and no provider has a use-case hub.</li>
+        <li>No collision with any other register primary.</li>
+      </ul></div>
+      <div class="card"><h4>Risks</h4><ul>
+        <li>Volume is probably low; the hub's main value is internal linking and AI-answer visibility.</li>
+        <li>"English language testing for organizations" was rejected to keep the /organizations hub safe.</li>
+      </ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary: "English assessment use cases"</b> (unchanged from the register).<br><b>Secondary:</b> English language assessment · workplace English assessment · English testing for education. Other pages' keywords appear only as link text. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>How do providers present English-test use cases?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Informational hub, so 3–5 provider pages. Searches shared with the three hiring pages (see their reports). Pages read with WebFetch on 2 December 2026.</li>
+      <li><b>Excluded:</b> Pearson PDFs and blog guides (documents/articles), ETS TOEIC blog (article), Preply and TestGorilla blog listicles, Bridge blog. The British Council corporate page and ETS TOEIC organizations page could not be fetched (timeout / header error); their search snippets are used and marked.</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider</th><th>H1</th><th>How uses are grouped</th><th>Proof</th><th>FAQ</th></tr></thead>
+      <tbody>
+        <tr><td><b>Cambridge English</b> (employers)</td><td>English language testing for a more effective workforce</td><td>H2s by job: Recruit top talent · Set your requirements · Identify your training needs · Communicate with customers (~400 words)</td><td>CEFR alignment, results verification, ALTE / BSI logos</td><td>None</td></tr>
+        <tr><td><b>EF Corporate Learning</b></td><td>Language assessments for organizations at scale</td><td>No grouping; onboarding needs analysis, with hiring and promotion only in a client story (~500 words)</td><td>2.2M test takers, 113 countries, anonymous client story</td><td>None</td></tr>
+        <tr><td><b>EduSynch</b> (corporate)</td><td>English Screening for Talent Acquisition and High-Volume Hiring</td><td>One H2 "English Assessment for Hiring, Onboarding, and L&amp;D"</td><td>Brand logos, SOC 2, 1M users</td><td>4 Qs</td></tr>
+        <tr><td><b>British Council</b> corporate <small>(snippet only)</small></td><td>n/a</td><td>Recruit and retain talent · student admission · inform and measure training decisions</td><td>CEFR, EnglishScore, Foundation English Test</td><td>n/a</td></tr>
+        <tr><td><b>ETS TOEIC</b> organizations <small>(snippet only)</small></td><td>n/a</td><td>Hiring, training and promotion (corporations) · admissions, placement and exit (higher education)</td><td>Brand</td><td>n/a</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Common pattern</h4><ul>
+        <li>Uses appear as 3–5 short blocks inside an audience page, not as their own pages.</li>
+        <li>The same three families repeat: hiring, training, education/admissions.</li>
+        <li>Pages are short (400–700 words) with no FAQ and no "which test for which job" table.</li>
+      </ul></div>
+      <div class="card"><h4>Gaps Spica can fill with real facts</h4><ul>
+        <li>A single list of 9 uses, each with its own page (Q5 twist).</li>
+        <li>A goal → use case → best test → time table (from <code>tests.ts</code>).</li>
+        <li>One scale for every use (10–90, CEFR per skill), so results can be compared across hiring, training and study.</li>
+        <li>FAQ with FAQPage schema; none of the providers has one on this kind of page.</li>
+      </ul></div>
+    </div>
+    <div class="note"><b>Do not copy:</b> user counts, brand logos and compliance badges. Spica has none confirmed.</div>
+    <h3>Decision</h3>
+    <div class="note good">About <b>1,000–1,200 words</b>: hero with answer block, "what can you do" definition, the 9 cards in 3 groups, a goal-to-test table, the shared 3 steps, organization links, FAQ, CTA. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stages 2–3)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://www.cambridgeenglish.org/why-choose-us/global-recognition/organisations/employers">Cambridge English: employers</a> · <a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate assessments</a> · <a href="https://edusynch.com/cefr-level-testing/corporate">EduSynch corporate</a></li>
+      <li><a href="https://corporate.britishcouncil.org/testing-assessment">British Council corporate testing</a> (snippet) · <a href="https://www.ets.org/toeic/organizations/about/how.html">ETS TOEIC organizations</a> (snippet)</li>
+      <li>Excluded: <a href="https://pearson.com/languages/community/blogs/b2b-english-tests-for-business.html">Pearson guide</a> · <a href="https://www.ets.org/toeic/about/blog/english-proficiency-testing-hiring-decisions.html">ETS blog</a> · <a href="https://preply.com/en/blog/b2b-english-language-proficiency-tests-for-companies">Preply listicle</a></li>
+      <li>Note: <a href="https://www.edstellar.com/talent-assessment-services/english-proficiency-assessment">Edstellar's own English Proficiency Assessment Services page</a> appears in these results; see "Before it goes live".</li>
+    </ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes where?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title (56)</td><td>English Assessment Use Cases: Hire, Train, Study | Spica</td><td>Primary (start)</td></tr>
+        <tr><td>Meta (153)</td><td>Nine English assessment use cases from Spica: screen candidates, find training needs, run programs, admit students and certify English on one CEFR scale.</td><td>Primary · CEFR</td></tr>
+        <tr><td>Schema</td><td>Organization · BreadcrumbList · CollectionPage with ItemList (9 use cases) · FAQPage</td><td>Primary as CollectionPage name</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Hero + answer block</td><td><b>H1: English assessment use cases for hiring, training and education</b></td><td>Primary</td><td>H1 · answer block (first 100 words)</td></tr>
+        <tr><td>2</td><td>Definition (AEO)</td><td>H2: What can you do with an English assessment?</td><td>English language assessment</td><td>Paragraph · platform facts list</td></tr>
+        <tr><td>3</td><td>The 9 cards in 3 groups</td><td><b>H2: Nine English assessment use cases in three groups</b> · H3 per group</td><td>Primary · workplace English assessment · English testing for education</td><td>H2 · group intros · link text to 9 pages</td></tr>
+        <tr><td>4</td><td>Goal → test table</td><td>H2: Which use case fits your goal?</td><td>(test names)</td><td>Table, times from tests.ts</td></tr>
+        <tr><td>5</td><td>Shared 3 steps</td><td>H2: How does each use case work?</td><td>—</td><td>Steps list · links /samples, /how-ai-is-used</td></tr>
+        <tr><td>6</td><td>By organization</td><td>H2: Use cases by type of organization</td><td>Other pages' keywords as link text only</td><td>6 link cards</td></tr>
+        <tr><td>7</td><td>FAQ (6)</td><td>H2: Questions about using English tests</td><td>—</td><td>FAQPage</td></tr>
+        <tr><td>8</td><td>CTA</td><td>H2: Find the right English test for your team</td><td>—</td><td>Book a demo · See sample reports</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Decision</h3>
+    <div class="note good">8 sections; primary in title, meta, H1, answer block and one H2 (3 body uses). <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>Copy checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul>
+      <li>Full copy: <code>content/use-cases/content.md</code> · raw results: <code>content/use-cases/check-results.txt</code></li>
+      <li>Facts: test times (<code>tests.ts</code>); invites up to 200, public link, proctoring and human review of flags (<code>solutions.ts</code>, <code>solutionExtras.ts</code>); pilot 10 licenses / 30 days (<code>prices.ts</code>); students 18+ (<code>solutions.ts</code>).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>78.2</b> · lowest section 70.5 (FAQ)</td></tr>
+        <tr><td>Average sentence</td><td>≤ 18 words</td><td><b>8.7</b> · none over 25</td></tr>
+        <tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.08 %</b> (3 uses in 1,114 words)</td></tr>
+        <tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr>
+        <tr><td>Secondary</td><td>1–3 each</td><td>1 · 1 · 1</td></tr>
+        <tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>56 / 153</b></td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes after the first run</h4><ul>
+        <li>Title was 61 characters; shortened to 56.</li>
+        <li>Primary density was 1.79 % (5 uses); the FAQ heading and one FAQ answer were reworded, now 1.08 %.</li>
+      </ul></div>
+      <div class="card"><h4>AEO / GEO: done</h4><ul>
+        <li>58-word answer block under the H1</li>
+        <li>Question H2s with the answer first; a table and lists</li>
+        <li>Citable facts: 9 use cases, 6 tests, 10–90 scale, A1–C2, up to 200 invites, test minutes, 30-day pilot with 10 licenses</li>
+        <li>Entity clarity: Spica by Edstellar; not a visa test</li>
+        <li>Council of Europe CEFR link; FAQPage, CollectionPage/ItemList, BreadcrumbList, Organization; "Last updated" shown</li>
+      </ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good">Content ready: 1,114 words, Flesch 78.2, primary 1.08 %. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built hub page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases/use-cases.html</code>, standalone. Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega-menu header, mobile menu, footer, sticky CTA, theme switch); Sign in links point to <code>https://spica.edstellar.com/app/login</code>; draft banner removed.</li>
+      <li>Breadcrumbs (Home › For Organizations › Use cases) with BreadcrumbList JSON-LD; dark hero with a decorative summary card (hidden on phones); components from <code>spica-components.html</code> (use-case cards, table, steps, FAQ, CTA band).</li>
+      <li>JSON-LD: Organization, BreadcrumbList, CollectionPage + ItemList, FAQPage. "Last updated: 2 December 2026".</li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>content_check.py</td><td>Flesch 78.2 · primary 1.08 % · title 56 / meta 153 · all placements OK</td></tr>
+        <tr><td>HTML parse + JSON-LD</td><td>Parses; 4 JSON-LD blocks valid JSON (batch script)</td></tr>
+        <tr><td>Browser 1440 / 390</td><td>Not run: starting the local server on port 8804 was refused by the permission system, and Playwright blocks file:// pages. Layout uses the home page's tested grid and components; run the check before launch.</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>Six of the nine linked use-case pages are batch 5 pages; publish them first, or hide those cards until they exist.</li>
+      <li>The header mega menu (copied from home) lists 6 use cases; add Campus hiring, Client-facing readiness and Employability certification, and a "/use-cases" link, when the menu is ported.</li>
+      <li>Edstellar's own "English Proficiency Assessment Services" page appears in the same searches; agree internal linking so the two sites don't compete.</li>
+      <li>Add a social share image (1200×630) and port to the Next.js site.</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Hub built and checked.</b> <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

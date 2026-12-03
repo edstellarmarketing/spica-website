@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify a certificate Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Verify a certificate · batch 2 · 2 December 2026</div>
+  <h1>Verify a certificate: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free in one pass (the user pre-approved every stage decision on 2 December 2026). This report holds the full detail behind each answer.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Verify a certificate: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/certificate-check</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 2 brief: build <b>/certificate-check</b>, the verify page, with a verify form (GET with a <code>code</code> field) like the one on the home page.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code>: Q1 (make verification a top-level feature), Q2 ('verify English certificate', Do intent, low difficulty, P1), Q3 (D · verifiers: 'what this level means' next to the result; a soft 'Test your own candidates with Spica' link), Q5 (top-level · header)</li><li>Live <code>certificate-check/page.tsx</code> (what the check shows), <code>/legal/certificates</code> (statuses, validity, shared report, withdrawal), <code>site.ts</code> (<code>app.certificateCheck(code)</code> → app <code>/certificate/&lt;code&gt;</code>), <code>levelExtras.ts</code> (AT_WORK)</li><li><code>content/home/home.html</code>: verify box (sample code SPC-4821-B2)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/certificate-check</code> (exists); linked from the utility bar, header mobile menu and footer</td><td>Q5</td></tr><tr><td><b>Job of the page</b></td><td>Let anyone check a code in seconds; explain the result; turn verifiers into hiring leads</td><td>Q3</td></tr><tr><td><b>Main audiences</b></td><td>D · verifiers: HR staff, hiring managers, admissions officers (future B2B buyers)</td><td>Q3</td></tr><tr><td><b>Primary CTA</b></td><td><b>Verify</b> (form); soft CTA <b>Book a demo</b> / For recruiters</td><td>Q3</td></tr><tr><td><b>Breadcrumb</b></td><td>Home › Verify a certificate</td><td>Q5</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What the page must do</h4><ul><li>Put the form first, above the fold</li><li>Explain what the check shows and the three statuses</li><li>Explain what the level means at work</li><li>Offer 'test your own candidates' without getting in the way</li></ul></div>
+      <div class="card"><h4>Constraints</h4><ul><li>Utility page: short copy; keyword density is harder to hit naturally</li><li>No recognition claims</li><li>The form must work without JavaScript (GET <code>?code=</code>)</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the page is <b>Verify a certificate (/certificate-check)</b> for people checking a Spica certificate. Main action: <b>Verify</b>.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the verify page rank for?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Starting primary from the register: <b>verify English certificate</b>.</p></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul><li>Four standard US web searches on 2 December 2026</li><li>No paid SEO tool: volume unknown; difficulty estimated from who appears (many results were unrelated SSL-certificate pages); search API results, not live positions. Check in Google Keyword Planner.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit for this page</th></tr></thead><tbody><tr><td><b>verify English certificate</b></td><td>Tracktest, EnglishScore verify, PeopleCert, WIPO WELC, plus SSL/OpenSSL noise</td><td>Do</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact</td></tr><tr><td>English certificate verification online code</td><td>Tracktest, PeopleCert, EnglishScore, Cambridge verify results, WIPO</td><td>Do</td><td><span class="tag">Low</span></td><td>Good secondary ('English certificate verification')</td></tr><tr><td>check English test result (employer verify candidate certificate)</td><td>Cambridge Results Verification Service, NHS Employers guidance, EnglishScore, CIOL register, Seekpass</td><td>Do</td><td><span class="tag">Medium</span></td><td>Employer angle; fits the 'for hiring managers' section</td></tr><tr><td>verify English test certificate QR code</td><td>Tracktest blog, British Council digital credentials PDFs, telc, LanguageCert, EnglishScore</td><td>Do</td><td><span class="tag">Low</span></td><td>Supports the QR code content</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why the pick wins</h4><ul><li>Low competition: only test makers' own tools appear, and none for Spica</li><li>Exactly the page's task</li><li>Brand variant ('Spica certificate check') sits in the title as well</li></ul></div>
+      <div class="card"><h4>Risks</h4><ul><li>Most real traffic will be from the certificate link or QR code, not search</li><li>The exact phrase is awkward; the natural form 'verify an English certificate' is used (same query)</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "verify an English certificate"</b><br><b>Close variants and secondary keywords:</b> English certificate verification · certificate code · what the level means<br>Kept the register's keyword, written in its natural form <b>"verify an English certificate"</b> in the title, meta, H1 and H2. This is the same query to search engines and collides with no other page.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://tracktest.eu/verified-certificate/">Tracktest verified certificate</a> · <a href="https://www.englishscore.com/verify">EnglishScore verify</a> · <a href="https://www.peoplecert.org/en/for-corporations/certificate-verification-service/">PeopleCert verification</a> · <a href="https://welc.wipo.int/lms/verify/index.php?lang=en">WIPO WELC verify</a></li><li><a href="https://www.cambridgeenglish.org/why-choose-us/global-recognition/organisations/employers/how-to-verify-results-online">Cambridge: verify results online</a> · <a href="https://www.nhsemployers.org/articles/identifying-fraudulent-pre-employment-documentation-recruitment-outside-uk">NHS Employers guidance</a></li><li><a href="https://telc.net/en/language-examinations/verification-of-telc-certificates">telc verification (404 on fetch)</a> · <a href="https://languagecert.org/en/results/certificate-verification">LanguageCert verification</a></li></ul></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "verify English certificate", and how are their verify pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches: the primary, 'English certificate verification online code' and 'verify English test certificate QR code'.</li><li>Utility page: 3–5 provider pages targeted. <b>4 read in full</b>: EnglishScore verify, Tracktest verified certificate, Cambridge 'how to verify results online', LanguageCert verification. telc's page returned 404.</li><li><b>Excluded:</b> SSL/OpenSSL/WordPress pages (wrong topic), Scribd documents, PDFs (British Council credential guides), NHS guidance (government info page), WIPO (not a test provider's sales page; its form is noted only).</li><li>Search API results, not live positions.</li></ul></div>
+    <h3>Findings: the provider pages</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>Pricing</th><th>FAQ</th></tr></thead><tbody><tr><td><b>EnglishScore</b> verify</td><td>Verify a Certificate</td><td>~70 · 0</td><td>British Council brand</td><td>n/a</td><td>None</td></tr><tr><td><b>Tracktest</b> verified certificate</td><td>Verified English test certificate</td><td>~350 · 4</td><td>ALTE / Eaquals logos, sample certificates</td><td>Link</td><td>None</td></tr><tr><td><b>Cambridge</b> verify results online</td><td>How to verify results online</td><td>~300 · 4</td><td>Brand; registration needed (5 working days)</td><td>n/a</td><td>2 question headings</td></tr><tr><td><b>LanguageCert</b> verification</td><td>Verification Service</td><td>~150 main · 0</td><td>Brand</td><td>n/a</td><td>None</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What most of them share</h4><ul><li>A form with one code field (EnglishScore) or several fields (LanguageCert: number + image check; Cambridge: account)</li><li>Very little text; most don't say what the result shows</li><li>QR codes on certificates (Tracktest, LanguageCert, British Council)</li></ul></div>
+      <div class="card"><h4>Keyword use</h4><ul><li>Headings use 'Verify a Certificate' or 'Verification Service'; none use the full keyword with 'English'</li><li>So the exact phrase in Spica's H1 is open</li></ul></div>
+    </div>
+    <h4>Gaps none of them cover well, and what Spica can show with real facts</h4>
+    <div class="card tbl"><table><thead><tr><th>Gap across competitors</th><th>What Spica has today (from the codebase)</th></tr></thead><tbody><tr><td><b>What the result shows</b>: EnglishScore and LanguageCert don't say</td><td>Name, test, level and score per skill, dates, identity verified, status</td></tr><tr><td><b>What the statuses mean</b>: no page explains them</td><td>Valid, expired, withdrawn, each in one line</td></tr><tr><td><b>No sign-up</b>: Cambridge needs an account approved within 5 working days</td><td>No account; the form is on the page</td></tr><tr><td><b>What the level means at work</b>: none (Q3 asked for it)</td><td>AT_WORK lines for A1–C2 from levelExtras.ts</td></tr><tr><td><b>Lead capture</b>: none invite verifiers to test their own candidates</td><td>Soft 'Hiring? Test your own candidates' band</td></tr></tbody></table></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> about <b>600–900 words</b>: form in the hero, what the check shows, statuses, 3 steps, why trust it, what the level means at work, FAQ, soft hiring CTA.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.englishscore.com/verify">EnglishScore verify</a> · <a href="https://tracktest.eu/verified-certificate/">Tracktest verified</a> · <a href="https://www.cambridgeenglish.org/why-choose-us/global-recognition/organisations/employers/how-to-verify-results-online">Cambridge verify</a> · <a href="https://languagecert.org/en/results/certificate-verification">LanguageCert</a></li></ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section, heading and paragraph?</h2></div>
+    <h3>Scope &amp; inputs</h3>
+    <div class="card"><ul><li><b>Primary:</b> verify an English certificate. <b>Secondary:</b> English certificate verification · certificate code · what the level means.</li><li><b>Target:</b> 600–900 words; a 5-word primary used twice in the body gives about 1%.</li></ul></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead><tbody><tr><td>Title (55)</td><td>Verify an English Certificate | Spica Certificate Check</td><td><b>Primary</b> (start) + brand variant</td></tr><tr><td>Meta (154)</td><td>Verify an English certificate from Spica: enter the code or scan the QR code to see the name, CEFR level, scores, test date and whether it is still valid.</td><td><b>Primary</b></td></tr><tr><td>URL</td><td><code>/certificate-check</code> (form: GET <code>/certificate-check?code=…</code>)</td><td>n/a</td></tr><tr><td>Structured data</td><td>Organization · BreadcrumbList · WebPage + CheckAction · FAQPage</td><td>Primary as WebPage name</td></tr></tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section · purpose</th><th>Heading draft</th><th>Keywords</th><th>Where used</th></tr></thead><tbody><tr><td>1</td><td><b>Hero + form</b></td><td><b>H1: Verify an English certificate from Spica</b></td><td><b>Primary</b> · certificate code (label)</td><td>H1 · answer block (40 words) · form · sample result alt</td></tr><tr><td>2</td><td><b>Shows</b></td><td>H2: What does the check show?</td><td>English certificate verification</td><td>Lead · ticks · shared report card</td></tr><tr><td>3</td><td><b>Statuses</b></td><td>H2: What do valid, expired and withdrawn mean?</td><td>(none)</td><td>3 status cards</td></tr><tr><td>4</td><td><b>Steps</b></td><td><b>H2: How do I verify an English certificate from Spica?</b></td><td><b>Primary</b> · certificate code</td><td>3 steps</td></tr><tr><td>5</td><td><b>Trust</b></td><td>H2: Why can you trust a Spica certificate?</td><td>(none)</td><td>Ticks · CEFR outbound link · honesty callout</td></tr><tr><td>6</td><td><b>Levels at work</b></td><td>H2: What the level means at work</td><td>what the level means</td><td>AT_WORK table</td></tr><tr><td>7</td><td><b>FAQ</b></td><td>H2: Questions people ask</td><td>certificate code (Q2)</td><td>6 questions</td></tr><tr><td>8</td><td><b>Soft CTA</b></td><td>H2: Hiring? Test your own candidates</td><td>(none)</td><td>Book a demo · For recruiters</td></tr></tbody></table></div>
+    <div class="grid2">
+      <div class="card"><h4>Keyword budget (body)</h4><table style="min-width:0"><thead><tr><th>Keyword</th><th>Uses</th><th>Sections</th></tr></thead><tbody><tr><td><b>verify an English certificate</b></td><td>2 + title + meta</td><td>1 · 4</td></tr><tr><td>English certificate verification</td><td>1</td><td>2</td></tr><tr><td>certificate code</td><td>3</td><td>1 · 4 · 7</td></tr><tr><td>what the level means</td><td>1</td><td>6 (H2)</td></tr></tbody></table></div>
+      <div class="card"><h4>FAQ questions (6, phrased like searches)</h4><ol style="margin:0;padding-left:20px"><li>Do I need an account to check a certificate?</li><li>Where do I find the certificate code?</li><li>What if no certificate is found?</li><li>Can I see the full score report?</li><li>How long is a Spica certificate valid?</li><li>Is a Spica certificate an official visa or exam-board result?</li></ol></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>8 sections</b>, form first; primary in title, meta, H1, first 100 words and one H2.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul><li>Facts from the live check page, <code>/legal/certificates</code>, <code>levelExtras.ts</code> (AT_WORK, one line per level) and the FAQ.</li><li>Full copy: <code>content/certificate-check/content.md</code> · raw check output: <code>content/certificate-check/check-results.txt</code></li></ul></div>
+    <h3>Findings: check results (final file)</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>77.0</b> fairly easy · lowest section 61.4 (Why can you trust a Spica certificate?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>9.1</b> · 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.01 %</b> (2 uses of "verify an English certificate")</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>English certificate verification 1 · certificate code 3 · what the level means 1</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>55 / 154</b></td></tr><tr><td>Word count (main)</td><td>600–900</td><td><b>796</b></td></tr></tbody></table></div>
+    <div class="card tbl"><table><thead><tr><th>Section</th><th>Flesch</th><th>Words</th></tr></thead><tbody><tr><td>(before first H2)</td><td>87.9</td><td>59</td></tr><tr><td>What does the check show?</td><td>66.0</td><td>83</td></tr><tr><td>What do valid, expired and withdrawn mean?</td><td>75.0</td><td>68</td></tr><tr><td>How do I verify an English certificate from Spica?</td><td>92.5</td><td>85</td></tr><tr><td>Why can you trust a Spica certificate?</td><td>61.4</td><td>86</td></tr><tr><td>What the level means at work</td><td>72.1</td><td>67</td></tr><tr><td>Questions people ask</td><td>82.7</td><td>137</td></tr><tr><td>Hiring? Test your own candidates</td><td>73.8</td><td>23</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes made after the first run</h4><ul><li>'certificate code' had 4 uses; one FAQ answer reworded (now 3)</li><li>An empty hero button row was replaced with 'About Spica certificates'</li></ul></div>
+      <div class="card"><h4>AEO / GEO: all done</h4><ul><li>Answer block of 40 words under the H1, directly above the form</li><li>Question headings with the direct answer first</li><li>Citable facts: 3 statuses, 12-month validity, 10–90 scale, report shared only by the holder</li><li>Steps, status cards and a levels table</li><li>Entity clarity: Spica's own certificate; not a government, visa or other exam board's result</li><li>Authoritative outbound link: Council of Europe CEFR</li><li>FAQ (6) with FAQPage JSON-LD; WebPage with CheckAction</li><li>Visible 'Last updated: 2 December 2026'</li><li>Internal links: certificate, levels, score guide, recognition, test quality, demo, recruiters</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready for the build:</b> 796 words, Flesch 77.0, primary keyword 1.01% in every required place. All facts come from the codebase.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul><li><b>File:</b> <code>content/certificate-check/certificate-check.html</code>, standalone. Shell copied from <code>content/home/home.html</code>: tokens, utility bar, header with mega menu, mobile menu, footer, sticky phone CTA and theme switch. Sign in links go to <code>https://spica.edstellar.com/app/login</code>. No draft banner.</li><li><b>Form:</b> <code>&lt;form action="/certificate-check" method="get"&gt;</code> with one <code>code</code> field, so it works without JavaScript. With JavaScript, the sample page shows a result for SPC-4821-B2 and reads <code>?code=</code> from the URL on load</li><li><b>Sections:</b> dark hero with the form and a sample result card, check contents, 3 status cards, steps, trust ticks, levels-at-work table, FAQ, soft hiring CTA</li><li><b>Sticky phone bar:</b> Verify a code (#top) · Book a demo</li><li><b>Head:</b> JSON-LD for Organization, BreadcrumbList, FAQPage and WebPage with a CheckAction (urlTemplate <code>?code={code}</code>)</li></ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td><b>77.0</b> · lowest section 61.4</td></tr><tr><td>Average sentence</td><td>9.1 words · 0 over 25</td></tr><tr><td>Primary keyword</td><td><b>1.01 %</b> (2 uses) · title, meta, H1, first 100 words, H2 all OK</td></tr><tr><td>Title / meta</td><td>55 / 154 characters</td></tr><tr><td>HTML and JSON-LD</td><td>4 JSON-LD blocks; HTML parses and every block is valid JSON (Python check)</td></tr><tr><td>Browser</td><td>Checked with Playwright on a local server (port 8802): desktop 1440 and phone 390, no horizontal scroll, one H1, all JSON-LD blocks parse in the browser; console shows only a missing favicon on the test server.</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li><b>Wire the form:</b> on the live site, <code>/certificate-check?code=X</code> should redirect to (or render) the app's <code>/certificate/X</code> (<code>app.certificateCheck</code> in site.ts). The demo script here only knows the sample code SPC-4821-B2</li><li>Confirm the real code format; the placeholder shows SPC-0000-XX (from the home sample)</li><li>Keyword: the register's 'verify English certificate' is written as 'verify an English certificate' (same query)</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b> The pipeline for this page is complete.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

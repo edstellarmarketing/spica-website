@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing page | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Batch 8 · Pricing · 2 December 2026</div>
+  <h1>Pricing page: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free on 2 December 2026 with every decision pre-approved by the user. This report holds the detail behind each stage.</p>
+  <div class="pipeline"><a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a><a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a><a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a><a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a><a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a><a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a></div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Pricing: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/pricing</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 8 input: "pricing: prices come from website/lib/prices.ts. SHOW_PRICES is false, so every figure must be wrapped so the page works with prices hidden." This stage confirms the page, audience, job and CTA.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q2 (keyword row for /pricing), Q3 (audiences A and B), Q5 (hierarchy: 5 · Pricing, Change), Q6 (business models and the pricing-page recommendations)</li><li><code>website/lib/prices.ts</code> (price list of 16 Nov 2026, <code>SHOW_PRICES = false</code>, <code>NO_PRICE</code>, <code>QUOTE</code>, <code>PILOT</code>)</li><li><code>website/app/(site)/pricing/page.tsx</code> and <code>components/IndividualPlans.tsx</code> (live plan features and billing FAQ)</li><li><code>website/lib/tests.ts</code> (credits per test)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/pricing</code> (top-level menu item)</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>A (individuals) and B1–B5 (organizations); price-checkers from C (procurement)</td><td>Q3, Q5 page table</td></tr><tr><td><b>Job</b></td><td>Explain the three ways to pay (individual, licenses, credits), route each visitor to the right plan, and push organizations to a pilot or quote. Must read well with every figure hidden.</td><td>Q6</td></tr><tr><td><b>Primary CTAs</b></td><td>Start free · Get a quote</td><td>Q5 page table</td></tr><tr><td><b>Secondary CTAs</b></td><td>Start a 30-day pilot · Choose a test</td><td>prices.ts PILOT</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Constraints</h4><ul><li><code>SHOW_PRICES = false</code> (owner, 23 Nov 2026: Option C). Every figure is wrapped in <code>data-price</code> and hidden; a <code>data-noprice</code> line shows instead ("Price after free sign-up" / "Ask for a quote", the live strings).</li><li>USD only, one price list for everyone (owner, 20 Nov 2026)</li><li>Q6 recommends showing prices; that is a business decision, not a copy decision</li></ul></div><div class="card"><h4>Price handling in the build</h4><ul><li>CSS hides <code>[data-price]</code> unless <code>html.prices-on</code> is set</li><li>The script sets it only when <code>SHOW_PRICES = true</code>, mirroring <code>prices.ts</code></li><li>Price JSON-LD (Offer.price) is left out, so no hidden price leaks into search results</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the page is <b>Pricing (/pricing)</b>, for individuals and organizations, with Start free and Get a quote as the CTAs. It must work with prices hidden.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the pricing page rank for?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Starting primary from the register: <b>"English test price"</b>. Five US searches were run on 2 December 2026.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>WebSearch (standard), 5 queries: "English test price for companies", "English proficiency test pricing per candidate", "English assessment pricing plans", "English certificate cost online test", "English test pricing"</li><li>No paid SEO tool was available, so <b>search volume is unknown</b>. Difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the final pick in Google Keyword Planner (US).</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody><tr><td>English test price</td><td>Tracktest ("English test price" page), Marlins, Berlitz, EF SET corporate, Cambridge price-list PDF, iTEP, LanguageCert</td><td>Buying, mixed B2C/B2B</td><td>Medium</td><td>Good, but reads awkwardly as a heading</td></tr><tr><td><b>English test pricing</b></td><td>Tracktest, Berlitz, Marlins, ETS TOEFL fees, Duolingo fee pages (IDP), aggregator blogs</td><td>Buying (pricing page)</td><td>Medium</td><td>Exact match for a pricing page; reads naturally in title and H1</td></tr><tr><td>English proficiency test pricing per candidate</td><td>LanguageCert, EnglishScore, Cambridge fee sheets, blogs</td><td>Exam-fee research</td><td>Medium–hard</td><td>Exam-board heavy</td></tr><tr><td>English assessment pricing plans</td><td>Essential Assessment (K-12), Cambridge Insight, ELSA, FlashAcademy, ACER</td><td>Mixed, school noise</td><td>Medium</td><td>OK as secondary</td></tr><tr><td>English certificate cost</td><td>CIOL, Tracktest, LanguageCert, EnglishScore, British Council</td><td>B2C</td><td>Medium</td><td>Secondary (individuals section)</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why "English test pricing"</h4><ul><li>Same topic and intent as the register's "English test price"; a small refinement, not a new target</li><li>Matches what a pricing page is, so title and H1 read naturally</li><li>Results are mid-size vendors and fee pages, not only exam boards</li><li>No collision: nobody else in the register holds a price keyword</li></ul></div><div class="card"><h4>Risks</h4><ul><li>With prices hidden, Google may see the page as thin on price facts; the plan tables and the credits table carry the content</li><li>Exam-fee searchers (IELTS, TOEFL) will also land here; the FAQ and "not a visa test" scope cover them only lightly</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "English test pricing"</b> (refined from "English test price", which stays as a secondary).<br><b>Secondary:</b> English test price · English certificate cost · English assessment pricing · pay-per-test credits · 30-day pilot<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking providers</div><h2>Who appears for "English test pricing", and how are their pages built?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Searches reused from stage 2 (all five were pricing searches).</li><li><b>Kept:</b> service-provider pricing or product pages. <b>6 read</b> with WebFetch; Berlitz returned only its title, so its snippet is used.</li><li><b>Excluded:</b> Cambridge price-list and fee-sheet PDFs (documents), ETS/IDP exam-fee pages (exam registration, not providers selling an assessment service to buyers), studyinternational, linguasphere, appvizer, practicetestgeeks, talkpal (articles and blogs), toolradar (directory), university and government pages.</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><a href="https://tracktest.eu/english-test-price/">Tracktest</a> · <a href="https://www.englishscore.com/?p=8831">EnglishScore</a> · <a href="https://elsaspeak.com/en/english-for-companies/plans">ELSA for companies</a> · <a href="https://flashacademy.com/pricing/">FlashAcademy</a> · <a href="https://www.ef.edu/corporatelp/efset">EF SET for companies</a> · <a href="https://www.berlitz.com/testing/english">Berlitz testing</a> (snippet only) · <a href="https://support.marlins.co.uk/support/solutions/articles/1000156080">Marlins</a> (snippet only)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Pricing shown</th><th>Proof</th><th>FAQ</th></tr></thead><tbody><tr><td>Tracktest</td><td>Tracktest English test price</td><td>~450 · 2</td><td>Yes: free placement; 17 EUR / 20 USD core test; +15 EUR add-ons; volume discounts at 20+</td><td>ALTE logo, sample certificate, QR verification</td><td>Link only</td></tr><tr><td>EnglishScore</td><td>EnglishScore (British Council)</td><td>~1,200 · 9</td><td>Certificates from US$24.99; org pricing behind a link</td><td>Big numbers, partner testimonials, CEFR alignment partner</td><td>None</td></tr><tr><td>ELSA for companies</td><td>Pay as you grow</td><td>~600 · 1</td><td>Per user per year; Team 2–50 users, Business 51+ on quote</td><td>App badges only</td><td>6 Qs (cancel, payment options, reassigning licenses)</td></tr><tr><td>FlashAcademy</td><td>FlashAcademy pricing</td><td>~750 · 7</td><td>None; quote based on learners, org type, solution</td><td>10 award logos, one customer statistic</td><td>4 Qs (cost, quote, what affects price)</td></tr><tr><td>EF SET corporate</td><td>English testing for companies</td><td>~150 · 1</td><td>Free</td><td>2,500+ companies</td><td>None</td></tr><tr><td>Berlitz</td><td>(not readable)</td><td>n/a</td><td>Quote for 30+ tests (snippet)</td><td>n/a</td><td>n/a</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>What they share</h4><ul><li>Free entry point (placement test or free plan)</li><li>Per-user or per-test model, with volume tiers or quotes above a size</li><li>A "contact sales" path for larger buyers</li><li>Billing FAQ: cancel, payment methods, reassigning licenses</li></ul></div><div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>All three buyer types on one page</b>: individuals, training teams and hiring teams (others pick one)</li><li><b>"Which plan is right for you?"</b> table by goal</li><li><b>Credits per test</b> in the open, even when prices are hidden</li><li><b>Credits come back</b> for expired invitations: nobody else states a refund rule for unused tests</li><li><b>30-day pilot</b> with 10 licenses before buying</li><li><b>Plain billing FAQ</b>: currency, tax, refund window, cancel any time</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> about 1,200–1,400 words. Three ways to pay up front, a plan chooser, then individuals, licenses, credits, pilot, billing FAQ. Every figure is wrapped. Don't copy award walls or big-number claims; Spica has none confirmed.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Primary: English test pricing (3 words). At ~1,300 words, 0.5–1.5% means 2–6 uses.</li><li>Other pages' keywords appear only as link text: free English level test (/free-english-test), English certificate online (/certificate), English test for recruiters (/organizations/recruiters).</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>Stage 2 and 3 findings</li><li>Live pricing page structure (<code>pricing/page.tsx</code>)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th><th>Where</th></tr></thead><tbody><tr><td>–</td><td>Head</td><td>Title: English Test Pricing for Individuals &amp; Teams | Spica (52) · Meta (149)</td><td><b>Primary</b></td><td>title start, meta</td></tr><tr><td>1</td><td>Hero + answer block</td><td>H1: English test pricing for people, teams and hiring</td><td><b>Primary</b> · 30-day pilot</td><td>H1, first 100 words, 48-word answer</td></tr><tr><td>2</td><td>How it works</td><td>H2: How does Spica English test pricing work?</td><td><b>Primary</b> · English test price</td><td>H2, lead, 3-row table</td></tr><tr><td>3</td><td>Plan chooser</td><td>H2: Which plan is right for you?</td><td>–</td><td>goal table (AEO)</td></tr><tr><td>4</td><td>Individuals</td><td>H2: Plans for individuals · H3: How much does an English certificate cost?</td><td>English certificate cost</td><td>cards, single-test table, other options, H3 answer</td></tr><tr><td>5</td><td>Licenses</td><td>H2: Learner licenses for training teams</td><td>English assessment pricing</td><td>intro sentence, 3 tier cards</td></tr><tr><td>6</td><td>Credits</td><td>H2: Pay-per-test credits for hiring</td><td>pay-per-test credits</td><td>H2, credits-per-test table, price-band table (hidden)</td></tr><tr><td>7</td><td>Pilot</td><td>H2: Can we try Spica before we buy?</td><td>30-day pilot</td><td>3 steps, CTA</td></tr><tr><td>8</td><td>FAQ (7)</td><td>H2: Billing questions</td><td>–</td><td>FAQPage</td></tr><tr><td>9</td><td>Final CTA</td><td>H2: Start free, or get a quote for your team</td><td>–</td><td>Start free · Get a quote</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><h4>FAQ (7, from the live billing FAQ)</h4><ol style="margin:0;padding-left:20px"><li>Where can I see prices?</li><li>Which currency are prices in?</li><li>How do I pay?</li><li>Is tax included?</li><li>Can I cancel a monthly subscription?</li><li>Can I get a refund?</li><li>Do unused credits come back?</li></ol></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>9 sections</b>, primary in title, meta, H1, answer block and one H2. Each secondary has one home section.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The pricing copy, checked</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Written from the stage 4 map. Full copy: <code>content/pricing/content.md</code>. Results: <code>content/pricing/check-results.txt</code>.</li><li>Every figure comes from <code>prices.ts</code>; features and FAQ answers from <code>pricing/page.tsx</code> and <code>IndividualPlans.tsx</code>; credits per test from <code>tests.ts</code>.</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code> run on the built page (the checker reads hidden price spans too, so the figures count toward word totals)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>79.9</b> · lowest 66.4 (licenses)</td></tr><tr><td>Average sentence</td><td>≤ 18</td><td><b>8.2</b> · none over 25</td></tr><tr><td>Primary density</td><td>0.5–1.5%</td><td><b>0.66%</b> (3 uses in 1,372 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3 each</td><td>English test price 1 · English certificate cost 2 · English assessment pricing 1 · pay-per-test credits 1 · 30-day pilot 3</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>52 / 149</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fix after first run</h4><ul><li>"English test price" had 0 uses; one natural use added to the how-it-works lead</li></ul></div><div class="card"><h4>AEO / GEO</h4><ul><li>48-word answer block under the H1</li><li>Question H2s (How does…? Which plan…? Can we try…?) with the answer first</li><li>Citable facts: 30-day pilot, 10 licenses, credits per test, 14-day refund window, 12-month certificates</li><li>Tables for ways to pay, plan chooser, single tests, credits</li><li>FAQPage + Service JSON-LD; Last updated line</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Copy approved for build:</b> Flesch 79.9, primary 0.66% in every required place, all figures wrapped.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built pricing page</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li><b>File:</b> <code>content/pricing/pricing.html</code>. Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega menu, mobile menu, footer, sticky CTA, theme switch). Sign in → <code>https://spica.edstellar.com/app/login</code>. Draft banner removed.</li><li>Breadcrumbs: Home › Pricing, with BreadcrumbList JSON-LD</li><li>JSON-LD: Organization, BreadcrumbList, Service (offer catalog, no prices), FAQPage</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code> on the final file</li><li>Python parse check: one H1, no unclosed tags, 4 JSON-LD blocks parse</li><li>Browser check (Playwright, port 8808): see batch log</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Flesch</td><td>79.9 · lowest section 66.4</td></tr><tr><td>Primary</td><td>0.66% · all placements OK</td></tr><tr><td>Title / meta</td><td>52 / 149</td></tr><tr><td>HTML / JSON-LD</td><td>Parses; 4 blocks valid JSON</td></tr><tr><td>Prices</td><td>Hidden by default; "Price after free sign-up" and "Ask for a quote" show instead</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="note"><b>Before it goes live:</b><ul><li>Decide on <code>SHOW_PRICES</code> (Q6 recommends showing individual and credit prices). Turning it on needs only <code>SHOW_PRICES = true</code> in the page script.</li><li>Confirm the education discount wording (hidden as a figure while prices are off, as on the live site)</li><li>Annual-prepay discount and a credit calculator (Q6 ideas) are not built, so they are not on the page</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Pricing page built and verified.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

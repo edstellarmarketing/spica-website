@@ -1,0 +1,34 @@
+Page: content/home/home.html
+Title (60 chars): AI English Assessment Platform for Hiring & Training | Spica
+Meta  (154 chars): Spica is an AI English assessment platform to test speaking, listening, reading and writing, with CEFR levels A1–C2 and certificates employers can verify.
+H1 x1: ['The AI English assessment platform']
+
+Words 1473 (main content) · prose 949 words in 102 sentences · avg 9.3 words/sentence
+Flesch Reading Ease (prose): 73.4 (fairly easy)
+
+By section:
+    60.0  plain English      124 w  (before first H2)
+    72.1  fairly easy         51 w  What is an AI English assessment platform?
+    73.4  fairly easy         92 w  Six English tests on one CEFR scale
+    81.4  easy                72 w  How does Spica work?
+    71.2  fairly easy        120 w  Who uses Spica?
+    82.5  easy                68 w  An English test with a certificate anyone can check
+    74.3  fairly easy        115 w  Is AI English scoring fair?
+    81.5  easy                96 w  How much does Spica cost?
+    71.5  fairly easy        192 w  Questions people ask
+    85.9  easy                19 w  Measure, improve and certify English with Spica
+
+Primary: "AI English assessment platform"  count 4  density 1.09%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.27%  English proficiency assessment platform
+    1x   0.27%  online English testing platform
+    2x   0.54%  online English proficiency test
+    1x   0.34%  English test with a certificate
+    2x   0.41%  CEFR English test
+    1x   0.27%  English assessment for companies

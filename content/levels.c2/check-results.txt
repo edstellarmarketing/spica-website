@@ -1,0 +1,31 @@
+Page: content/levels.c2/levels.c2.html
+Title (57 chars): C2 English Level (Proficient): The Top CEFR Level | Spica
+Meta  (149 chars): The C2 English level explained: what proficient English users can do, C2 at work, whether C2 means native level, and C2 on IELTS, TOEFL and Duolingo.
+H1 x1: ['C2 English level: proficient, the top of the CEFR scale']
+
+Words 1004 (main content) · prose 635 words in 64 sentences · avg 9.9 words/sentence
+Flesch Reading Ease (prose): 76.5 (fairly easy)
+
+By section:
+    68.6  plain English       63 w  (before first H2)
+    83.7  easy                64 w  What is the C2 English level?
+    66.6  plain English       72 w  What does C2 English look like in each skill?
+    64.0  plain English       62 w  What can you do at work with C2 English?
+    67.4  plain English       77 w  Does C2 mean native-speaker English?
+    82.7  easy               103 w  Where is C2 on IELTS, TOEFL and Duolingo?
+    92.3  very easy           30 w  How can you show C2 on your CV?
+    83.1  easy               144 w  Questions people ask
+    68.9  plain English       20 w  Prove you are at the top
+
+Primary: "C2 English level"  count 3  density 0.9%
+  OK title
+  OK meta_description
+  OK h1
+  -- first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.3%  C2 proficient English
+    1x    0.5%  what is C2 level English
+    1x    0.3%  highest English level
+    1x    0.3%  C2 level certificate

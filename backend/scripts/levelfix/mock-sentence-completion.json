@@ -1,0 +1,1182 @@
+[
+ {
+  "replaces": "4a8ff900-6a6b-4a8f-8f8f-2902745ce22a",
+  "content": {
+   "sentence": "I ___ (live) in this city since I was ten.",
+   "hint_word": "live",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "have lived"
+   ]
+  }
+ },
+ {
+  "replaces": "be9c9d7f-cc99-432e-b35d-fbbd29f9c479",
+  "content": {
+   "sentence": "If it ___ (snow) tonight, the schools will close tomorrow.",
+   "hint_word": "snow"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "snows"
+   ]
+  }
+ },
+ {
+  "replaces": "35f6680b-8f67-43bf-81d0-645b8c83a39e",
+  "content": {
+   "sentence": "This bridge ___ (build) more than a hundred years ago.",
+   "hint_word": "build",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "was built"
+   ]
+  }
+ },
+ {
+  "replaces": "17959acb-7e59-430a-86de-1441e34b5e89",
+  "content": {
+   "sentence": "That's the woman ___ son plays in the national team.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "whose"
+   ]
+  }
+ },
+ {
+  "replaces": "92800edd-68e8-45dd-acbc-a3ddce7418e1",
+  "content": {
+   "sentence": "The hotel ___ we stayed last summer has closed down.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "where",
+    "that we stayed at"
+   ]
+  }
+ },
+ {
+  "replaces": "582a5bfd-fccf-4785-bbc2-e653302efcc8",
+  "content": {
+   "sentence": "Would you mind ___ (open) the window, please?",
+   "hint_word": "open"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "opening"
+   ]
+  }
+ },
+ {
+  "replaces": "a02a9f37-2115-4507-91b1-78ed4c8e6581",
+  "content": {
+   "sentence": "He promised ___ (call) me as soon as he landed.",
+   "hint_word": "call",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to call"
+   ]
+  }
+ },
+ {
+  "replaces": "73bd9d7c-6900-4367-ba07-94319a06ae0c",
+  "content": {
+   "sentence": "She told me that she ___ (feel) ill and wanted to go home.",
+   "hint_word": "feel"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "felt",
+    "was feeling"
+   ]
+  }
+ },
+ {
+  "replaces": "e1f67538-7304-43d4-a3d7-55a60a08cba4",
+  "content": {
+   "sentence": "The film was so ___ that we left before the end.",
+   "hint_word": "bore"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "boring"
+   ]
+  }
+ },
+ {
+  "replaces": "46bb885e-bcf2-4124-a293-403827514e67",
+  "content": {
+   "sentence": "There isn't ___ milk for everyone to have coffee.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "enough"
+   ]
+  }
+ },
+ {
+  "replaces": "2555c9e0-d3c5-488d-8f4d-8e12686b8bd5",
+  "content": {
+   "sentence": "Our new flat is much ___ than the old one.",
+   "hint_word": "comfort",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "more comfortable"
+   ]
+  }
+ },
+ {
+  "replaces": "5449980c-c286-4a53-a325-4d2ca0e67e39",
+  "content": {
+   "sentence": "We ___ (not/have) to wear a uniform at my old school.",
+   "hint_word": "not/have",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "didn't have",
+    "did not have"
+   ]
+  }
+ },
+ {
+  "replaces": "33cfbe27-865a-43cb-bed2-c9662fb291be",
+  "content": {
+   "sentence": "When I was a child, I ___ (play) football every Saturday.",
+   "hint_word": "use/play",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "used to play"
+   ]
+  }
+ },
+ {
+  "replaces": "41c4f1ac-44ce-42d6-8540-f3705bd67c0a",
+  "content": {
+   "sentence": "By the time the police arrived, the thieves ___ (escape).",
+   "hint_word": "escape",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "had escaped"
+   ]
+  }
+ },
+ {
+  "replaces": "b3fcdadf-54b7-4d08-b2f6-860c0a36239f",
+  "content": {
+   "sentence": "The concert was cancelled because of the ___ of the singer.",
+   "hint_word": "ill"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "illness"
+   ]
+  }
+ },
+ {
+  "replaces": "1f921b55-6f66-44f0-8923-19a902ed47ad",
+  "content": {
+   "sentence": "I can't decide ___ to study medicine or law.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "whether"
+   ]
+  }
+ },
+ {
+  "replaces": "f5d15310-cd4f-4d53-987a-10681ee50ba8",
+  "content": {
+   "sentence": "Please make sure you don't forget ___ (lock) the door.",
+   "hint_word": "lock",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to lock"
+   ]
+  }
+ },
+ {
+  "replaces": "6ea346ef-9093-43f0-be6c-923c95209c4a",
+  "content": {
+   "sentence": "We were very ___ with the service at the hotel.",
+   "hint_word": "disappoint"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "disappointed"
+   ]
+  }
+ },
+ {
+  "replaces": "93883dc7-4c99-41e9-a78e-8636c25be117",
+  "content": {
+   "sentence": "If I ___ (win) the lottery, I would travel round the world.",
+   "hint_word": "win"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "won"
+   ]
+  }
+ },
+ {
+  "replaces": "f4a1a3d6-dbca-4bac-acee-c048ed62adff",
+  "content": {
+   "sentence": "Our teacher gave us some useful ___ before the exam.",
+   "hint_word": "advise"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "advice"
+   ]
+  }
+ },
+ {
+  "replaces": "d7837b56-7ec6-42db-ba3f-548d5db16c86",
+  "content": {
+   "sentence": "I'd rather ___ (stay) at home tonight than go to the party.",
+   "hint_word": "stay"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "stay"
+   ]
+  }
+ },
+ {
+  "replaces": "bc99f47b-5c5a-4c52-bc8c-40f60c96f90c",
+  "content": {
+   "sentence": "The streets were ___ crowded that we couldn't move.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "so"
+   ]
+  }
+ },
+ {
+  "replaces": "0af74258-47e5-4471-964a-afe4e60cce0b",
+  "content": {
+   "sentence": "She's the most ___ person I've ever met.",
+   "hint_word": "generosity"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "generous"
+   ]
+  }
+ },
+ {
+  "replaces": "9654e347-ca63-4d97-91f0-5a5a3b7c1540",
+  "content": {
+   "sentence": "You can borrow my car ___ you bring it back by six.",
+   "hint_word": "",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "as long as",
+    "so long as",
+    "provided",
+    "providing"
+   ]
+  }
+ },
+ {
+  "replaces": "856bdd49-76b8-48db-87c4-8061893d7ab4",
+  "content": {
+   "sentence": "I wish I ___ (not/say) that to her yesterday.",
+   "hint_word": "not/say",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "hadn't said",
+    "had not said"
+   ]
+  }
+ },
+ {
+  "replaces": "c48faae2-0e12-4b37-90ce-a35b3469ba01",
+  "content": {
+   "sentence": "He denied ___ (take) the money from the till.",
+   "hint_word": "take"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "taking"
+   ]
+  }
+ },
+ {
+  "replaces": "08ede268-6ad0-46de-aa54-ae0cea00b6c3",
+  "content": {
+   "sentence": "The kitchen ___ (paint) at the moment, so we're eating in the garden.",
+   "hint_word": "paint",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "is being painted"
+   ]
+  }
+ },
+ {
+  "replaces": "df093f9b-f382-419e-ab28-c96c19911e87",
+  "content": {
+   "sentence": "We had our boiler ___ (repair) last week.",
+   "hint_word": "repair"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "repaired"
+   ]
+  }
+ },
+ {
+  "replaces": "1a465f05-8cff-4cff-aa87-aaa20dd81cdd",
+  "content": {
+   "sentence": "He is believed ___ (be) the richest man in the region.",
+   "hint_word": "be",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to be"
+   ]
+  }
+ },
+ {
+  "replaces": "7c79096f-34ec-4d1c-ad81-5e34dc4679a6",
+  "content": {
+   "sentence": "It's no use ___ (complain); they won't change the decision.",
+   "hint_word": "complain"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "complaining"
+   ]
+  }
+ },
+ {
+  "replaces": "b2c40166-a95f-4432-8e64-a76320e48280",
+  "content": {
+   "sentence": "The hotel staff were extremely ___ to our needs.",
+   "hint_word": "attention"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "attentive"
+   ]
+  }
+ },
+ {
+  "replaces": "a35c9548-1c06-4bee-a923-eeb831218f3c",
+  "content": {
+   "sentence": "The new law has led to a sharp ___ in road accidents.",
+   "hint_word": "reduce"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "reduction"
+   ]
+  }
+ },
+ {
+  "replaces": "8e93aff9-1b19-4abb-81da-d2bd0825ac95",
+  "content": {
+   "sentence": "The match was postponed because of the ___ weather.",
+   "hint_word": "predict"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unpredictable"
+   ]
+  }
+ },
+ {
+  "replaces": "0c379fb2-ffcd-4333-8d2d-44298f4b5373",
+  "content": {
+   "sentence": "She ___ (can't/see) you; she was in London all day.",
+   "hint_word": "can't/see",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "can't have seen",
+    "cannot have seen",
+    "couldn't have seen"
+   ]
+  }
+ },
+ {
+  "replaces": "f18dbd83-e07b-4ee7-a4f8-2576b1ec8da6",
+  "content": {
+   "sentence": "Applicants must show ___ of their address.",
+   "hint_word": "prove"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "proof"
+   ]
+  }
+ },
+ {
+  "replaces": "7c8b7002-a155-438c-b20f-24b97c32ccdc",
+  "content": {
+   "sentence": "The museum is closed ___ further notice.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "until"
+   ]
+  }
+ },
+ {
+  "replaces": "ee187b70-fe90-48da-be2c-d04d36bb9ba4",
+  "content": {
+   "sentence": "The company has decided to ___ its office in Paris.",
+   "hint_word": "large"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "enlarge"
+   ]
+  }
+ },
+ {
+  "replaces": "2bd941b1-37c0-4990-a8f7-2e3a81e0f744",
+  "content": {
+   "sentence": "I'd prefer you ___ (not/smoke) in the house.",
+   "hint_word": "not/smoke",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "didn't smoke",
+    "did not smoke"
+   ]
+  }
+ },
+ {
+  "replaces": "7f446e19-d00a-411f-bd6c-0d5535963253",
+  "content": {
+   "sentence": "She showed strong ___ to the changes in her department.",
+   "hint_word": "resist"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "resistance"
+   ]
+  }
+ },
+ {
+  "replaces": "b6469a18-39c2-4646-a11b-ee630e29b714",
+  "content": {
+   "sentence": "The ___ of our products are made in Europe.",
+   "hint_word": "major"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "majority"
+   ]
+  }
+ },
+ {
+  "replaces": "adaf38a1-ab47-49c7-a1e4-100c6dcd4333",
+  "content": {
+   "sentence": "He apologised for not ___ (reply) to my email sooner.",
+   "hint_word": "reply"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "replying"
+   ]
+  }
+ },
+ {
+  "replaces": "ab55506a-5106-47e3-8349-a2fbcc60134b",
+  "content": {
+   "sentence": "Unless we ___ (leave) now, we'll miss the last train.",
+   "hint_word": "leave"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "leave"
+   ]
+  }
+ },
+ {
+  "replaces": "04aea09e-dd36-455c-b060-cfca4b675947",
+  "content": {
+   "sentence": "___ (complete) the training, new staff are assigned to a team.",
+   "hint_word": "complete",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "Having completed"
+   ]
+  }
+ },
+ {
+  "replaces": "1a06681a-ec67-44b4-8dcb-c6c2cac7d1f0",
+  "content": {
+   "sentence": "Had the tickets ___ (sell) earlier, the event would have made a profit.",
+   "hint_word": "sell",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "been sold"
+   ]
+  }
+ },
+ {
+  "replaces": "b1e095ed-ee07-4bdb-b445-00bc68ba1aa2",
+  "content": {
+   "sentence": "Little ___ (the staff/realise) that the office was about to close.",
+   "hint_word": "the staff/realise",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "did the staff realise",
+    "did the staff realize"
+   ]
+  }
+ },
+ {
+  "replaces": "60f8b591-b91e-46a5-9d15-ab1a57a244fc",
+  "content": {
+   "sentence": "On no account ___ (visitors/should/enter) the laboratory without protective clothing.",
+   "hint_word": "visitors/should/enter",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "should visitors enter"
+   ]
+  }
+ },
+ {
+  "replaces": "9425fbb5-153c-4439-9ae8-e9701701d6f6",
+  "content": {
+   "sentence": "___ (not/receive) a reply, she decided to call the office.",
+   "hint_word": "not/receive",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "Not having received"
+   ]
+  }
+ },
+ {
+  "replaces": "01ef35a5-bc0f-45b8-a61c-d09a9593cdd1",
+  "content": {
+   "sentence": "The castle is believed ___ (destroy) by fire in the sixteenth century.",
+   "hint_word": "destroy",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to have been destroyed"
+   ]
+  }
+ },
+ {
+  "replaces": "a62c3007-a771-4580-ab35-f328760dcee7",
+  "content": {
+   "sentence": "So ___ was her argument that the board changed its mind.",
+   "hint_word": "convince"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "convincing"
+   ]
+  }
+ },
+ {
+  "replaces": "7bb6cbe1-4978-4eb0-aff9-4b270d0347d1",
+  "content": {
+   "sentence": "The committee raised serious doubts about the long-term ___ of the project.",
+   "hint_word": "sustainable"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "sustainability"
+   ]
+  }
+ },
+ {
+  "replaces": "39ef6f41-58d6-4695-ac8f-9f8d5a4372ce",
+  "content": {
+   "sentence": "The government has been accused of ___ the scale of the problem.",
+   "hint_word": "trivial"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "trivialising",
+    "trivializing"
+   ]
+  }
+ },
+ {
+  "replaces": "e2a469aa-d40c-4134-8b3f-e3af38274b24",
+  "content": {
+   "sentence": "The negotiations are reported ___ (reach) a deadlock.",
+   "hint_word": "reach",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to have reached"
+   ]
+  }
+ },
+ {
+  "replaces": "f45bc029-6dbb-4bc4-86c8-59a57a975423",
+  "content": {
+   "sentence": "Were the price ___ (rise) again, many customers would switch to a competitor.",
+   "hint_word": "rise",
+   "blank_words": 2
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "to rise"
+   ]
+  }
+ },
+ {
+  "replaces": "f4fe1a28-adbf-45bb-8fbd-fd19dc84791a",
+  "content": {
+   "sentence": "His ___ in negotiations has earned him a fearsome reputation.",
+   "hint_word": "tenacious"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "tenacity"
+   ]
+  }
+ },
+ {
+  "replaces": "50a7da95-a3c8-4c77-951b-a628f74a6499",
+  "content": {
+   "sentence": "The minister came under ___ for her handling of the crisis.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "fire"
+   ]
+  }
+ },
+ {
+  "replaces": "d22f4066-4500-4895-ba7d-d146ef827aa3",
+  "content": {
+   "sentence": "The company has been accused of turning a blind ___ to safety problems.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "eye"
+   ]
+  }
+ },
+ {
+  "replaces": "62edeb42-c7af-4734-9039-fb4e8c7f4439",
+  "content": {
+   "sentence": "Not until the final whistle ___ (the fans/believe) their team had won.",
+   "hint_word": "the fans/believe",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "did the fans believe"
+   ]
+  }
+ },
+ {
+  "replaces": "7eb9e7bd-b537-4269-adb5-c08e17f03b19",
+  "content": {
+   "sentence": "The plan was met with widespread ___.",
+   "hint_word": "sceptical"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "scepticism",
+    "skepticism"
+   ]
+  }
+ },
+ {
+  "replaces": "5c54ecf3-f9e3-426c-9672-c18f639a5605",
+  "content": {
+   "sentence": "It is imperative that every employee ___ (complete) the training by Friday.",
+   "hint_word": "complete"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "complete"
+   ]
+  }
+ },
+ {
+  "replaces": "e4347ef4-2b18-44ba-a102-d7599be9fb47",
+  "content": {
+   "sentence": "The ___ of the two systems took far longer than expected.",
+   "hint_word": "integrate"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "integration"
+   ]
+  }
+ },
+ {
+  "replaces": "3e7e6cad-ef7b-4fa3-b15c-f74b58d5ca83",
+  "content": {
+   "sentence": "The festival attracts visitors from all ___ of life.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "walks"
+   ]
+  }
+ },
+ {
+  "replaces": "7bd8a203-d308-4cc5-bc28-c836d17625dd",
+  "content": {
+   "sentence": "The offer is ___ on the buyer obtaining a mortgage.",
+   "hint_word": "condition"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "conditional"
+   ]
+  }
+ },
+ {
+  "replaces": "a3f936c4-529e-4dd8-9865-078e0659dd6c",
+  "content": {
+   "sentence": "By the time she retires, she ___ (teach) for forty years.",
+   "hint_word": "teach",
+   "blank_words": 4
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "will have been teaching"
+   ]
+  }
+ },
+ {
+  "replaces": "1d1822c4-98f4-4e55-86e6-b5c4fcd6074d",
+  "content": {
+   "sentence": "The new app has quickly gained ___ among students.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "traction"
+   ]
+  }
+ },
+ {
+  "replaces": "313c3bad-8cea-43d8-a7a5-0dd0fda16203",
+  "content": {
+   "sentence": "___ (you/require) any further information, please contact our office.",
+   "hint_word": "you/require",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "Should you require"
+   ]
+  }
+ },
+ {
+  "replaces": "f1d9920c-d992-4254-9550-cb2acaa84e0d",
+  "content": {
+   "sentence": "The landlord agreed to ___ the late fee as a goodwill gesture.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "waive"
+   ]
+  }
+ },
+ {
+  "replaces": "55b5e769-4a8d-4269-a5b9-dde197974285",
+  "content": {
+   "sentence": "Her ___ handling of the dispute impressed everyone.",
+   "hint_word": "tact"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "tactful"
+   ]
+  }
+ },
+ {
+  "replaces": "250a8d31-7037-43bc-860d-42d37b65c094",
+  "content": {
+   "sentence": "The new rules have caused deep ___ among small business owners.",
+   "hint_word": "resent"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "resentment"
+   ]
+  }
+ },
+ {
+  "replaces": "1c28d0bf-5aa6-49a4-a0df-65b863e0ad23",
+  "content": {
+   "sentence": "To all intents and ___, the project is finished.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "purposes"
+   ]
+  }
+ },
+ {
+  "replaces": "9e3b5dbf-2bf7-438e-acde-baa5ee294221",
+  "content": {
+   "sentence": "The recovery has been ___ by rising energy prices.",
+   "hint_word": "hamper"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "hampered"
+   ]
+  }
+ },
+ {
+  "replaces": "fcb22977-2532-48a8-935e-9de2978feee0",
+  "content": {
+   "sentence": "The hotel's ___ location makes it popular with business travellers.",
+   "hint_word": "advantage"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "advantageous"
+   ]
+  }
+ },
+ {
+  "replaces": "5a170179-dd76-4794-8e3e-3d436f0f0191",
+  "content": {
+   "sentence": "The latest findings ___ (appear/confirm) the original theory.",
+   "hint_word": "appear/confirm",
+   "blank_words": 3
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "appear to confirm"
+   ]
+  }
+ },
+ {
+  "replaces": "c39146c1-a048-4f14-be51-20bcbdeafbf7",
+  "content": {
+   "sentence": "The village is ___ by road during the winter months.",
+   "hint_word": "access"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "inaccessible"
+   ]
+  }
+ },
+ {
+  "replaces": "651ac3fd-45a0-4220-affe-64cc570055f5",
+  "content": {
+   "sentence": "The manager remained ___ of the staff's concerns until an accident forced her to act.",
+   "hint_word": "heed"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "heedless"
+   ]
+  }
+ },
+ {
+  "replaces": "1086b4a6-6b20-495c-bf1b-03e5ef3db418",
+  "content": {
+   "sentence": "Their relationship had been ___ damaged by the dispute.",
+   "hint_word": "irrevocable"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "irrevocably"
+   ]
+  }
+ },
+ {
+  "replaces": "0abf76bc-3769-4b32-81d3-e4c1d6c354df",
+  "content": {
+   "sentence": "The professor explained the theory with remarkable ___.",
+   "hint_word": "lucid"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "lucidity"
+   ]
+  }
+ },
+ {
+  "replaces": "94bcbab6-c2fe-4e3f-8c50-44af9c2b249f",
+  "content": {
+   "sentence": "The orchestra gave a ___ performance of the symphony.",
+   "hint_word": "peer"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "peerless"
+   ]
+  }
+ },
+ {
+  "replaces": "d7903322-0e9f-4707-8e7d-e18e2405673b",
+  "content": {
+   "sentence": "The two departments have long been at ___, and their rivalry is now affecting productivity.",
+   "hint_word": ""
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "loggerheads"
+   ]
+  }
+ },
+ {
+  "replaces": "4743a78a-73d7-44dd-80d0-28f0655747a3",
+  "content": {
+   "sentence": "The board's ___ in the face of falling sales baffled shareholders.",
+   "hint_word": "inert"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "inertia"
+   ]
+  }
+ },
+ {
+  "replaces": "6b69612b-aa21-4c2f-88f6-c873d8d29a45",
+  "content": {
+   "sentence": "The company's ___ pricing strategy alienated many loyal customers.",
+   "hint_word": "rapacity"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "rapacious"
+   ]
+  }
+ },
+ {
+  "replaces": "87dfd0f5-d911-4c31-b71c-ea9b6cbf0b80",
+  "content": {
+   "sentence": "The scandal ___ the company's reputation for years.",
+   "hint_word": "tarnish"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "tarnished"
+   ]
+  }
+ },
+ {
+  "replaces": "197c779d-e894-4b4a-b904-6290999e9c1d",
+  "content": {
+   "sentence": "The new CEO's ___ approach to spending left little room for staff perks.",
+   "hint_word": "austerity"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "austere"
+   ]
+  }
+ },
+ {
+  "replaces": "a01b0c8e-5b3d-4d55-bcef-588f0280dacc",
+  "content": {
+   "sentence": "The negotiations were conducted in an atmosphere of mutual ___.",
+   "hint_word": "rancorous"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "rancour",
+    "rancor"
+   ]
+  }
+ },
+ {
+  "replaces": "feed04c6-87ea-4d59-88f3-f39b65d8eb7e",
+  "content": {
+   "sentence": "The film's ___ pacing tested the patience of even its most devoted fans.",
+   "hint_word": "languor"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "languid"
+   ]
+  }
+ },
+ {
+  "replaces": "8e56308f-1a3a-40a4-bff9-a1ab6fe2c4a0",
+  "content": {
+   "sentence": "The critics' praise was so ___ that the author was taken aback.",
+   "hint_word": "effuse"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "effusive"
+   ]
+  }
+ },
+ {
+  "replaces": "8310dfea-c216-4aea-a515-14a78b005b96",
+  "content": {
+   "sentence": "The proposal proved highly ___, splitting the committee down the middle.",
+   "hint_word": "contend"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "contentious"
+   ]
+  }
+ },
+ {
+  "replaces": "4abfec33-5339-4caf-8014-ddd461c4d66d",
+  "content": {
+   "sentence": "The repairs had been carried out so ___ that they had to be redone.",
+   "hint_word": "shoddy"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "shoddily"
+   ]
+  }
+ },
+ {
+  "replaces": "e5614fb5-5684-4ce8-8648-515d48531a9c",
+  "content": {
+   "sentence": "Thanks to the founder's ___, the company survived the recession without borrowing.",
+   "hint_word": "parsimonious"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "parsimony"
+   ]
+  }
+ },
+ {
+  "replaces": "658f63d6-117b-4170-9758-ec57873a40f0",
+  "content": {
+   "sentence": "Her ___ approach to record-keeping saved the firm during the audit.",
+   "hint_word": "fastidiousness"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "fastidious"
+   ]
+  }
+ },
+ {
+  "replaces": "abfbb55c-77f8-43cf-a5ec-51a870c4e1e4",
+  "content": {
+   "sentence": "The company's ___ pay structure no longer reflects the market.",
+   "hint_word": "anachronism"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "anachronistic"
+   ]
+  }
+ },
+ {
+  "replaces": "d3a86202-696f-447b-8ced-3a5282b70915",
+  "content": {
+   "sentence": "The team suffered an ___ defeat in the first round.",
+   "hint_word": "ignominy"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ignominious"
+   ]
+  }
+ },
+ {
+  "replaces": "f2bf8ddd-c711-4c77-bc8c-2f340bf0de49",
+  "content": {
+   "sentence": "The company was ___ with complaints after the launch.",
+   "hint_word": "deluge"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "deluged"
+   ]
+  }
+ },
+ {
+  "replaces": "de2764bb-41ce-49ae-a158-a40f74d8ba08",
+  "content": {
+   "sentence": "Public demand for the new phone seemed almost ___.",
+   "hint_word": "insatiability"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "insatiable"
+   ]
+  }
+ },
+ {
+  "replaces": "c670d791-da00-4fdb-8b47-1c08bc4d7267",
+  "content": {
+   "sentence": "It is ___ to me how such a gifted engineer could struggle to find work.",
+   "hint_word": "fathom"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "unfathomable"
+   ]
+  }
+ },
+ {
+  "replaces": "bc2cf3b6-c567-4c4a-9ce4-0c995c503f99",
+  "content": {
+   "sentence": "The new measures are intended to ___ the worst effects of the drought.",
+   "hint_word": "amelioration"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "ameliorate"
+   ]
+  }
+ }
+]

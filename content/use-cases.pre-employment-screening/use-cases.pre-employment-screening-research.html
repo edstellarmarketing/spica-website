@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-employment Screening Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Pre-employment screening · batch 4 · 2 December 2026</div>
+  <h1>Pre-employment screening: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free in one pass. The user pre-approved every stage decision in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Pre-employment screening: <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/pre-employment-screening</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 4 brief: the first hiring use case. Template from <code>research.html</code> Q5: the problem → how it works in 3 steps → which test → sample report → results / case study (placeholder only) → FAQ → CTA.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul>
+      <li><code>research.html</code> Q5 use-case table: job to be done "Only interview candidates with the right level"; best test 4 Skills · Speaking &amp; Listening; features "Job openings with a minimum level, invites, public job link, integrity review"; audience B2; keyword "pre-employment English test" (moved here from the Recruiters page)</li>
+      <li><code>solutions.ts</code> (recruiters: problem, answer, 3 steps, features) · <code>solutionExtras.ts</code> (recruiters FAQ) · <code>tests.ts</code> (times, skills, credits) · <code>prices.ts</code> (pilot, <code>SHOW_PRICES=false</code>)</li>
+      <li>Live site pages: <code>faq</code> (credits returned), home (integrity timeline, reports with interview questions), <code>developers</code> (Enterprise API and webhooks)</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th></tr></thead>
+      <tbody>
+        <tr><td><b>URL</b></td><td><code>/use-cases/pre-employment-screening</code>; breadcrumb Home › For Organizations › Use cases › Pre-employment screening</td></tr>
+        <tr><td><b>Audience</b></td><td>Recruiters and in-house hiring teams (B2), also BPO hiring (B3)</td></tr>
+        <tr><td><b>Job of the page</b></td><td>Own the keyword "pre-employment English test"; show the 3-step flow; send to Book a demo</td></tr>
+        <tr><td><b>CTAs</b></td><td>Book a demo (primary) · See a sample report (/samples) · Ask about a pilot</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1:</b> use-case page for hiring teams at <b>/use-cases/pre-employment-screening</b>, Q5 template, CTA Book a demo. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul>
+      <li>Four standard US web searches on 2 December 2026: "pre-employment English test", "English test for hiring candidates online", "English proficiency test for job applicants", "pre-employment English screening".</li>
+      <li><b>No paid SEO tool</b>: volume unknown; difficulty estimated from who appears. Results come from a search API, not live Google positions. Check in Google Keyword Planner (US).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead>
+      <tbody>
+        <tr><td><b>pre-employment English test</b> (register)</td><td>Adaface (test page, many language copies), Criteria CLPT, eSkill, iMocha, WeCP, Bryq, Pearson Versant, TestGorilla blog; Edstellar's own assessment-services page</td><td>Buying (B2B)</td><td><span class="tag">Medium</span></td><td>Exact job to be done; mostly mid-size test-library vendors</td></tr>
+        <tr><td>English test for hiring</td><td>Adaface, HackerEarth, Toggl Hire, TestGorilla CEFR tests, iMocha</td><td>Buying</td><td><span class="tag">Medium</span></td><td>Good variant → secondary</td></tr>
+        <tr><td>English proficiency test for job applicants</td><td>ETS TOEIC blog, Mettl blog, Criteria, Preply guides, Cambridge (RMIT), British Council Foundation test</td><td>Mixed (guides + brands)</td><td><span class="tag warn">Medium–hard</span></td><td>Longer; big brands → secondary</td></tr>
+        <tr><td>pre-employment English screening</td><td>Adaface, TestGorilla blog, Pearson, Transparent, Criteria, legal guidance pages (LeadingAge MN)</td><td>Buying + compliance</td><td><span class="tag">Medium</span></td><td>Matches page name → secondary (H2)</td></tr>
+        <tr><td>candidate English screening</td><td>(Q2 term; not searched separately)</td><td>Buying</td><td>—</td><td>Natural phrase → secondary</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why keep "pre-employment English test"</h4><ul>
+        <li>Clear buying intent; the results are vendor test pages, not only exam boards.</li>
+        <li>Competitors are mostly multiple-choice test libraries; few test speaking. Spica's spoken tests and human-reviewed proctoring are a real difference.</li>
+        <li>Q5 moved this keyword here from the Recruiters page; no collision in the register.</li>
+      </ul></div>
+      <div class="card"><h4>Risks</h4><ul>
+        <li>Several results raise US legal limits (test only when the job needs English). The page carries a short fair-use note.</li>
+        <li>Edstellar's own "English Proficiency Assessment Services" page appears for this keyword; the two sites may compete (business decision).</li>
+      </ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary: "pre-employment English test"</b> (unchanged).<br><b>Secondary:</b> English test for hiring · candidate English screening · pre-employment English screening · English proficiency test for job applicants. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "pre-employment English test", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Stage 2 searches reused (shared with high-volume and campus pages). Six provider pages read with WebFetch on 2 December 2026.</li>
+      <li><b>Excluded:</b> TestGorilla and Preply blog posts (articles/listicles), Pearson PDF, ETS TOEIC blog, Mettl blog, LeadingAge MN and altalang (guidance), Hiretruffle field notes, Adaface copies in other languages (duplicates). Transparent's corporate page redirected to a near-empty page.</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>Speaking?</th><th>FAQ</th></tr></thead>
+      <tbody>
+        <tr><td><b>Adaface</b></td><td>Pre-employment English Online Test</td><td>~2,000 · 8</td><td>"1200+ customers", named testimonials, % claims</td><td>No</td><td>14 Qs</td></tr>
+        <tr><td><b>Criteria</b> CLPT</td><td>English Language Proficiency Test (CLPT)</td><td>~650 · 1 (H3s)</td><td>I/O validation claim; CEFR equivalent per skill</td><td>Yes (AI-scored)</td><td>None</td></tr>
+        <tr><td><b>eSkill</b></td><td>English Language (US)</td><td>~650 · 3</td><td>GDPR, AICPA badges</td><td>No (multiple choice)</td><td>None</td></tr>
+        <tr><td><b>TestGorilla</b></td><td>English language tests</td><td>~1,300 · 9</td><td>G2 badges, SOC 2, case study %, expert bios; CEFR A1–C2 explainer</td><td>Listed, but tests are multiple choice</td><td>6 Qs</td></tr>
+        <tr><td><b>HackerEarth</b></td><td>English Proficiency Test: Hire Confident Communicators…</td><td>~1,900 · 14</td><td>Big-tech logos, % claims, G2, ISO</td><td>Yes (speech recognition)</td><td>6 Qs</td></tr>
+        <tr><td><b>EduSynch</b> (corporate)</td><td>English Screening for Talent Acquisition and High-Volume Hiring</td><td>~700 · 7</td><td>Brand logos, SOC 2, "1M users"</td><td>Yes</td><td>4 Qs</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What most share</h4><ul>
+        <li>Hero with Book a demo or Start free trial</li>
+        <li>"What it measures" list, roles it suits, CEFR levels</li>
+        <li>Sample questions or a sample scorecard link (Adaface, Criteria, HackerEarth)</li>
+        <li>Anti-cheating features; ATS integration claims</li>
+        <li>Median ~1,000–1,300 words; FAQ on 4 of 6</li>
+      </ul></div>
+      <div class="card"><h4>Gaps Spica can fill with real facts</h4><ul>
+        <li><b>The hiring workflow itself</b> (job opening with a minimum level → invites → decision); most show a test, not a workflow</li>
+        <li><b>Spoken English</b> with recordings the recruiter can play</li>
+        <li><b>People review every flag</b>; nothing fails anyone automatically (competitors stress AI proctoring)</li>
+        <li><b>Candidate experience</b>: no account, system check, same timers, help page</li>
+        <li><b>Fair use</b>: none of the vendor pages says "test only what the job needs"; legal guidance pages do</li>
+        <li><b>Credits back</b> for unused invitations</li>
+      </ul></div>
+    </div>
+    <div class="note"><b>Do not copy:</b> customer counts, % accuracy or ROI claims, G2 / ISO / SOC 2 badges. Spica has none confirmed.</div>
+    <h3>Decision</h3>
+    <div class="note good">About <b>1,000–1,200 words</b> in the Q5 template, adding a candidate-experience section and an integrity section (stage 3 gaps). <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stages 2–3)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://www.adaface.com/assessment-test/pre-employment-english-test-advanced-level">Adaface</a> · <a href="https://criteriacorp.com/assess/skills/english-language-proficiency-test-clpt">Criteria CLPT</a> · <a href="https://www.eskill.com/assessments/english-language-us">eSkill</a> · <a href="https://www.testgorilla.com/language-tests/english/">TestGorilla</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a> · <a href="https://edusynch.com/cefr-level-testing/corporate">EduSynch</a></li>
+      <li>Excluded: <a href="https://testgorilla.com/blog/english-test-for-employment">TestGorilla blog</a> · <a href="https://preply.com/en/blog/b2b-guide-to-language-proficiency-tests/">Preply guide</a> · <a href="https://leadingagemn.org/resources/resource-library/pre-employment-testing-for-reading-and-writing-english">LeadingAge MN guidance</a> · <a href="https://www.ets.org/toeic/about/blog/english-proficiency-testing-hiring-decisions.html">ETS blog</a></li>
+      <li>Also in results: <a href="https://www.edstellar.com/talent-assessment-services/language-proficiency-assessment">Edstellar English Proficiency Assessment Services</a> (parent company)</li>
+    </ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes where?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title (52)</td><td>Pre-Employment English Test for Hiring Teams | Spica</td><td>Primary (start)</td></tr>
+        <tr><td>Meta (146)</td><td>Run a pre-employment English test before the interview. Set a CEFR level per job, invite up to 200 candidates and read proctored reports by skill.</td><td>Primary · CEFR</td></tr>
+        <tr><td>Schema</td><td>Organization · BreadcrumbList · Service ("Pre-employment English test") · HowTo (3 steps) · FAQPage</td><td>Primary as Service name</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Hero + answer block</td><td><b>H1: Pre-employment English test: check English before the interview</b></td><td>Primary</td><td>H1 · answer block (first 100 words)</td></tr>
+        <tr><td>2</td><td>The problem</td><td>H2: Why check English before the interview?</td><td>—</td><td>Direct answer · fair-use note</td></tr>
+        <tr><td>3</td><td>How it works (3 steps)</td><td>H2: How does pre-employment English screening work?</td><td>pre-employment English screening · candidate English screening</td><td>H2 · intro sentence · steps (HowTo) · /developers link</td></tr>
+        <tr><td>4</td><td>Which test</td><td><b>H2: Which pre-employment English test should candidates take?</b></td><td>Primary · English test for hiring</td><td>H2 · intro · table (time, skills, credits) · /levels</td></tr>
+        <tr><td>5</td><td>Candidate experience (gap)</td><td>H2: What do candidates see?</td><td>English proficiency test for job applicants</td><td>Lead · ticks · /invited, /tests/prep</td></tr>
+        <tr><td>6</td><td>Sample report</td><td>H2: What does a candidate report show?</td><td>—</td><td>Ticks · report mock · /samples</td></tr>
+        <tr><td>7</td><td>Integrity (gap)</td><td>H2: How does Spica keep results honest and fair?</td><td>CEFR</td><td>3 cards · CEFR outbound link · /test-quality, /security</td></tr>
+        <tr><td>8</td><td>Results / case study</td><td>H2: Results from hiring teams</td><td>—</td><td>Placeholders · pilot CTA</td></tr>
+        <tr><td>9</td><td>FAQ (7)</td><td>H2: Questions hiring teams ask</td><td>Primary (Q1)</td><td>FAQPage</td></tr>
+        <tr><td>10</td><td>CTA</td><td>H2: Interview only candidates whose English fits</td><td>—</td><td>Book a demo · sample report · related links</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Decision</h3>
+    <div class="note good">10 sections; primary in title, meta, H1, answer block, one H2 and FAQ. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>Copy checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul>
+      <li>Full copy: <code>content/use-cases.pre-employment-screening/content.md</code> · raw results: <code>check-results.txt</code></li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>73.2</b> · lowest 65.4 (integrity)</td></tr>
+        <tr><td>Average sentence</td><td>≤ 18 words</td><td><b>9.2</b> · none over 25</td></tr>
+        <tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.19 %</b> (4 uses in 1,010 words)</td></tr>
+        <tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr>
+        <tr><td>Secondary</td><td>1–3 each</td><td>1 · 1 · 1 · 1</td></tr>
+        <tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>52 / 146</b></td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes after the first run</h4><ul>
+        <li>Hero section scored 54.4; the answer block was rewritten in shorter words (now 67.2).</li>
+        <li>Density was 1.6 % at 940 words. A candidate-experience section was added (a stage 3 gap) and one FAQ use removed: now 1.19 %.</li>
+      </ul></div>
+      <div class="card"><h4>AEO / GEO: done</h4><ul>
+        <li>48-word answer block; question H2s with the answer first</li>
+        <li>Citable facts: up to 200 invites, minutes, credits, 10–90, CEFR per skill, pilot</li>
+        <li>Table + lists; CEFR outbound link; Service, HowTo, FAQPage schema; "Last updated"</li>
+      </ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good">Content ready. <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.pre-employment-screening/use-cases.pre-employment-screening.html</code>. Shell from <code>content/home/home.html</code>; Sign in → <code>https://spica.edstellar.com/app/login</code>; no draft banner.</li>
+      <li>Breadcrumbs with BreadcrumbList JSON-LD; dark hero with a decorative candidate list (sample data, hidden on phones); steps, test table, report mock (made-up data, labelled), integrity cards, placeholder box, FAQ, CTA band.</li>
+      <li>JSON-LD: Organization, BreadcrumbList, Service, HowTo, FAQPage.</li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>content_check.py</td><td>Flesch 73.2 · primary 1.19 % · 52 / 146 · all placements OK</td></tr>
+        <tr><td>HTML parse + JSON-LD</td><td>Parses; 5 JSON-LD blocks valid (batch script)</td></tr>
+        <tr><td>Browser 1440 / 390</td><td>Not run: starting the local server on port 8804 was refused by the permission system, and Playwright blocks file:// pages. Layout uses the home page's tested grid and components; run the check before launch.</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>Replace <b>[Case study — needs a real customer result and written approval]</b> and <b>[Customer quote — needs approval]</b>, or hide the results section.</li>
+      <li>Legal review of the fair-use note ("Check local hiring rules with your legal team").</li>
+      <li>Decide how this page and Edstellar's "English Proficiency Assessment Services" page link to each other.</li>
+      <li>/samples, /invited and /tests/prep are linked; they must be live (batches 1, 2 and 8).</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b> <i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

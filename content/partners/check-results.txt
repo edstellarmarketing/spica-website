@@ -1,0 +1,32 @@
+Page: content/partners/partners.html
+Title (48 chars): English Test Reseller Program & Partners | Spica
+Meta  (150 chars): Join the Spica English test reseller program, or become a Channel, Affiliate or Referral Partner. Get a partner portal, demo licenses and clear terms.
+H1 x1: ['English test reseller program and partnerships']
+
+Words 1048 (main content) · prose 752 words in 92 sentences · avg 8.2 words/sentence
+Flesch Reading Ease (prose): 71.2 (fairly easy)
+
+By section:
+    63.0  plain English       77 w  (before first H2)
+    73.0  fairly easy        116 w  Which partner program fits you?
+    74.0  fairly easy         94 w  How does the English test reseller program work?
+    77.1  fairly easy        112 w  Channel, affiliate and referral partners
+    70.6  fairly easy        105 w  How do demo licenses work?
+    68.1  plain English       60 w  What do Spica partners get?
+    90.1  very easy           25 w  How do I become a Spica partner?
+    65.2  plain English      148 w  Partner questions
+    75.1  fairly easy         15 w  Bring English testing to your clients
+
+Primary: "English test reseller program"  count 3  density 1.15%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.38%  English test affiliate program
+    3x   0.57%  Channel Partner
+    3x   0.57%  Referral Partner
+    3x   0.57%  demo licenses
+    1x   0.19%  partner portal

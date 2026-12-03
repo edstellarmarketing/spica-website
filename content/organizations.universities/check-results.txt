@@ -1,0 +1,32 @@
+Page: content/organizations.universities/organizations.universities.html
+Title (56 chars): English Assessment for Universities and Colleges | Spica
+Meta  (155 chars): English assessment for universities: admit applicants, place and prepare students, and give them certificates employers can check online. For students 18+.
+H1 x1: ['English assessment for universities and colleges']
+
+Words 970 (main content) · prose 644 words in 76 sentences · avg 8.5 words/sentence
+Flesch Reading Ease (prose): 69.0 (plain English)
+
+By section:
+    59.2  fairly difficult    95 w  (before first H2)
+    68.3  plain English       72 w  Why do universities test English?
+    66.7  plain English       62 w  How does English assessment for universities work?
+    78.2  fairly easy         10 w  What can a college do with Spica?
+    74.7  fairly easy         54 w  Which tests do universities use?
+    62.5  plain English       74 w  What do admissions and placement teams get?
+    83.1  easy                66 w  Is there an education price?
+    62.4  plain English       74 w  How can faculty trust a new test?
+    73.9  fairly easy        119 w  Questions colleges ask
+    70.8  fairly easy         18 w  Plan your next intake with Spica
+
+Primary: "English assessment for universities"  count 2  density 0.82%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.41%  English test for universities
+    1x   0.52%  English placement test for universities
+    1x   0.31%  English exit test
+    1x   0.41%  English assessment for students

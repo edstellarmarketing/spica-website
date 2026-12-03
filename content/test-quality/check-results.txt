@@ -1,0 +1,31 @@
+Page: content/test-quality/test-quality.html
+Title (58 chars): English Test Validity and Reliability | Spica Test Quality
+Meta  (154 chars): English test validity and reliability at Spica: how questions are written and reviewed, why timing is the same for all, and how accents are scored fairly.
+H1 x1: ['How Spica builds English test validity and reliability']
+
+Words 1031 (main content) · prose 732 words in 75 sentences · avg 9.8 words/sentence
+Flesch Reading Ease (prose): 73.6 (fairly easy)
+
+By section:
+    65.9  plain English       85 w  (before first H2)
+    75.5  fairly easy         95 w  What do English test validity and reliability mean?
+    61.9  plain English       65 w  How is a Spica question made?
+    87.4  easy                84 w  Is Spica a CEFR aligned English test?
+    77.6  fairly easy         81 w  Why do all test takers get the same conditions?
+    72.0  fairly easy         96 w  Is Spica a fair English test for every speaker?
+    70.5  fairly easy         69 w  Is an online English test accurate?
+    73.8  fairly easy        139 w  Questions people ask
+    75.5  fairly easy         18 w  See how a Spica test is built
+
+Primary: "English test validity and reliability"  count 3  density 1.45%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.39%  CEFR aligned English test
+    1x   0.39%  online English test accurate
+    1x   0.29%  fair English test
+    1x   0.29%  English test reliability

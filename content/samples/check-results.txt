@@ -1,0 +1,30 @@
+Page: content/samples/samples.html
+Title (48 chars): Sample English Test Report & Certificate | Spica
+Meta  (149 chars): See a sample English test report for each Spica test: a 10–90 score, a CEFR level per skill and tips. Plus a sample certificate and sample questions.
+H1 x1: ['Sample English test report and certificate']
+
+Words 1047 (main content) · prose 577 words in 72 sentences · avg 8.0 words/sentence
+Flesch Reading Ease (prose): 80.7 (easy)
+
+By section:
+    76.2  fairly easy         77 w  (before first H2)
+    79.6  fairly easy         53 w  What does a Spica score report show?
+    95.8  very easy           38 w  A sample English test report for each test
+    82.6  easy                64 w  Sample English certificate
+    74.9  fairly easy         65 w  How do employers read a candidate report?
+    79.1  fairly easy        156 w  Sample questions from each test
+    82.8  easy                98 w  Questions people ask
+    80.9  easy                26 w  Get a real report for your own English
+
+Primary: "sample English test report"  count 3  density 1.15%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.29%  sample score report
+    1x   0.29%  sample English certificate
+    3x   0.57%  sample questions
+    2x   0.38%  candidate report

@@ -1,0 +1,29 @@
+Page: content/certificate-check/certificate-check.html
+Title (55 chars): Verify an English Certificate | Spica Certificate Check
+Meta  (154 chars): Verify an English certificate from Spica: enter the code or scan the QR code to see the name, CEFR level, scores, test date and whether it is still valid.
+H1 x1: ['Verify an English certificate from Spica']
+
+Words 796 (main content) · prose 608 words in 67 sentences · avg 9.1 words/sentence
+Flesch Reading Ease (prose): 77.0 (fairly easy)
+
+By section:
+    87.9  easy                59 w  (before first H2)
+    66.0  plain English       83 w  What does the check show?
+    75.0  fairly easy         68 w  What do valid, expired and withdrawn mean?
+    92.5  very easy           85 w  How do I verify an English certificate from Spica?
+    61.4  plain English       86 w  Why can you trust a Spica certificate?
+    72.1  fairly easy         67 w  What the level means at work
+    82.7  easy               137 w  Questions people ask
+    73.8  fairly easy         23 w  Hiring? Test your own candidates
+
+Primary: "verify an English certificate"  count 2  density 1.01%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.38%  English certificate verification
+    3x   0.75%  certificate code
+    1x    0.5%  what the level means

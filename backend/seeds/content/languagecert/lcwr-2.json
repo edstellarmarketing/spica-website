@@ -1,0 +1,24 @@
+{
+  "exam": {
+    "code": "lcwr-2",
+    "test_type_id": "lcWriting",
+    "name": "LanguageCert-style Writing (A1-C2) - Set 2"
+  },
+  "parts": [
+    {
+      "sort_order": 1,
+      "label": "Writing: Report, article or review",
+      "item_type_id": "lc_write_task2",
+      "items": [
+        {
+          "cefr_level": "B2",
+          "topic": "technology and learning",
+          "content": {
+            "prompt": "A website for people who want to learn new skills in their free time is asking readers to write reviews of an online course or app they have used. The best reviews will be published on the website. Write your review (200-250 words). In your review you should:\n- say what the course or app teaches and why you chose it\n- describe what was good and what was less helpful about it\n- say what kind of learner would benefit most from it and whether you would recommend it"
+          },
+          "answer_set": {}
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+Page: content/demo/demo.html
+Title (48 chars): English Assessment Demo and 30-Day Pilot | Spica
+Meta  (130 chars): Book an English assessment demo of Spica: 30 minutes online with made-up data, then a 30-day pilot with 10 licenses for your team.
+H1 x1: ['Book an English assessment demo']
+
+Words 906 (main content) · prose 519 words in 61 sentences · avg 8.5 words/sentence
+Flesch Reading Ease (prose): 76.6 (fairly easy)
+
+By section:
+    65.8  plain English       67 w  (before first H2)
+    90.7  very easy           23 w  Tell us about your team
+    78.2  fairly easy        107 w  What happens in an English assessment demo?
+    76.9  fairly easy         92 w  How does the 30-day pilot work?
+    64.2  plain English       67 w  Who should book a demo?
+    91.6  very easy           42 w  Want to look first?
+    78.1  fairly easy        105 w  Questions people ask
+    82.4  easy                16 w  See Spica with your own use in mind
+
+Primary: "English assessment demo"  count 3  density 0.99%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    2x   0.44%  30-day pilot
+    1x   0.66%  English test free trial for companies
+    2x   0.66%  book a demo
+    2x   0.66%  request a demo

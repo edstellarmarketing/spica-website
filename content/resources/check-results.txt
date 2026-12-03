@@ -1,0 +1,28 @@
+Page: content/resources/resources.html
+Title (52 chars): English Test Resources: Guides, FAQ and Help | Spica
+Meta  (139 chars): English test resources from Spica: guides for test takers, help for HR teams, an FAQ, fair test comparisons and API docs, all in one place.
+H1 x1: ['English test resources']
+
+Words 696 (main content) · prose 359 words in 38 sentences · avg 9.4 words/sentence
+Flesch Reading Ease (prose): 81.1 (easy)
+
+By section:
+    84.4  easy                67 w  (before first H2)
+    76.9  fairly easy        123 w  Find the right English test resources
+    98.3  very easy           16 w  Guides for people taking a test
+    85.1  easy                19 w  Resources for HR teams and trainers
+    75.6  fairly easy        106 w  What should you know about Spica first?
+    95.4  very easy           11 w  Questions about these resources
+    88.7  easy                17 w  Still have a question?
+
+Primary: "English test resources"  count 3  density 1.29%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.43%  English test guides
+    2x   1.15%  resources for HR teams
+    1x   0.43%  English assessment resources

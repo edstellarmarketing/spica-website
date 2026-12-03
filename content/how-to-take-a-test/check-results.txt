@@ -1,0 +1,31 @@
+Page: content/how-to-take-a-test/how-to-take-a-test.html
+Title (51 chars): How to Take an Online English Test: 6 Steps | Spica
+Meta  (152 chars): How to take an online English test with Spica: what you need, the free device check, test day rules, tips, and when your results and certificate arrive.
+H1 x1: ['How to take an online English test with Spica']
+
+Words 1072 (main content) · prose 877 words in 98 sentences · avg 8.9 words/sentence
+Flesch Reading Ease (prose): 80.5 (easy)
+
+By section:
+    80.4  easy                51 w  (before first H2)
+    85.4  easy               162 w  How to take an online English test in six steps
+    73.4  fairly easy         87 w  What do you need for an online English test?
+    85.0  easy               102 w  What happens on test day?
+    72.3  fairly easy         98 w  What are the rules for a Spica test?
+    77.4  fairly easy        117 w  English test tips for your best result
+    87.0  easy                95 w  When do I get my results?
+    77.0  fairly easy        143 w  Questions people ask
+    87.9  easy                22 w  Ready when you are
+
+Primary: "how to take an online English test"  count 2  density 1.31%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.37%  online English test requirements
+    1x   0.28%  English test tips
+    1x   0.19%  remote proctoring
+    2x   0.37%  system check

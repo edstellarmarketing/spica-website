@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo page | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Batch 8 · Demo · 2 December 2026</div>
+  <h1>Demo page: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free on 2 December 2026 with every decision pre-approved by the user.</p>
+  <div class="pipeline"><a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a><a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a><a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a><a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a><a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a><a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a></div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Demo: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/demo</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 8 input: "demo: a demo-request form (fields only, no backend) plus the 30-day pilot with 10 licences."</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q2 (/demo row), Q3 (B1–B5), Q5 ("Book a Demo / Start a Pilot /demo · Change"; menu feature links), Q6 (pilot → contract)</li><li><code>website/app/(site)/demo/page.tsx</code> (live demo page: about 30 minutes online, admin/manager/recruiter consoles, demo organization with made-up data, pilot)</li><li><code>website/lib/prices.ts</code> (<code>PILOT = {licences: 10, days: 30}</code>)</li><li><code>website/components/ContactForm.tsx</code> (live form: topic, name, organization, message; mailto, no server)</li><li><code>website/lib/site.ts</code> (<code>salesEmail</code> is still a placeholder)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/demo</code>; breadcrumb Home › For Organizations › Book a demo</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>B1 companies, B2 recruiters, B3 BPOs, B4 training providers, B5 universities</td><td>Q5 page table</td></tr><tr><td><b>Job</b></td><td>Turn an organization visitor into a demo request, then a pilot. Sample reports move to /samples.</td><td>Q5</td></tr><tr><td><b>Primary CTA</b></td><td>Request a demo (form) · secondary: See sample reports, See pricing</td><td>Q5</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul><li>The live /demo page mixes demo, sample reports and the free test. In the new hierarchy, samples get their own page (/samples), so /demo focuses on the form and the pilot and links to /samples.</li><li>The form is fields only: it shows a "not connected yet" message on submit. A form service or CRM must be chosen before launch.</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> /demo is the organization conversion page: demo-request form, what the demo shows, the 30-day pilot with 10 licenses, and links to samples and pricing.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the demo page rank for?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Starting primary from the register: <b>"English assessment demo"</b>. Four US searches on 2 December 2026.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>WebSearch (standard): "English assessment demo", "English test free trial for companies", "book a demo English proficiency test for employers", "English language assessment pilot program for companies"</li><li>No paid SEO tool: volume unknown; difficulty estimated from who appears. Check in Google Keyword Planner.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody><tr><td><b>English assessment demo</b></td><td>Cambridge Linguaskill demo (test-taker demo), Speaknow, Pearson Versant flyer, TestInvite, Promova, school and teacher resources</td><td>Mixed: try a test / see a product</td><td>Low</td><td>Exact fit; few vendor demo pages compete</td></tr><tr><td>English test free trial for companies</td><td>Tracktest, Preply, EnglishScore, EF SET, ABA English, Papora, VTCT</td><td>B2B trial</td><td>Medium</td><td>Good secondary; Spica's trial is the pilot</td></tr><tr><td>book a demo English proficiency test for employers</td><td>British Council, Cambridge employer pages, Xobin, Criteria, EnglishScore</td><td>B2B</td><td>Medium–hard</td><td>Long, exam-board heavy</td></tr><tr><td>English language assessment pilot program for companies</td><td>British Council, EF, iTEP (pilot testing options), Tracktest, World Learning</td><td>B2B</td><td>Medium</td><td>Low volume; use "pilot" as supporting term</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><ul><li>"English assessment demo" has the lowest competition and matches the page exactly.</li><li>Some searchers want a sample test (Cambridge's demo). The page answers that with links to the free placement test and samples.</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "English assessment demo"</b> (unchanged).<br><b>Secondary:</b> 30-day pilot · English test free trial for companies · book a demo · request a demo<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking providers</div><h2>Who appears for "English assessment demo", and how do they ask for a demo?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Searches from stage 2 reused. 3–5 provider pages planned for a conversion page.</li><li><b>Read:</b> Tracktest (English for companies), TestInvite (Quick English Test), EnglishScore for Business, SmallTalk2Me for Business.</li><li><b>Fetch failed:</b> Speaknow (HTTP 500), iTEP career testing (TLS error), Cambridge Linguaskill demo (404). Search snippets used for these.</li><li><b>Excluded:</b> Pearson flyer PDF, NPR article, university and council pages, Twinkl and other teacher resources, ACL paper, Google Doc, Preply and Xobin blog guides.</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://testinvite.com/lang/en/solutions/talent-assessment/tests/product/quick-english-test">TestInvite</a> · <a href="https://www.englishscore.com/for-business/for-business/">EnglishScore for Business</a> · <a href="https://smalltalk2.me/business">SmallTalk2Me</a> · snippets: <a href="https://speaknow.co/?p=211">Speaknow</a>, <a href="https://new.itepexam.com/career-testing/">iTEP</a>, <a href="https://cambridgeenglish.org/exams-and-tests/linguaskill/demo">Cambridge Linguaskill demo</a></li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>Offer</th><th>Form on page</th><th>Proof</th><th>FAQ</th></tr></thead><tbody><tr><td>Tracktest</td><td>"Start the free company trial" (self-serve account)</td><td>None (links to app sign-up)</td><td>ALTE/Eaquals logos, ~12 client logos, 1,000+ companies, one testimonial</td><td>None</td></tr><tr><td>TestInvite</td><td>Free 10-minute test; "Request a demo" goes to sign-up</td><td>None</td><td>None</td><td>6 Qs (about the test)</td></tr><tr><td>EnglishScore for Business</td><td>"Talk to the team"; reply within 24 hours</td><td>Fields not shown</td><td>British Council, CRELLA validation, GDPR</td><td>None</td></tr><tr><td>SmallTalk2Me</td><td>Free admin trial; "Contact sales", "Get a quote"</td><td>On a separate page</td><td>Logos, % claims, testimonials</td><td>11 Qs, none about demos</td></tr><tr><td>iTEP (snippet)</td><td>"Pilot testing options"</td><td>n/a</td><td>n/a</td><td>n/a</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>What they share</h4><ul><li>One CTA repeated (trial, demo or talk to sales)</li><li>Short pages (350–850 words)</li><li>Proof by logos and big numbers</li></ul></div><div class="card"><h4>Gaps Spica fills</h4><ul><li><b>Nobody says what happens in the demo</b>: Spica shows the real consoles with made-up data</li><li><b>Nobody explains the pilot</b>: Spica has 10 licenses for 30 days, and what a license includes</li><li><b>No "who should book" routing</b> by organization type</li><li><b>No FAQ about the demo</b> (length, commitment, integrations)</li><li><b>Look-first options</b>: sample reports, sample certificate, free test</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> about 800–900 words. Form near the top, then what the demo shows, the pilot, who it's for, look-first links and a demo FAQ. No logo walls or claimed numbers.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Primary 3 words; ~900 words → 2–4 uses.</li><li>Link text only for other pages' keywords: English assessment for employees, BPO English test, sample reports (/samples owns "sample English test report").</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li>Stages 2–3; live demo page</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section</th><th>Heading</th><th>Keywords</th><th>Where</th></tr></thead><tbody><tr><td>–</td><td>Head</td><td>Title: English Assessment Demo and 30-Day Pilot | Spica (48) · Meta (130)</td><td><b>Primary</b> · 30-day pilot</td><td>title, meta</td></tr><tr><td>1</td><td>Hero</td><td>H1: Book an English assessment demo</td><td><b>Primary</b></td><td>H1, 50-word answer block</td></tr><tr><td>2</td><td>Form</td><td>H2: Tell us about your team</td><td>–</td><td>12 fields, consent, what happens next</td></tr><tr><td>3</td><td>Demo content</td><td>H2: What happens in an English assessment demo?</td><td><b>Primary</b></td><td>H2, 4 cards</td></tr><tr><td>4</td><td>Pilot</td><td>H2: How does the 30-day pilot work? · H3: Is there an English test free trial for companies?</td><td>30-day pilot · English test free trial for companies</td><td>steps, H3 answer</td></tr><tr><td>5</td><td>Who</td><td>H2: Who should book a demo?</td><td>book a demo</td><td>routing table</td></tr><tr><td>6</td><td>Look first</td><td>H2: Want to look first?</td><td>–</td><td>samples, certificate, free test</td></tr><tr><td>7</td><td>FAQ (7)</td><td>H2: Questions people ask</td><td>–</td><td>FAQPage</td></tr><tr><td>8</td><td>CTA</td><td>H2: See Spica with your own use in mind</td><td>request a demo</td><td>buttons</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="card"><h4>Form fields (no backend)</h4><p style="margin:0">First name* · Last name* · Work email* · Phone (optional) · Organization* · Your role · Type of organization* (company, recruiter/staffing, BPO/contact center, training provider/language school, university/college, other) · Country* · What do you want to do? (screen candidates, train employees, place students, certify) · People to test each year (ranges) · Interested in a pilot? · Message (optional) · Consent to be contacted* with Privacy Policy link.</p></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>8 sections</b>, primary in title, meta, H1, answer block and one H2.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The demo copy, checked</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li>Copy: <code>content/demo/content.md</code> · results: <code>content/demo/check-results.txt</code></li><li>Facts: demo length, consoles and made-up data from <code>demo/page.tsx</code>; pilot from <code>prices.ts</code>; invite options from the home page copy (sourced from <code>solutions.ts</code>); integrations from the codebase (see Developers).</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code> on the built page</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch</td><td>≥ 60; no section &lt; 50</td><td><b>76.6</b> · lowest 64.2</td></tr><tr><td>Avg sentence</td><td>≤ 18</td><td><b>8.5</b> · none over 25</td></tr><tr><td>Primary density</td><td>0.5–1.5%</td><td><b>0.99%</b> (3 uses, 906 words)</td></tr><tr><td>Placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3</td><td>30-day pilot 2 · free trial for companies 1 · book a demo 2 · request a demo 2</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>48 / 130</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fixes after the first run</h4><ul><li>"30-day pilot" was used 6 times and "request a demo" 4 times; cut to 2 each (button and heading wording changed)</li><li>The hero scored 54.7; rewritten in shorter, plainer words (now 65.8)</li><li>A placeholder joined two sentences into one over 25 words; split into its own paragraph</li></ul></div><div class="card"><h4>AEO / GEO</h4><ul><li>50-word answer block</li><li>Question H2s/H3 with direct answers</li><li>Citable facts: 30 minutes, 10 licenses, 30 days, up to 200 invites per spreadsheet, 10–90 scale</li><li>Table (who should book), lists, FAQPage + Service JSON-LD</li><li>Not a visa test (FAQ)</li></ul></div></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Copy approved for build.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built demo page</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><ul><li><b>File:</b> <code>content/demo/demo.html</code>, shell from <code>content/home/home.html</code>; Sign in → <code>https://spica.edstellar.com/app/login</code>.</li><li>Breadcrumbs: Home › For Organizations › Book a demo</li><li>JSON-LD: Organization, BreadcrumbList, Service, FAQPage</li><li>Form: native validation; on submit shows "This form is not connected yet, so nothing was sent."</li></ul></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>content_check.py</code>; Python parse and JSON-LD check</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Flesch</td><td>76.6</td></tr><tr><td>Primary</td><td>0.99%, all OK</td></tr><tr><td>Title / meta</td><td>48 / 130</td></tr><tr><td>HTML / JSON-LD</td><td>Parses; 4 blocks valid</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="note"><b>Before it goes live:</b><ul><li>Connect the form to a form service or CRM (no backend today)</li><li>Replace <b>[sales email]</b> (also a placeholder in <code>site.ts</code>)</li><li>Confirm <b>[Pilot price and terms]</b>: is the pilot free, and what happens on day 31?</li><li>Decide whether the demo should offer self-booking (calendar link)</li></ul></div>
+    
+    <h3>Decision</h3>
+    <div class="note good"><b>Demo page built and verified.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+</div>
+</body>
+</html>

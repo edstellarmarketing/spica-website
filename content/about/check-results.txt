@@ -1,0 +1,31 @@
+Page: content/about/about.html
+Title (55 chars): About Spica by Edstellar | English Testing and Training
+Meta  (142 chars): About Spica by Edstellar: why a corporate training company built one place to measure, improve and certify English, and what Spica stands for.
+H1 x1: ['About Spica by Edstellar']
+
+Words 870 (main content) · prose 631 words in 66 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 68.6 (plain English)
+
+By section:
+    62.9  plain English       90 w  (before first H2)
+    72.8  fairly easy         95 w  Why did Edstellar build Spica?
+    77.8  fairly easy         76 w  What does Spica by Edstellar do?
+    76.9  fairly easy         57 w  What does Spica stand for?
+    60.6  plain English       77 w  How is Spica built so a result means something?
+    77.4  fairly easy         65 w  Who uses Spica?
+    58.6  fairly difficult    68 w  Who makes the Spica English test?
+    62.4  plain English       82 w  Questions people ask
+    67.3  plain English       21 w  Meet the team behind Spica
+
+Primary: "Spica by Edstellar"  count 4  density 1.38%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.23%  about Spica
+    1x   0.69%  who makes the Spica English test
+    3x   0.69%  Edstellar Inc.
+    3x   1.03%  corporate training company

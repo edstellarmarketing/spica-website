@@ -1,0 +1,31 @@
+Page: content/use-cases.admissions-screening/use-cases.admissions-screening.html
+Title (51 chars): English Admission Test for Colleges, Online | Spica
+Meta  (154 chars): An English admission test for colleges that set their own entry level. Applicants test online; you see each CEFR level by intake and record your decision.
+H1 x1: ['An English admission test for colleges, run online']
+
+Words 945 (main content) · prose 655 words in 68 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 68.3 (plain English)
+
+By section:
+    59.1  fairly difficult    60 w  (before first H2)
+    65.7  plain English       90 w  Why run your own English screening?
+    74.6  fairly easy         70 w  How does an English admission test for colleges work in Spica?
+    72.0  fairly easy         67 w  Which test should applicants take?
+    72.7  fairly easy         71 w  What does the admissions team see?
+    61.9  plain English       87 w  When is Spica the right admissions screening tool?
+    66.8  plain English        7 w  What happens after students are admitted?
+    63.2  plain English       46 w  What does admissions screening look like in practice?
+    68.9  plain English      135 w  Questions admissions teams ask
+    76.5  fairly easy         22 w  Screen your next intake with Spica
+
+Primary: "English admission test for colleges"  count 2  density 1.06%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.42%  English test for admissions
+    1x   0.21%  English screening
+    2x   0.42%  admissions screening

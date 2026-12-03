@@ -1,0 +1,31 @@
+Page: content/use-cases.english-training-programs/use-cases.english-training-programs.html
+Title (60 chars): Corporate English Training Program to a Target Level | Spica
+Meta  (155 chars): Run a corporate English training program that ends in proof. Place each employee, set a CEFR target and date, track practice and certify with a final test.
+H1 x1: ['A corporate English training program that ends in proof']
+
+Words 1003 (main content) · prose 756 words in 77 sentences · avg 9.8 words/sentence
+Flesch Reading Ease (prose): 75.7 (fairly easy)
+
+By section:
+    67.8  plain English       63 w  (before first H2)
+    65.3  plain English       73 w  Why do so many English courses fail to show results?
+    70.4  fairly easy         83 w  How does a corporate English training program work in Spica?
+    87.1  easy               117 w  Which tests does the program use?
+    74.9  fairly easy         65 w  What do managers see during the program?
+    74.4  fairly easy        110 w  What does an English training program for employees include?
+    71.4  fairly easy         55 w  What does a program to B2 look like?
+    79.0  fairly easy        165 w  Questions L&D teams ask
+    79.1  fairly easy         25 w  Start your English upskilling program
+
+Primary: "corporate English training program"  count 3  density 1.2%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.5%  English training program for employees
+    1x    0.3%  workplace English training
+    1x    0.2%  English upskilling
+    3x    0.9%  target CEFR level

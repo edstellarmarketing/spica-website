@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Organizations (hub) Page Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+.appr { margin: 8px 0 0; font-size: .9rem; color: var(--muted); }
+.card p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · For Organizations (hub) · batch 3 · 2 December 2026</div>
+  <h1>For Organizations (hub): research &amp; content pipeline</h1>
+  <p class="lead">Six stages for <code>/organizations</code>, run hands-free on 2 December 2026. The user pre-approved every stage decision. Each stage follows Scope → Sources → Findings → Analysis → Decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>For Organizations hub: <code style="background:rgba(255,255,255,.15);color:inherit">/organizations</code></h2></div>
+
+    <h3>Scope</h3>
+    <div class="card"><p>Batch 3 input from the coordinator: build <b>/organizations</b>, the hub for the For Organizations menu. No extra notes from the user. This stage confirms what the hub is for, who it serves and where it sends people.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul>
+      <li><code>research.html</code> Q3 (audiences B1–B5, gatekeepers C, verifiers D), Q5 (final hierarchy: /organizations hub with "By organization" and "By use case"), Q6 (business models by audience)</li>
+      <li><code>website/lib/solutions.ts</code>, <code>solutionExtras.ts</code>, <code>tests.ts</code>, <code>prices.ts</code> (pilot 10 licenses / 30 days, license and credit bands, <code>SHOW_PRICES = false</code>)</li>
+      <li>Header and footer of <code>content/home/home.html</code>; the current site has a <code>/solutions</code> route that Q5 renames to <code>/organizations</code></li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td><b>URL</b></td><td><code>https://spica.edstellar.com/organizations</code> (hub, level 1)</td><td>Q5</td></tr>
+        <tr><td><b>Job of the page</b></td><td>Route every B2B visitor to the right organization page or use case; explain the shared platform once (how it works, tests, pricing models, trust); collect demo and pilot requests</td><td>Q3 §5, Q5</td></tr>
+        <tr><td><b>Audiences</b></td><td>All B2B buyers: B1 companies, B2 recruiters, B3 BPOs (Tier 1); B4 training providers, B5 universities (Tier 2); gatekeepers C (IT, legal, procurement) who approve deals</td><td>Q3</td></tr>
+        <tr><td><b>Primary CTA</b></td><td><b>Book a demo</b> → /demo</td><td>Q4, Q5</td></tr>
+        <tr><td><b>Secondary CTA</b></td><td><b>Start a 30-day pilot</b> (10 licenses) → /demo; Sample reports → /samples</td><td>Q6, prices.ts</td></tr>
+        <tr><td><b>Must link to</b></td><td>5 organization pages, 9 use-case pages, /tests and test pages, /pricing, /samples, trust pages (/security, /how-ai-is-used, /test-quality, /recognition), /developers</td><td>Q5</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What the hub must do that child pages don't</h4><ul><li>Show both menus from Q5 on one page: by organization and by use case</li><li>Explain the two payment models (licenses vs credits) once</li><li>Answer gatekeepers' questions (SSO, SCIM, DPA, consent) in one place</li></ul></div>
+      <div class="card"><h4>Constraints</h4><ul><li>No real client logos, quotes or numbers yet: placeholders only</li><li>Prices hidden (<code>SHOW_PRICES = false</code>): price lines are tagged and drop out</li><li>Must not take any child page's keyword; child keywords appear only as link text</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the page is the <b>For Organizations hub (/organizations)</b>. It routes B2B visitors to five organization pages and nine use cases, explains the shared platform and pricing models, reassures gatekeepers, and leads to <b>Book a demo</b> or <b>Start a 30-day pilot</b>.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the hub rank for?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Starting candidate from the keyword register: <b>English assessment for organizations</b>.</li>
+      <li>Five standard US web searches on 2 December 2026 (below). No paid SEO tool was available, so <b>search volume is unknown</b> and difficulty is estimated from who appears. Results come from a search API, not live Google positions.</li>
+      <li>Taken by other pages, so not eligible: "English assessment for employees" (Companies), "English test for recruiters and staffing agencies", "BPO English test", "English test for language schools", "English test for universities", "AI English assessment platform" (home).</li>
+    </ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit for the hub</th></tr></thead>
+      <tbody>
+        <tr><td><b>English assessment for organizations</b></td><td>British Council ("English assessment for business"), EF Corporate ("Language assessments for organizations at scale"), ETS TOEIC corporate, British Council corporate, Bridge blog</td><td>Buying (B2B, all sectors)</td><td><span class="tag">Medium–hard</span></td><td>Exact: covers companies, recruiters, BPOs and education</td></tr>
+        <tr><td>English language testing for organizations (CEFR)</td><td>Cambridge Linguaskill and employer pages, British Council EnglishScore, Tracktest, EF</td><td>Buying</td><td><span class="tag">Hard</span></td><td>Good, but Cambridge dominates</td></tr>
+        <tr><td>English proficiency test for employers</td><td>ETS TOEIC, British Council (EnglishScore, Foundation), Cambridge, IELTS for employers, Preply listicle, Criteria CLPT</td><td>Buying (employers only)</td><td><span class="tag">Hard</span></td><td>Misses education; keep as secondary</td></tr>
+        <tr><td>Workplace English assessment platform</td><td>British Council, Pearson Versant HR, EF, ETS, Cambridge, Bridge</td><td>Buying (workforce)</td><td><span class="tag">Hard</span></td><td>Misses education; secondary</td></tr>
+        <tr><td>English test for organizations (hiring, training, education)</td><td>Tracktest, Pearson Versant, British Council, Cambridge, EnglishScore, EF SET</td><td>Buying</td><td><span class="tag">Medium–hard</span></td><td>Close variant</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why keep "English assessment for organizations"</h4><ul><li>It is the only phrase that matches a hub serving employers <b>and</b> education.</li><li>Big brands appear, but most use "for business" or "for companies"; only EF uses "for organizations" in an H1. The exact phrase is less contested than it looks.</li><li>No collision with any other page in the register.</li></ul></div>
+      <div class="card"><h4>Risks</h4><ul><li>Exam brands (British Council, EF, ETS, Cambridge) hold the top results. A new hub will rank slowly; most traffic will come from child pages.</li><li>"Organisations" (UK spelling) splits the query. We use US spelling per the brief.</li><li>Check volume in <b>Google Keyword Planner</b> (US).</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "English assessment for organizations"</b> (unchanged from the register).<br><b>Secondary:</b> English proficiency test for employers · English language assessment for business · English testing for companies · workplace English assessment.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://www.britishcouncil.org/exam/english/assessment-business">British Council: English assessment for business</a> · <a href="https://corporate.britishcouncil.org/testing-assessment">British Council corporate testing</a> · <a href="https://www.britishcouncil.in/exam/englishscore">EnglishScore for business</a></li>
+      <li><a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate Learning assessments</a> · <a href="https://www.ef.edu/corporatelp/efset">EF SET for companies</a> · <a href="https://www.ets.org/toeic/corporate.html">ETS TOEIC corporate</a></li>
+      <li><a href="https://cambridgeenglish.org/in/exams-and-tests/Linguaskill">Cambridge Linguaskill</a> · <a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://www.pearson.com/languages/hr-professionals/versant.html">Versant by Pearson</a> · <a href="https://criteriacorp.com/assess/skills/english-language-proficiency-test-clpt">Criteria CLPT</a></li>
+      <li>Excluded for type: <a href="https://preply.com/en/blog/b2b-english-language-proficiency-tests-for-companies">Preply listicle</a> · <a href="https://bridge.edu/tefl/blog/?p=35173">Bridge blog</a> · <a href="https://ielts.org/organisations/ielts-for-organisations/ielts-for-your-sector/ielts-for-employers">IELTS for employers</a> (visa-focused exam)</li>
+    </ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "English assessment for organizations", and how are their pages built?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Searches reused from stage 2 (the primary keyword plus "English language testing for organizations online CEFR" and "English test for organizations hiring training and education online platform").</li>
+      <li><b>Kept:</b> service-provider pages only. <b>6 pages read:</b> Tracktest, Versant by Pearson (HR professionals), EnglishScore for Business, Cambridge Linguaskill for employers (read on 2 Dec 2026), plus EF Corporate Learning assessments (read for the home page on 1 Dec 2026; the EF language-testing URL now redirects there). British Council's two business pages timed out and ETS returned a header error, so they are listed from search snippets only.</li>
+      <li><b>Excluded:</b> Preply and TestGorilla listicles, Bridge blog posts, the IELTS employer page (visa exam), the EnglishScore help-center article.</li>
+      <li>Search API results, not live Google positions: "appears in results for", not "ranks #N". Check with an incognito US Google search.</li>
+    </ul></div>
+    <h3>Findings: the provider pages</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof</th><th>CTA</th><th>FAQ · prices</th></tr></thead>
+      <tbody>
+        <tr><td><b>Tracktest</b><br><small>english-for-companies</small></td><td>English tests for companies</td><td>~400 · 3</td><td>Client logos, "1,000+ companies", Eaquals/ALTE, one testimonial, GDPR</td><td>Start the free company trial</td><td>None · on a separate page</td></tr>
+        <tr><td><b>Versant by Pearson</b><br><small>HR professionals</small></td><td>Versant by Pearson</td><td>~600 · 3</td><td>19 brand logos, "3 million tests a year", 2 testimonials, Credly badges</td><td>Speak to an expert</td><td>None · no</td></tr>
+        <tr><td><b>EnglishScore for Business</b></td><td>Hire with confidence. Develop with data. Prove proficiency at scale.</td><td>~800 · 6</td><td>British Council brand, "results in minutes", CRELLA validation, certificate verification</td><td>Talk to the team · View pricing</td><td>None · on a separate page</td></tr>
+        <tr><td><b>Cambridge Linguaskill</b><br><small>for employers</small></td><td>Linguaskill for employers</td><td>~550 · 7</td><td>9 client logos, ALTE/BSI, "results from three working days"</td><td>Contact us</td><td>None · no</td></tr>
+        <tr><td><b>EF Corporate Learning</b></td><td>Language assessments for organizations at scale</td><td>~700 · 5</td><td>Scale numbers, anonymous case</td><td>Contact</td><td>None · no</td></tr>
+        <tr><td><b>British Council</b> (snippets)</td><td>English assessment for business</td><td>n/a (timed out)</td><td>Brand; Aptis, Foundation English Test</td><td>n/a</td><td>n/a</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What they share</h4><ul><li>Short pages (400–800 words) built on brand and logos</li><li>One sales CTA (talk to us / demo); only Tracktest offers a free trial</li><li>Split by job: recruit vs develop staff (EnglishScore, Cambridge, Versant)</li><li>CEFR alignment on every page</li><li><b>No FAQ</b> on any of them; no prices on the page itself</li></ul></div>
+      <div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>One hub for employers and education</b>: none route to universities, training providers and BPOs from one page</li><li><b>Use-case routing</b>: no competitor lists use cases as pages (Q5)</li><li><b>Payment models explained</b>: licenses vs credits, the pilot, credits returned</li><li><b>Gatekeeper answers</b>: SSO/SCIM, DPA, consent and human review in one section</li><li><b>FAQ + schema</b> for answer engines</li></ul></div>
+    </div>
+    <div class="note"><b>What Spica must not copy:</b> "3 million tests", "1,000+ companies", brand-logo walls and validation claims. Spica has none of these confirmed, so it uses visible placeholders for logos and quotes.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> about 1,100–1,400 words (longer than competitors because the hub also routes), 10 sections. Keep what all competitors have (clear demo CTA, recruit vs develop split, CEFR). Win on the gaps: both menus as card grids, a test-by-goal table, the two payment models, a gatekeeper section and an FAQ.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://tracktest.eu/english-for-companies/">Tracktest: English tests for companies</a> · <a href="https://www.pearson.com/languages/hr-professionals/versant.html">Versant by Pearson for HR professionals</a> · <a href="https://www.englishscore.com/for-business/for-business/">EnglishScore for Business</a></li>
+      <li><a href="https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-for-employers/">Linguaskill for employers</a> · <a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate Learning assessments</a> · <a href="https://www.britishcouncil.org/exam/english/assessment-business">British Council (not readable on 2 Dec 2026)</a></li>
+    </ul></div>
+
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+
+    <h3>Scope &amp; inputs</h3>
+    <div class="card"><ul>
+      <li><b>Primary:</b> English assessment for organizations. <b>Secondary:</b> English proficiency test for employers · English language assessment for business · English testing for companies · workplace English assessment.</li>
+      <li><b>Other pages' keywords</b> appear only as link text: English assessment for employees, BPO English test, use-case names.</li>
+      <li>Target length 1,100–1,400 words. A 4-word primary at 0.5–1.5% means about <b>2–5 uses</b> in the body.</li>
+    </ul></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title (57)</td><td>English Assessment for Organizations | Spica by Edstellar</td><td>Primary (start)</td></tr>
+        <tr><td>Meta (≤155)</td><td>English assessment for organizations that hire, train or teach. One proctored online test, a CEFR level for each skill, and a 30-day pilot to start.</td><td>Primary · CEFR · pilot</td></tr>
+        <tr><td>URL</td><td><code>/organizations</code></td><td>n/a (hub)</td></tr>
+        <tr><td>Schema</td><td>Organization · BreadcrumbList · Service ("English assessment for organizations") · FAQPage</td><td>Primary as Service name</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Hero + answer block</td><td><b>H1: English assessment for organizations</b></td><td>Primary</td><td>H1 · answer block (first 100 words) · hero image alt · CTAs Book a demo / Start a 30-day pilot</td></tr>
+        <tr><td>2</td><td>Proof bar</td><td>(no heading)</td><td>—</td><td>Edstellar line · [Client logo] × 6 · facts: 6 tests, A1–C2, 200 per upload, 30-day pilot</td></tr>
+        <tr><td>3</td><td>By organization (routing)</td><td>H2: Who is Spica for?</td><td>link text: English assessment for employees, BPO English test</td><td>5 cards + demo card · quote placeholder · example (from solutions.ts)</td></tr>
+        <tr><td>4</td><td>By use case (Q5)</td><td>H2: What can you do with Spica?</td><td>—</td><td>9 use-case cards in 3 groups (H3 Hiring / Workforce / Education)</td></tr>
+        <tr><td>5</td><td>How it works</td><td><b>H2: How does English assessment for organizations work?</b></td><td>Primary (H2) · English language assessment for business</td><td>H2 · lead sentence · 3 steps</td></tr>
+        <tr><td>6</td><td>Tests by goal</td><td>H2: Which English test fits your goal?</td><td>workplace English assessment</td><td>Lead · table goal → test → time → skills</td></tr>
+        <tr><td>7</td><td>Pricing models</td><td>H2: How is Spica priced for organizations?</td><td>English testing for companies</td><td>3 cards (licenses, credits, education/volume) · price lines tagged <code>data-price</code></td></tr>
+        <tr><td>8</td><td>Gatekeepers (gap)</td><td>H2: Will IT, legal and procurement approve it?</td><td>—</td><td>4 cards · not-a-visa note · CEFR outbound link</td></tr>
+        <tr><td>9</td><td>FAQ</td><td>H2: Questions organizations ask</td><td>Primary (Q1) · English proficiency test for employers (Q2)</td><td>7 questions</td></tr>
+        <tr><td>10</td><td>Final CTA</td><td>H2: See Spica with your own people</td><td>—</td><td>Book a demo · Start a 30-day pilot · Last updated</td></tr>
+      </tbody>
+    </table></div>
+    <div class="grid2">
+      <div class="card"><h4>FAQ (7)</h4><ol style="margin:0;padding-left:20px"><li>What is English assessment for organizations?</li><li>Is Spica an English proficiency test for employers?</li><li>How many people can we invite at once?</li><li>Do test takers need an account?</li><li>Can we try Spica before we buy?</li><li>How do you stop cheating?</li><li>Can Spica be used for visas?</li></ol></div>
+      <div class="card"><h4>Keyword budget</h4><ul><li>Primary: H1, H2, FAQ Q1 + answer (4 body uses)</li><li>Each secondary: 1 use in its home section</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>10 sections.</b> Primary in title, meta, H1, answer block area, one H2, alt text and FAQ. Each secondary has one home. The hub fills the stage 3 gaps with the two routing grids, the payment models and the gatekeeper section.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The hub copy, checked for readability, keywords, AEO and GEO</h2></div>
+
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul>
+      <li>Written from the stage 4 map for busy HR and L&amp;D buyers, in short sentences.</li>
+      <li>Facts checked in code: invites by email, spreadsheet (up to 200) or public link, SCIM on Enterprise (<code>solutions.ts</code>); license contents and shared pool, credits returned (<code>solutionExtras.ts</code>); 1–4 credits per test (<code>tests.ts</code>); pilot, bands, education discount and <code>SHOW_PRICES</code> (<code>prices.ts</code>); SSO/SCIM/API/webhooks (<code>developers</code> page); DPA, GDPR/DPDP, human review, consent (<code>security</code> page); "most results ready in minutes" (test page fact row); example team of 40 (<code>solutions.ts</code> companies example).</li>
+      <li>Full copy: <code>content/organizations/content.md</code>. Checks were run on the built page and repeated after each fix.</li>
+    </ul></div>
+    <h3>Findings: check results (final)</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>77.6</b> (fairly easy); lowest section 59.9 (Will IT, legal and procurement approve it?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.9</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>0.95 %</b> (3 uses in 1,263 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>English proficiency test for employers 1 · English language assessment for business 1 · English testing for companies 1 · workplace English assessment 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>57 / 148</b></td></tr><tr><td>Word count</td><td>1,100–1,400</td><td><b>1,263</b> (main content)</td></tr></tbody></table></div>
+    <div class="card tbl"><table><thead><tr><th>Section</th><th>Flesch</th><th>Words (prose)</th></tr></thead><tbody><tr><td>(before first H2)</td><td>72.2</td><td>110</td></tr><tr><td>Who is Spica for?</td><td>78.7</td><td>51</td></tr><tr><td>What can you do with Spica?</td><td>76.6</td><td>13</td></tr><tr><td>How does English assessment for organizations work?</td><td>73.2</td><td>92</td></tr><tr><td>Which English test fits your goal?</td><td>99.8</td><td>73</td></tr><tr><td>How is Spica priced for organizations?</td><td>83.0</td><td>139</td></tr><tr><td>Will IT, legal and procurement approve it?</td><td>59.9</td><td>114</td></tr><tr><td>Questions organizations ask</td><td>80.1</td><td>183</td></tr><tr><td>See Spica with your own people</td><td>83.7</td><td>17</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>AEO / GEO: done</h4><ul><li>~50-word answer block under the H1</li><li>Question H2s with the direct answer first</li><li>Citable facts, one per sentence; a table and lists</li><li>Entity clarity and "not a visa test"; CEFR outbound link</li><li>FAQPage, Organization, BreadcrumbList, Service JSON-LD; Last updated date</li></ul></div>
+      <div class="card"><h4>Notes</h4><ul><li>Price figures are tagged <code>data-price</code> and marked "show only if prices are switched on"</li><li>Child-page keywords appear only as link text</li><li>Credits are described per credit (a test uses 1–4), not per test</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready for the build.</b> All checks pass (see table). All facts come from the codebase; logos and the quote are placeholders.</div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built hub page</h2></div>
+
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/organizations/organizations.html</code>, standalone. Shell copied from <code>content/home/home.html</code>: tokens, utility bar, header with mega menu, mobile menu, footer, sticky CTA, theme switch and script (the verify-form script removed because this page has no verify box). <b>Sign in</b> links point to <code>https://spica.edstellar.com/app/login</code>.</li>
+      <li>Dark hero with the same light streaks and pause button; the home animation is replaced by a static sample dashboard (marked "Sample", <code>role="img"</code> with alt text).</li>
+      <li>Breadcrumbs (Home › For Organizations) below the header, with BreadcrumbList JSON-LD. Components: cards, steps, table, price cards, FAQ, CTA band from <code>spica-components.html</code> / home.</li>
+      <li>JSON-LD: Organization, BreadcrumbList, Service, FAQPage (7). Visible "Last updated: 2 December 2026". No draft banner.</li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>77.6</b> (fairly easy); lowest section 59.9 (Will IT, legal and procurement approve it?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.9</b> words; 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>0.95 %</b> (3 uses in 1,263 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>English proficiency test for employers 1 · English language assessment for business 1 · English testing for companies 1 · workplace English assessment 1</td></tr><tr><td>Title / meta length</td><td>≤ 60 / ≤ 155</td><td><b>57 / 148</b></td></tr><tr><td>Word count</td><td>1,100–1,400</td><td><b>1,263</b> (main content)</td></tr></tbody></table></div>
+    <div class="card"><ul><li>HTML parses; one H1; all JSON-LD blocks parse as JSON (Python check)</li><li>Browser check (Playwright, port 8803): see the batch log <code>content/_pipeline/batch-3.md</code></li></ul></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>Replace the 6 <b>[Client logo]</b> placeholders and the <b>[Customer quote — needs approval]</b> card</li>
+      <li>Decide on prices: keep the tagged price lines (needs <code>SHOW_PRICES</code> on) or remove the figures</li>
+      <li>Align "per credit" (this page) with "per test" (home page)</li>
+      <li>Confirm "Most results are ready in minutes"</li>
+      <li>Port to Next.js as <code>/organizations</code> (today the route is <code>/solutions</code>; Q5 renames it)</li>
+    </ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Hub page built and checked.</b></div>
+    <p class="appr"><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></p>
+
+  </section>
+</div>
+</body>
+</html>

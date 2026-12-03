@@ -1,0 +1,29 @@
+Page: content/compare.english-tests/compare.english-tests.html
+Title (57 chars): Best English Test for Employers: 5 Tests Compared | Spica
+Meta  (149 chars): What is the best English test for employers? Compare Spica, Versant, Duolingo English Test, Linguaskill and TOEIC on skills, length, score and price.
+H1 x1: ['What is the best English test for employers?']
+
+Words 1189 (main content) · prose 776 words in 107 sentences · avg 7.3 words/sentence
+Flesch Reading Ease (prose): 77.8 (fairly easy)
+
+By section:
+    83.4  easy                68 w  (before first H2)
+    90.5  very easy           92 w  How do you pick the best English test for employers?
+    70.5  fairly easy        157 w  Five English tests compared
+    73.5  fairly easy        127 w  Which English test fits which hiring need?
+    71.0  fairly easy         60 w  What English level does each role need?
+    75.5  fairly easy        127 w  Where do these facts come from?
+    82.7  easy               126 w  Questions employers ask about English tests
+    81.4  easy                19 w  Test the English your jobs need
+
+Primary: "best English test for employers"  count 3  density 1.26%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.25%  English test comparison
+    1x   0.25%  workplace English test
+    1x   0.34%  English test for hiring

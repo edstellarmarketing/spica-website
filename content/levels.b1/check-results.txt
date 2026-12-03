@@ -1,0 +1,31 @@
+Page: content/levels.b1/levels.b1.html
+Title (53 chars): B1 English Level (Intermediate): Can-Do Guide | Spica
+Meta  (146 chars): What the B1 English level means: intermediate skills, B1 tasks at work, what changes at B2, and where B1 sits on IELTS, TOEFL and Duolingo scales.
+H1 x1: ['B1 English level: intermediate English you can use on your own']
+
+Words 1117 (main content) · prose 741 words in 73 sentences · avg 10.2 words/sentence
+Flesch Reading Ease (prose): 80.0 (easy)
+
+By section:
+    75.2  fairly easy         65 w  (before first H2)
+    88.3  easy                66 w  What is the B1 English level?
+    72.2  fairly easy         79 w  What does B1 mean for speaking, listening, reading and writing?
+    83.1  easy                82 w  Is B1 English good enough for a job?
+    69.5  plain English      134 w  B1 vs B2: what changes at the next level?
+    83.5  easy               106 w  What is B1 on IELTS, TOEFL and Duolingo?
+   100.5  very easy           30 w  How do you move from B1 to B2?
+    80.1  easy               155 w  Questions people ask
+    96.5  very easy           24 w  Find out where you are inside B1
+
+Primary: "B1 English level"  count 3  density 0.81%
+  OK title
+  OK meta_description
+  OK h1
+  -- first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.27%  B1 intermediate English
+    1x   0.45%  what is B1 level English
+    1x   0.27%  B1 vs B2
+    1x   0.36%  B1 English for jobs

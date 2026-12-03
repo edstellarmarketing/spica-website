@@ -1,0 +1,31 @@
+Page: content/organizations/organizations.html
+Title (57 chars): English Assessment for Organizations | Spica by Edstellar
+Meta  (148 chars): English assessment for organizations that hire, train or teach. One proctored online test, a CEFR level for each skill, and a 30-day pilot to start.
+H1 x1: ['English assessment for organizations']
+
+Words 1263 (main content) · prose 792 words in 89 sentences · avg 8.9 words/sentence
+Flesch Reading Ease (prose): 77.6 (fairly easy)
+
+By section:
+    72.2  fairly easy        110 w  (before first H2)
+    78.7  fairly easy         51 w  Who is Spica for?
+    76.6  fairly easy         13 w  What can you do with Spica?
+    73.2  fairly easy         92 w  How does English assessment for organizations work?
+    99.8  very easy           73 w  Which English test fits your goal?
+    83.0  easy               139 w  How is Spica priced for organizations?
+    59.9  fairly difficult   114 w  Will IT, legal and procurement approve it?
+    80.1  easy               183 w  Questions organizations ask
+    83.7  easy                17 w  See Spica with your own people
+
+Primary: "English assessment for organizations"  count 3  density 0.95%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.4%  English proficiency test for employers
+    1x    0.4%  English language assessment for business
+    1x   0.32%  English testing for companies
+    1x   0.24%  workplace English assessment

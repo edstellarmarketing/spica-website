@@ -1,0 +1,29 @@
+Page: content/invited/invited.html
+Title (52 chars): Spica Test Invitation: Device Check, Steps and Rules
+Meta  (154 chars): Got a Spica test invitation? Check your device, see what happens during the online English test, read the test rules, and learn who receives your results.
+H1 x1: ['Got a Spica test invitation? Here is what to do']
+
+Words 798 (main content) · prose 618 words in 71 sentences · avg 8.7 words/sentence
+Flesch Reading Ease (prose): 76.0 (fairly easy)
+
+By section:
+    73.0  fairly easy         48 w  (before first H2)
+    70.4  fairly easy         94 w  Who sends a Spica test invitation?
+    74.0  fairly easy         77 w  How do I check my device?
+    92.2  very easy           83 w  What happens during the test?
+    76.5  fairly easy         70 w  What are the test rules?
+    74.0  fairly easy         69 w  What happens after the test?
+    71.3  fairly easy        157 w  Questions people ask
+    86.7  easy                20 w  Ready? Open the link in your email
+
+Primary: "Spica test invitation"  count 3  density 1.13%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.25%  device check
+    1x   0.25%  invitation email
+    1x   0.25%  no account

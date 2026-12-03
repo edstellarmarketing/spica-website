@@ -1,0 +1,28 @@
+Page: content/compare/compare.html
+Title (56 chars): Compare English Tests: Spica, Versant, Duolingo and More
+Meta  (149 chars): Compare English tests side by side: Spica, Versant, Duolingo English Test, Linguaskill and TOEIC. Facts from official pages, checked 2 December 2026.
+H1 x1: ['Compare English tests']
+
+Words 1009 (main content) · prose 669 words in 88 sentences · avg 7.6 words/sentence
+Flesch Reading Ease (prose): 82.3 (easy)
+
+By section:
+    77.6  fairly easy         56 w  (before first H2)
+    75.4  fairly easy         91 w  Choose an English test comparison
+    92.3  very easy           97 w  How do we compare English tests fairly?
+    77.0  fairly easy        103 w  Five English tests at a glance
+    89.3  easy                94 w  What should you look for in an English test?
+    76.3  fairly easy        138 w  Where do the facts come from?
+    84.7  easy                73 w  Questions about these comparisons
+    88.7  easy                17 w  See Spica for yourself
+
+Primary: "compare English tests"  count 4  density 1.19%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    2x   0.59%  English test comparison
+    1x    0.3%  English test alternatives

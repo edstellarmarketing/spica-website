@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Readiness Assessment | Spica</title>
+<meta name="description" content="Benchmark your team's English for global work. A free AI English assessment with CEFR levels for speaking, listening, reading and writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/*
+  Spica "assessment hero": the full-bleed motion-background pattern studied on
+  kyndryl.com/.../cyber-resilience, rebuilt in the Sage & Clay style with these fixes:
+  1. Semantic markup: the H1 holds only the headline (the original nests the <p> and the CTA inside the H1).
+  2. Contrast is guaranteed by a scrim over the background, not left to the video frames.
+  3. A pause control and prefers-reduced-motion (WCAG 2.2.2: moving content > 5 s must be pausable).
+  4. Content sits in normal flow (flex + min-height), not position:absolute, so long translations
+     (German, Polish, Arabic) grow the hero instead of overflowing it.
+  5. The background is CSS (no 2 MP4 downloads; the original loads both the desktop and mobile videos).
+     For a real video, use ONE <video> and set its src from matchMedia (see the script below).
+  6. The primary CTA is a high-contrast clay pill, not dark gray on a dark background.
+*/
+:root {
+  --clay: #a95f43; --clay-deep: #8f4d34; --clay-warm: #c97c5c; --on-clay: #fdfbf6;
+  --dusk: #18140d; --dusk-2: #251f15; --wheat: #e0aa52; --moss: #7fcb6b;
+  --cream: #f4e9d6; --cream-muted: rgba(244,233,214,.78);
+  --paper: #f3ebd8; --ink: #2e2419;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 Inter, system-ui, sans-serif; background: var(--paper); color: var(--ink); }
+
+/* ---------- Hero shell ---------- */
+.a-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 600px;                    /* same height as the studied hero */
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--dusk);
+  color: var(--cream);
+}
+
+/* ---------- Motion background: "wheat field at dusk" light streaks ---------- */
+.a-bg { position: absolute; inset: 0; z-index: -2; }
+.a-bg .streak {
+  position: absolute; left: -30%; width: 160%; height: 42%;
+  border-radius: 50%;
+  filter: blur(24px) saturate(1.3);
+  opacity: 1;
+  mix-blend-mode: screen;
+  animation: drift 18s ease-in-out infinite alternate;
+}
+.a-bg .s1 { top: 50%; background: radial-gradient(60% 50% at 50% 50%, #e2865c 0%, rgba(201,124,92,.6) 35%, transparent 72%); }
+.a-bg .s2 { top: 64%; height: 30%; background: radial-gradient(55% 45% at 40% 50%, var(--wheat), transparent 70%); opacity: .7; animation-duration: 23s; animation-delay: -6s; }
+.a-bg .s3 { top: 40%; height: 24%; background: radial-gradient(50% 40% at 60% 50%, var(--clay), transparent 70%); opacity: .85; animation-duration: 27s; animation-delay: -11s; }
+@keyframes drift {
+  0%   { transform: translate3d(-6%, 0, 0) rotate(-4deg) scaleY(1); }
+  50%  { transform: translate3d(4%, -4%, 0) rotate(-1deg) scaleY(1.15); }
+  100% { transform: translate3d(8%, 2%, 0) rotate(-5deg) scaleY(.9); }
+}
+.a-bg .grain {
+  position: absolute; inset: 0; opacity: .12; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+/* Scrim: guarantees text contrast whatever the background is doing */
+.a-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(24,20,13,.88) 0%, rgba(24,20,13,.55) 45%, rgba(24,20,13,.05) 100%),
+    linear-gradient(180deg, rgba(24,20,13,.55) 0%, transparent 35%);
+}
+.is-paused .streak { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .a-bg .streak { animation: none; } }
+
+/* ---------- Content ---------- */
+.a-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 72px 32px; display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 32px; }
+@media (min-width: 960px) { .a-wrap { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } }
+.a-content { max-width: 680px; }
+
+/* ---------- Proficiency animation (right side, transparent) ---------- */
+.a-visual { display: none; position: relative; }
+@media (min-width: 960px) { .a-visual { display: block; } }
+.a-visual svg { width: 100%; height: auto; display: block; overflow: visible; }
+.a-visual text { font-family: Outfit, system-ui, sans-serif; }
+.a-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 600 .8rem Outfit, sans-serif; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--wheat); margin-bottom: 18px;
+}
+.a-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--moss); box-shadow: 0 0 0 4px rgba(127,203,107,.18); }
+.a-hero h1 {
+  font: 600 clamp(2.1rem, 4.6vw, 3.5rem)/1.08 Outfit, sans-serif;   /* ≈56px on desktop, like the original */
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+  color: var(--cream);
+  text-wrap: balance;
+}
+.a-hero h1 em { font-style: normal; color: var(--wheat); }
+.a-lead { font-size: 1.15rem; line-height: 1.6; color: var(--cream-muted); max-width: 560px; margin: 0 0 32px; }
+.a-actions { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
+.a-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  height: 56px; padding: 0 28px; border-radius: 100px;       /* pill, 56px tall: same as the original */
+  font: 600 1rem Outfit, sans-serif; text-decoration: none;
+  background: var(--clay); color: var(--on-clay);
+  transition: background .25s, transform .18s, box-shadow .25s;
+  box-shadow: 0 10px 30px -12px rgba(201,124,92,.7);
+}
+.a-btn:hover { background: var(--clay-warm); transform: translateY(-2px); }
+.a-btn:focus-visible, .a-link:focus-visible, .a-pause:focus-visible { outline: 2px solid var(--wheat); outline-offset: 3px; }
+.a-btn svg { width: 18px; height: 18px; transition: transform .18s; }
+.a-btn:hover svg { transform: translateX(3px); }
+.a-link { color: var(--cream); font: 500 .98rem Outfit, sans-serif; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(244,233,214,.4); }
+.a-link:hover { text-decoration-color: var(--wheat); }
+.a-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 30px; padding: 0; list-style: none; font-size: .9rem; color: var(--cream-muted); }
+.a-meta li { display: inline-flex; align-items: center; gap: 8px; }
+.a-meta li::before { content: "✓"; color: var(--moss); font-weight: 700; }
+
+/* Pause control (bottom-right) */
+.a-pause {
+  position: absolute; right: 20px; bottom: 20px;
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid rgba(244,233,214,.3); background: rgba(24,20,13,.5); color: var(--cream);
+  display: grid; place-items: center; cursor: pointer; backdrop-filter: blur(6px);
+}
+.a-pause svg { width: 18px; height: 18px; }
+
+@media (max-width: 768px) {
+  .a-hero { min-height: 560px; }
+  .a-wrap { padding: 64px 20px 88px; }
+  .a-hero::before { background: linear-gradient(180deg, rgba(24,20,13,.80) 0%, rgba(24,20,13,.65) 60%, rgba(24,20,13,.85) 100%); }
+  .a-btn { width: 100%; max-width: 340px; }       /* same mobile treatment as the original */
+}
+
+/* Page after the hero (context only) */
+.after { max-width: 1180px; margin: 0 auto; padding: 72px 32px; }
+.after h2 { font: 400 clamp(1.8rem, 4vw, 3rem)/1.15 Outfit, sans-serif; letter-spacing: -0.02em; color: #6b5f4f; margin: 0; }
+.after h2 b { font-weight: 600; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<section class="a-hero" id="hero" aria-labelledby="hero-title">
+  <div class="a-bg" aria-hidden="true">
+    <div class="streak s1"></div>
+    <div class="streak s2"></div>
+    <div class="streak s3"></div>
+    <div class="grain"></div>
+  </div>
+
+  <div class="a-wrap">
+    <div class="a-content">
+      <div class="a-eyebrow">Free English readiness assessment</div>
+      <h1 id="hero-title">How ready is your team's English for <em>global work</em>?</h1>
+      <p class="a-lead">Benchmark speaking, listening, reading and writing against the CEFR in about 30 minutes, and see exactly where to train next.</p>
+      <div class="a-actions">
+        <a class="a-btn" href="#start">Start the assessment
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="a-link" href="#sample">See a sample report</a>
+      </div>
+      <ul class="a-meta">
+        <li>No credit card</li>
+        <li>Results by skill</li>
+        <li>CEFR A1–C2</li>
+      </ul>
+    </div>
+
+    <!-- Proficiency rising: transparent SVG, driven by the script below -->
+    <div class="a-visual">
+      <svg id="prof" viewBox="0 0 520 440" role="img" aria-labelledby="prof-title">
+        <title id="prof-title">Animation: an English level rising from A1 to C1 as speaking, listening, reading and writing scores improve</title>
+        <defs>
+          <linearGradient id="pg-line" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#c97c5c"/>
+            <stop offset=".55" stop-color="#e0aa52"/>
+            <stop offset="1" stop-color="#7fcb6b"/>
+          </linearGradient>
+          <linearGradient id="pg-area" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e0aa52" stop-opacity=".28"/>
+            <stop offset="1" stop-color="#e0aa52" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="pg-glow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="5" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <clipPath id="pg-reveal"><rect id="pg-reveal-rect" x="0" y="0" width="0" height="440"/></clipPath>
+        </defs>
+
+        <!-- CEFR columns (faint staircase) -->
+        <g id="pg-cols">
+          <g data-x="70"><rect x="52" y="352" width="36" height="28" rx="6"/><text x="70" y="404" text-anchor="middle">A1</text></g>
+          <g data-x="150"><rect x="132" y="306" width="36" height="74" rx="6"/><text x="150" y="404" text-anchor="middle">A2</text></g>
+          <g data-x="230"><rect x="212" y="258" width="36" height="122" rx="6"/><text x="230" y="404" text-anchor="middle">B1</text></g>
+          <g data-x="310"><rect x="292" y="208" width="36" height="172" rx="6"/><text x="310" y="404" text-anchor="middle">B2</text></g>
+          <g data-x="390"><rect x="372" y="156" width="36" height="224" rx="6"/><text x="390" y="404" text-anchor="middle">C1</text></g>
+          <g data-x="470"><rect x="452" y="102" width="36" height="278" rx="6"/><text x="470" y="404" text-anchor="middle">C2</text></g>
+        </g>
+        <line x1="40" y1="380" x2="500" y2="380" stroke="#f4e9d6" stroke-opacity=".18"/>
+
+        <!-- Growth curve + area -->
+        <g id="pg-dyn">
+          <path d="M70 352 C150 346 190 312 235 266 S330 166 400 132 L400 380 L70 380 Z" fill="url(#pg-area)" clip-path="url(#pg-reveal)"/>
+          <path id="pg-curve" d="M70 352 C150 346 190 312 235 266 S330 166 400 132" fill="none" stroke="url(#pg-line)" stroke-width="4" stroke-linecap="round" filter="url(#pg-glow)"/>
+
+          <!-- Moving point + level badge -->
+          <g id="pg-dot">
+            <circle r="14" fill="#e0aa52" fill-opacity=".18"/>
+            <circle r="6.5" fill="#fdfbf6" stroke="#e0aa52" stroke-width="3"/>
+          </g>
+          <g id="pg-badge">
+            <rect x="-34" y="-58" width="68" height="36" rx="18" fill="#18140d" fill-opacity=".72" stroke="#e0aa52" stroke-opacity=".6"/>
+            <text id="pg-level" x="0" y="-34" text-anchor="middle" font-size="17" font-weight="700" fill="#f4e9d6">A1</text>
+          </g>
+
+          <!-- Overall score + skill bars (top-left) -->
+          <g transform="translate(40 34)">
+            <text x="0" y="0" font-size="11" font-weight="600" letter-spacing="1.3" fill="#f4e9d6" fill-opacity=".6">OVERALL SCORE</text>
+            <text id="pg-score" x="0" y="44" font-size="44" font-weight="700" fill="#f4e9d6" letter-spacing="-1.5">28</text>
+            <text id="pg-scale" x="62" y="44" font-size="13" fill="#f4e9d6" fill-opacity=".55">/ 90</text>
+            <g id="pg-bars" transform="translate(0 66)">
+              <g transform="translate(0 0)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Speaking</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="bar" data-max=".82" x="70" y="2" width="0" height="7" rx="3.5" fill="#d9713d"/></g>
+              <g transform="translate(0 20)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Listening</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="bar" data-max=".9" x="70" y="2" width="0" height="7" rx="3.5" fill="#7fcb6b"/></g>
+              <g transform="translate(0 40)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Reading</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="bar" data-max=".78" x="70" y="2" width="0" height="7" rx="3.5" fill="#e0aa52"/></g>
+              <g transform="translate(0 60)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Writing</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="bar" data-max=".72" x="70" y="2" width="0" height="7" rx="3.5" fill="#e08b9a"/></g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <button class="a-pause" id="pauseBtn" type="button" aria-pressed="false" aria-label="Pause animations">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+  </button>
+</section>
+
+<section class="after">
+  <h2>Build an English-ready workforce<br><b>with one assessment platform</b></h2>
+</section>
+
+<script>
+(function () {
+  var hero = document.getElementById("hero"), btn = document.getElementById("pauseBtn");
+  var PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  var PAUSE = btn.innerHTML;
+  btn.addEventListener("click", function () {
+    var paused = hero.classList.toggle("is-paused");
+    btn.setAttribute("aria-pressed", String(paused));
+    btn.setAttribute("aria-label", paused ? "Play animations" : "Pause animations");
+    btn.innerHTML = paused ? PLAY : PAUSE;
+    var v = hero.querySelector("video"); if (v) { paused ? v.pause() : v.play(); }
+  });
+
+  /* ---------- Proficiency animation ---------- */
+  var svg = document.getElementById("prof");
+  if (svg) {
+    var curve = document.getElementById("pg-curve"), len = curve.getTotalLength();
+    var dot = document.getElementById("pg-dot"), badge = document.getElementById("pg-badge");
+    var levelEl = document.getElementById("pg-level"), scoreEl = document.getElementById("pg-score");
+    var reveal = document.getElementById("pg-reveal-rect"), dyn = document.getElementById("pg-dyn");
+    var bars = svg.querySelectorAll(".bar");
+    var cols = svg.querySelectorAll("#pg-cols > g");
+    var LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"], COLX = [70, 150, 230, 310, 390, 470];
+    var GROW = 6000, HOLD = 2200, FADE = 900, CYCLE = GROW + HOLD + FADE;
+    curve.style.strokeDasharray = len;
+    cols.forEach(function (g) {
+      g.querySelector("rect").setAttribute("fill", "#f4e9d6");
+      g.querySelector("text").setAttribute("fill", "#f4e9d6");
+      g.querySelector("text").setAttribute("font-size", "13");
+      g.querySelector("text").setAttribute("font-weight", "600");
+    });
+    function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function clamp(v) { return Math.max(0, Math.min(1, v)); }
+    function render(p, fade) {
+      var e = ease(p);
+      curve.style.strokeDashoffset = len * (1 - e);
+      var pt = curve.getPointAtLength(len * e);
+      dot.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")");
+      badge.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")");
+      reveal.setAttribute("width", pt.x);
+      var li = 0; for (var i = 0; i < COLX.length; i++) if (pt.x >= COLX[i] - 4) li = i;
+      levelEl.textContent = LEVELS[li];
+      cols.forEach(function (g, i) {
+        var on = i <= li;
+        g.querySelector("rect").setAttribute("fill-opacity", on ? (i === li ? ".22" : ".12") : ".05");
+        g.querySelector("text").setAttribute("fill-opacity", on ? (i === li ? "1" : ".75") : ".35");
+      });
+      scoreEl.textContent = Math.round(28 + e * 50);
+      bars.forEach(function (b, i) { b.setAttribute("width", 120 * +b.dataset.max * ease(clamp(p * 1.15 - i * 0.05))); });
+      dyn.style.opacity = fade;
+    }
+    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) { render(1, 1); }
+    else {
+      var elapsed = 0, last = null;
+      (function tick(now) {
+        if (last !== null && !hero.classList.contains("is-paused") && !document.hidden) elapsed += now - last;
+        last = now;
+        var t = elapsed % CYCLE;
+        if (t < GROW) render(t / GROW, 1);
+        else if (t < GROW + HOLD) render(1, 1);
+        else render(1, 1 - (t - GROW - HOLD) / FADE);
+        requestAnimationFrame(tick);
+      })(performance.now());
+    }
+  }
+
+  /* If you swap the CSS background for a real video, use ONE element and pick the file here,
+     so phones never download the desktop file (the studied page downloads both):
+
+     <video class="a-video" muted playsinline loop preload="none" poster="hero-poster.jpg"></video>
+
+     var v = hero.querySelector(".a-video");
+     if (v && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+       v.src = matchMedia("(max-width: 768px)").matches ? "hero-mobile.mp4" : "hero-desktop.mp4";
+       v.play().catch(function () {});
+     }
+  */
+})();
+</script>
+</body>
+</html>

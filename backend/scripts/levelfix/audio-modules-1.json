@@ -1,0 +1,1294 @@
+[
+ {
+  "replaces": "8f5c7f7f-407c-466f-8676-4ce651dfe5e2",
+  "content": {
+   "dialogue": "A: Has the parcel arrived yet? B: Yes, but the box was damaged, so I've asked for a replacement. A: Good idea.",
+   "question": "Why has B asked for a replacement?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the box was damaged",
+    "because the box was damaged",
+    "it was damaged",
+    "the parcel was damaged"
+   ]
+  }
+ },
+ {
+  "replaces": "7ba52906-5a86-4a22-b0be-42af80fb5a0c",
+  "content": {
+   "dialogue": "A: You don't look well. B: I've had a headache since lunch, so I'm going home early. A: Get some rest.",
+   "question": "What is B going to do?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "go home early",
+    "go home",
+    "leave early",
+    "get some rest"
+   ]
+  }
+ },
+ {
+  "replaces": "d9b949f7-7172-4059-8e73-c522cc6f24a8",
+  "content": {
+   "dialogue": "A: Are you free on Saturday? B: In the morning I've got a dentist's appointment, but I'm free after that. A: Let's meet for lunch, then.",
+   "question": "What does B have on Saturday morning?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "a dentist's appointment",
+    "a dentist appointment",
+    "an appointment at the dentist",
+    "the dentist"
+   ]
+  }
+ },
+ {
+  "replaces": "16470b95-d7c9-4b66-a998-80fd7a61160a",
+  "content": {
+   "dialogue": "A: Is the meeting still at three? B: No, it's been moved to Thursday because the manager is away. A: Thanks for telling me.",
+   "question": "Why has the meeting been moved?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the manager is away",
+    "because the manager is away",
+    "the manager isn't there",
+    "the manager is not in"
+   ]
+  }
+ },
+ {
+  "replaces": "acc5592d-27fd-474c-a0e0-16020f2aac51",
+  "content": {
+   "dialogue": "A: Shall we take the train or drive? B: Let's take the train; parking in the city centre is really expensive. A: Good point.",
+   "question": "Why does B want to take the train?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "parking is really expensive",
+    "parking in the city centre is expensive",
+    "parking is expensive",
+    "because of the cost of parking"
+   ]
+  }
+ },
+ {
+  "replaces": "a4912893-b569-46f8-af13-78470602d500",
+  "content": {
+   "dialogue": "A: How was the concert? B: The band was great, but we couldn't see much because we were right at the back. A: Next time, get there earlier.",
+   "question": "Why couldn't B see much?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "they were at the back",
+    "because they were right at the back",
+    "they were too far back",
+    "they were at the back of the hall"
+   ]
+  }
+ },
+ {
+  "replaces": "02633fc1-e7a8-4489-9523-e448a0c54d8a",
+  "content": {
+   "dialogue": "A: Have you booked our flights yet? B: Not yet; prices have gone up, so I'm waiting to see if they come down. A: Don't wait too long.",
+   "question": "Why hasn't B booked the flights?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "prices have gone up",
+    "because prices have risen",
+    "the prices went up",
+    "B is waiting for prices to come down",
+    "to wait for prices to fall"
+   ]
+  }
+ },
+ {
+  "replaces": "88e75ced-47ab-41ee-9627-d214e3a516fa",
+  "content": {
+   "dialogue": "A: How's the new assistant getting on? B: She's very efficient, although she's still getting used to our filing system. A: It takes time.",
+   "question": "What is the new assistant still getting used to?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the filing system",
+    "their filing system",
+    "the way files are organised"
+   ]
+  }
+ },
+ {
+  "replaces": "810948d4-bd0f-4dbd-bd31-9a90be2b6a59",
+  "content": {
+   "dialogue": "A: Is the new gym worth joining? B: The equipment's excellent, but it's so crowded after work that you have to queue for everything. A: I'll try going in the morning.",
+   "question": "What is the problem with the gym after work?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "it's very crowded",
+    "it is so crowded",
+    "you have to queue for everything",
+    "there are queues",
+    "too many people"
+   ]
+  }
+ },
+ {
+  "replaces": "0bf92fc4-431f-48bb-8dff-7ce4c00e653d",
+  "content": {
+   "dialogue": "A: How do you manage to read so much? B: I listen to audiobooks on my way to work, so I get through about a book a week. A: That's a good idea.",
+   "question": "How does B manage to read so much?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "by listening to audiobooks",
+    "listening to audiobooks on the way to work",
+    "audiobooks",
+    "B listens to audiobooks"
+   ]
+  }
+ },
+ {
+  "replaces": "7c5dd40d-c0d7-478e-99ee-459d7994ca19",
+  "content": {
+   "dialogue": "A: Could you pick up the kids if I'm held up at work? B: Of course, as long as you let me know by four. A: I will.",
+   "question": "What does B ask A to do?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "let B know by four",
+    "tell B by four o'clock",
+    "let them know by four",
+    "call by four"
+   ]
+  }
+ },
+ {
+  "replaces": "7f98308b-9c6b-4d71-9f3d-d2f3542333dd",
+  "content": {
+   "dialogue": "A: Is it true the company is moving to a new site? B: Only the warehouse; the offices are staying where they are. A: That's a relief.",
+   "question": "What is moving to the new site?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the warehouse",
+    "only the warehouse",
+    "just the warehouse"
+   ]
+  }
+ },
+ {
+  "replaces": "5fef99cf-e427-4c2f-9b92-191ef9424d55",
+  "content": {
+   "dialogue": "A: Why did Andile leave the team? B: He was offered a coaching job abroad that he couldn't turn down. A: We'll miss him.",
+   "question": "Why did Andile leave the team?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "he was offered a coaching job abroad",
+    "he got a job abroad",
+    "to take a coaching job abroad",
+    "he got an offer abroad",
+    "a job offer abroad"
+   ]
+  }
+ },
+ {
+  "replaces": "786d9aa5-9705-4f1d-a268-f4ef0c38e710",
+  "content": {
+   "dialogue": "A: Why is there a queue outside the bakery? B: They're celebrating their tenth anniversary by giving away free cakes. A: Let's join it!",
+   "question": "Why are people queuing outside the bakery?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "for free cakes",
+    "the bakery is giving away free cakes",
+    "they are giving away free cakes",
+    "free cakes",
+    "because of free cakes"
+   ]
+  }
+ },
+ {
+  "replaces": "c055dabc-d598-4025-a076-51ea8806ee77",
+  "content": {
+   "dialogue": "A: What finally prompted the chairman's resignation? B: Not the scandal itself, but the drip-feed of revelations that followed it. A: So the cover-up proved worse than the crime?",
+   "question": "What led to the chairman's resignation?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the revelations that followed the scandal",
+    "the drip-feed of revelations",
+    "the continuing revelations",
+    "the revelations after the scandal",
+    "the cover-up"
+   ]
+  }
+ },
+ {
+  "replaces": "56564496-8402-49e6-baa7-9b86899c0764",
+  "content": {
+   "dialogue": "A: Did the review panel address the critics' objections? B: Only cursorily; most were dismissed in a single paragraph. A: Hardly a thorough response.",
+   "question": "How did the panel deal with the objections?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "only cursorily",
+    "cursorily",
+    "briefly",
+    "it dismissed most of them in one paragraph",
+    "superficially",
+    "not properly"
+   ]
+  }
+ },
+ {
+  "replaces": "623900d7-beff-41ad-af96-28d3479bad8c",
+  "content": {
+   "dialogue": "A: The minister claims the scheme has been a resounding success. B: The figures tell a rather more chequered story, especially outside the capital. A: Where has it fared worst?",
+   "question": "According to B, what do the figures show?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "a more mixed picture",
+    "that it's been less successful",
+    "a chequered story",
+    "that results are mixed",
+    "that it hasn't been a complete success"
+   ]
+  }
+ },
+ {
+  "replaces": "f38d5d9d-2e6a-4f8f-afe8-e38a43f82cb5",
+  "content": {
+   "dialogue": "A: Were the whistleblower's allegations vindicated? B: Almost entirely, which makes the board's earlier dismissal of them look all the more indefensible. A: Heads will roll.",
+   "question": "What do the vindicated allegations make look indefensible?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the board's earlier dismissal of them",
+    "the board dismissing them",
+    "the board's dismissal of the allegations",
+    "the board's reaction"
+   ]
+  }
+ },
+ {
+  "replaces": "7dc0a607-b957-4a99-b64a-114ee42a9dd9",
+  "content": {
+   "text": "She has lived in London for two years."
+  },
+  "answer_set": {
+   "exact": "She has lived in London for two years."
+  }
+ },
+ {
+  "replaces": "3db1ff3a-b8c6-4719-b32d-0550d90c0dbc",
+  "content": {
+   "text": "We are going to the cinema next week."
+  },
+  "answer_set": {
+   "exact": "We are going to the cinema next week."
+  }
+ },
+ {
+  "replaces": "37b2e672-0d2d-40af-a882-d9cba72f0917",
+  "content": {
+   "text": "I've already told my manager that I'm leaving."
+  },
+  "answer_set": {
+   "exact": "I've already told my manager that I'm leaving."
+  }
+ },
+ {
+  "replaces": "3f513623-6ed8-4408-a0a6-90de616397c3",
+  "content": {
+   "text": "If it's sunny tomorrow, we'll go to the beach."
+  },
+  "answer_set": {
+   "exact": "If it's sunny tomorrow, we'll go to the beach."
+  }
+ },
+ {
+  "replaces": "3642362b-6445-40a1-a511-d54f9874ad19",
+  "content": {
+   "text": "He asked me where the nearest bank was."
+  },
+  "answer_set": {
+   "exact": "He asked me where the nearest bank was."
+  }
+ },
+ {
+  "replaces": "1e9b7b87-3e5e-4d79-97cf-a6c4eaafac7c",
+  "content": {
+   "text": "I've never been to a football match before."
+  },
+  "answer_set": {
+   "exact": "I've never been to a football match before."
+  }
+ },
+ {
+  "replaces": "55a969cc-5f97-43d4-ac85-01d08a6d194e",
+  "content": {
+   "text": "We should leave now, or we'll miss the train."
+  },
+  "answer_set": {
+   "exact": "We should leave now, or we'll miss the train."
+  }
+ },
+ {
+  "replaces": "6a0daf2b-ba36-4f0d-a355-b811d5eecd5f",
+  "content": {
+   "text": "The hotel where we stayed had a beautiful garden."
+  },
+  "answer_set": {
+   "exact": "The hotel where we stayed had a beautiful garden."
+  }
+ },
+ {
+  "replaces": "b2a8cb8b-b1a0-4433-a504-666049683d00",
+  "content": {
+   "text": "She used to work in a bank before she became a teacher."
+  },
+  "answer_set": {
+   "exact": "She used to work in a bank before she became a teacher."
+  }
+ },
+ {
+  "replaces": "3fd03d14-c430-4e99-8783-9523c622b5fc",
+  "content": {
+   "text": "I'm thinking of joining a gym near my office."
+  },
+  "answer_set": {
+   "exact": "I'm thinking of joining a gym near my office."
+  }
+ },
+ {
+  "replaces": "3d7981b9-2073-46ca-b20c-27e6511a09d3",
+  "content": {
+   "text": "They had already eaten when we arrived."
+  },
+  "answer_set": {
+   "exact": "They had already eaten when we arrived."
+  }
+ },
+ {
+  "replaces": "9f127a48-3b39-47b9-89dc-90a62be38986",
+  "content": {
+   "text": "Could you tell me what time the museum closes?"
+  },
+  "answer_set": {
+   "exact": "Could you tell me what time the museum closes?"
+  }
+ },
+ {
+  "replaces": "e376a9da-78d2-4b1a-910a-977360440e15",
+  "content": {
+   "text": "My laptop was stolen while I was on holiday."
+  },
+  "answer_set": {
+   "exact": "My laptop was stolen while I was on holiday."
+  }
+ },
+ {
+  "replaces": "da80be3c-8aac-4cd0-aed1-d1eef921eeb3",
+  "content": {
+   "text": "The weather was so bad that the flight was delayed."
+  },
+  "answer_set": {
+   "exact": "The weather was so bad that the flight was delayed."
+  }
+ },
+ {
+  "replaces": "abd09684-cd7a-4617-bb8c-a7dd5c94791f",
+  "content": {
+   "text": "It's the most interesting book I've read this year."
+  },
+  "answer_set": {
+   "exact": "It's the most interesting book I've read this year."
+  }
+ },
+ {
+  "replaces": "df06b903-d271-46c2-b640-2865e33b6492",
+  "content": {
+   "text": "I'd rather cycle to work than sit in traffic."
+  },
+  "answer_set": {
+   "exact": "I'd rather cycle to work than sit in traffic."
+  }
+ },
+ {
+  "replaces": "a59b6807-419e-43a3-a404-61192308d3d9",
+  "content": {
+   "text": "The tickets were more expensive than I expected."
+  },
+  "answer_set": {
+   "exact": "The tickets were more expensive than I expected."
+  }
+ },
+ {
+  "replaces": "bea6b81a-6385-497b-8299-fb42528be8c4",
+  "content": {
+   "text": "She promised to call me when she arrived."
+  },
+  "answer_set": {
+   "exact": "She promised to call me when she arrived."
+  }
+ },
+ {
+  "replaces": "f2d274d6-f104-406a-96d9-7f01d79197ba",
+  "content": {
+   "text": "We've been friends since we were at school."
+  },
+  "answer_set": {
+   "exact": "We've been friends since we were at school."
+  }
+ },
+ {
+  "replaces": "4ffbaaed-2589-4f8e-a56b-93e38d4da023",
+  "content": {
+   "text": "You don't have to bring anything to the party."
+  },
+  "answer_set": {
+   "exact": "You don't have to bring anything to the party."
+  }
+ },
+ {
+  "replaces": "7d7114a1-76e1-4b88-b82e-fe8bdd123ff2",
+  "content": {
+   "text": "If I had more time, I would learn to cook."
+  },
+  "answer_set": {
+   "exact": "If I had more time, I would learn to cook."
+  }
+ },
+ {
+  "replaces": "d41a2be1-4738-40e0-9e57-383449dcd500",
+  "content": {
+   "text": "The film was boring, so we left early."
+  },
+  "answer_set": {
+   "exact": "The film was boring, so we left early."
+  }
+ },
+ {
+  "replaces": "fa87f734-f2cd-4f36-b0c6-004ca51894a1",
+  "content": {
+   "text": "He's been working on the project since January."
+  },
+  "answer_set": {
+   "exact": "He's been working on the project since January."
+  }
+ },
+ {
+  "replaces": "20592e95-9238-4fd3-ab53-70ba4a92ee12",
+  "content": {
+   "text": "The new shopping centre will open next month."
+  },
+  "answer_set": {
+   "exact": "The new shopping centre will open next month."
+  }
+ },
+ {
+  "replaces": "a3b63762-5026-4bc5-92dc-f23345387d4f",
+  "content": {
+   "text": "Do you know whose umbrella this is?"
+  },
+  "answer_set": {
+   "exact": "Do you know whose umbrella this is?"
+  }
+ },
+ {
+  "replaces": "e253d032-d186-4c01-8cec-df82295583d6",
+  "content": {
+   "text": "I was waiting for the bus when it started to rain."
+  },
+  "answer_set": {
+   "exact": "I was waiting for the bus when it started to rain."
+  }
+ },
+ {
+  "replaces": "9674f4e9-a71c-495f-ad92-7b9cf453f1f2",
+  "content": {
+   "text": "They told us that the road was closed."
+  },
+  "answer_set": {
+   "exact": "They told us that the road was closed."
+  }
+ },
+ {
+  "replaces": "94ba5288-6472-4171-a51e-4abcad65b899",
+  "content": {
+   "text": "It was too cold to swim in the sea."
+  },
+  "answer_set": {
+   "exact": "It was too cold to swim in the sea."
+  }
+ },
+ {
+  "replaces": "37dad47e-024e-449f-a865-a7e6f1e94e5e",
+  "content": {
+   "text": "The town is famous for its old castle."
+  },
+  "answer_set": {
+   "exact": "The town is famous for its old castle."
+  }
+ },
+ {
+  "replaces": "60262c37-5f15-422c-bb40-eec918c1a300",
+  "content": {
+   "text": "I'm looking forward to the summer holidays."
+  },
+  "answer_set": {
+   "exact": "I'm looking forward to the summer holidays."
+  }
+ },
+ {
+  "replaces": "5c0212fc-a6af-4ef2-a193-38931d12e622",
+  "content": {
+   "text": "We managed to find a cheap hotel near the beach."
+  },
+  "answer_set": {
+   "exact": "We managed to find a cheap hotel near the beach."
+  }
+ },
+ {
+  "replaces": "2e6ec871-d7da-4a14-8350-4d70b1f76b72",
+  "content": {
+   "text": "She's interested in learning another language."
+  },
+  "answer_set": {
+   "exact": "She's interested in learning another language."
+  }
+ },
+ {
+  "replaces": "9bc91760-7eb4-4931-8b86-491919606384",
+  "content": {
+   "text": "The concert was cancelled because the singer was ill."
+  },
+  "answer_set": {
+   "exact": "The concert was cancelled because the singer was ill."
+  }
+ },
+ {
+  "replaces": "0d1a9ed2-7099-4c40-ba3f-809dcff7ede3",
+  "content": {
+   "text": "Please let me know if you can't come to the meeting."
+  },
+  "answer_set": {
+   "exact": "Please let me know if you can't come to the meeting."
+  }
+ },
+ {
+  "replaces": "9e696c27-1f07-4c3f-ab9c-397850bc2427",
+  "content": {
+   "text": "We stayed at home because it was raining heavily."
+  },
+  "answer_set": {
+   "exact": "We stayed at home because it was raining heavily."
+  }
+ },
+ {
+  "replaces": "fc3c8379-2fa3-4ba5-b477-36ffdf9d379a",
+  "content": {
+   "text": "I wish I had studied harder when I was at school."
+  },
+  "answer_set": {
+   "exact": "I wish I had studied harder when I was at school."
+  }
+ },
+ {
+  "replaces": "d4c3818a-7849-4ec7-b58f-fa45a8954424",
+  "content": {
+   "text": "By the time we got there, the shop had already closed."
+  },
+  "answer_set": {
+   "exact": "By the time we got there, the shop had already closed."
+  }
+ },
+ {
+  "replaces": "f266c4a6-56da-4a43-8aed-1c2cd75992de",
+  "content": {
+   "text": "The report must be finished before the end of the week."
+  },
+  "answer_set": {
+   "exact": "The report must be finished before the end of the week."
+  }
+ },
+ {
+  "replaces": "b5bc4593-3914-4fa4-b414-054e5119a924",
+  "content": {
+   "text": "She's been promoted twice since she joined the company."
+  },
+  "answer_set": {
+   "exact": "She's been promoted twice since she joined the company."
+  }
+ },
+ {
+  "replaces": "af22d65b-d7b5-4c3d-b7d4-bda1bd33d35a",
+  "content": {
+   "text": "If I'd known you were coming, I'd have made dinner."
+  },
+  "answer_set": {
+   "exact": "If I'd known you were coming, I'd have made dinner."
+  }
+ },
+ {
+  "replaces": "7413b40c-9a87-44a2-85d4-81e100fbc659",
+  "content": {
+   "text": "The new library is expected to open in the spring."
+  },
+  "answer_set": {
+   "exact": "The new library is expected to open in the spring."
+  }
+ },
+ {
+  "replaces": "55a937cf-70c0-41ef-9c9b-5ce940d55fbc",
+  "content": {
+   "text": "He apologised for arriving late to the meeting."
+  },
+  "answer_set": {
+   "exact": "He apologised for arriving late to the meeting."
+  }
+ },
+ {
+  "replaces": "a3e1da4c-4851-448d-af79-7d7fc3c93481",
+  "content": {
+   "text": "I'm not used to driving on the left yet."
+  },
+  "answer_set": {
+   "exact": "I'm not used to driving on the left yet."
+  }
+ },
+ {
+  "replaces": "386dc6ea-48d9-449e-a9a2-24079760b856",
+  "content": {
+   "text": "We had our car repaired at the garage last week."
+  },
+  "answer_set": {
+   "exact": "We had our car repaired at the garage last week."
+  }
+ },
+ {
+  "replaces": "c195701e-457d-4639-b199-60badaec0ba2",
+  "content": {
+   "text": "It's no use worrying about things you can't change."
+  },
+  "answer_set": {
+   "exact": "It's no use worrying about things you can't change."
+  }
+ },
+ {
+  "replaces": "4f1868e0-6ad9-4bff-86af-e2e4c1054985",
+  "content": {
+   "text": "The house is said to be over three hundred years old."
+  },
+  "answer_set": {
+   "exact": "The house is said to be over three hundred years old."
+  }
+ },
+ {
+  "replaces": "6204457a-c28e-40f4-9804-66224cb32fb7",
+  "content": {
+   "text": "Unless you hurry, you'll miss the start of the film."
+  },
+  "answer_set": {
+   "exact": "Unless you hurry, you'll miss the start of the film."
+  }
+ },
+ {
+  "replaces": "6cbe7869-44ca-4b24-9831-71c24fbfaa73",
+  "content": {
+   "text": "She suggested going to the new Italian restaurant."
+  },
+  "answer_set": {
+   "exact": "She suggested going to the new Italian restaurant."
+  }
+ },
+ {
+  "replaces": "013fdb68-564f-4108-9e87-b25cab3dff84",
+  "content": {
+   "text": "The match had to be postponed because of the storm."
+  },
+  "answer_set": {
+   "exact": "The match had to be postponed because of the storm."
+  }
+ },
+ {
+  "replaces": "0a0aca6c-4405-4fd8-821f-c655e642a8d8",
+  "content": {
+   "text": "I'd prefer it if you didn't tell anyone yet."
+  },
+  "answer_set": {
+   "exact": "I'd prefer it if you didn't tell anyone yet."
+  }
+ },
+ {
+  "replaces": "c223125d-39bc-4401-8e60-b16b2818a0ad",
+  "content": {
+   "text": "The museum was so crowded that we couldn't see anything."
+  },
+  "answer_set": {
+   "exact": "The museum was so crowded that we couldn't see anything."
+  }
+ },
+ {
+  "replaces": "79210cee-6cf9-4333-ae17-fbaa21b4b785",
+  "content": {
+   "text": "He must have forgotten about our appointment."
+  },
+  "answer_set": {
+   "exact": "He must have forgotten about our appointment."
+  }
+ },
+ {
+  "replaces": "ad886ba6-eff7-47c6-aa74-2ee48471a377",
+  "content": {
+   "text": "We'd better book a table, as it gets very busy."
+  },
+  "answer_set": {
+   "exact": "We'd better book a table, as it gets very busy."
+  }
+ },
+ {
+  "replaces": "f4922261-431f-45dd-8935-f224e7d34815",
+  "content": {
+   "text": "Despite feeling tired, she finished the race."
+  },
+  "answer_set": {
+   "exact": "Despite feeling tired, she finished the race."
+  }
+ },
+ {
+  "replaces": "e94f2f58-b5b3-4556-a350-141b5210de9e",
+  "content": {
+   "text": "She's been working here for longer than anyone else."
+  },
+  "answer_set": {
+   "exact": "She's been working here for longer than anyone else."
+  }
+ },
+ {
+  "replaces": "c558b557-abe4-4993-ab87-d51344a92be2",
+  "content": {
+   "text": "If we'd checked the traffic, we would have left earlier."
+  },
+  "answer_set": {
+   "exact": "If we'd checked the traffic, we would have left earlier."
+  }
+ },
+ {
+  "replaces": "9c0216d4-b087-4f16-8400-a42633d3baa6",
+  "content": {
+   "text": "The delay was attributed to a fault in the signalling system."
+  },
+  "answer_set": {
+   "exact": "The delay was attributed to a fault in the signalling system."
+  }
+ },
+ {
+  "replaces": "578a1b93-c55a-4a7c-8ec3-3c1fc8ba3c0b",
+  "content": {
+   "text": "Passengers are advised to allow extra time for security checks."
+  },
+  "answer_set": {
+   "exact": "Passengers are advised to allow extra time for security checks."
+  }
+ },
+ {
+  "replaces": "11c22bd7-04ec-4b45-84d5-4d0cc298d886",
+  "content": {
+   "text": "The new curriculum will be phased in over the next three years."
+  },
+  "answer_set": {
+   "exact": "The new curriculum will be phased in over the next three years."
+  }
+ },
+ {
+  "replaces": "7749e483-65cc-4c12-a2e7-9deba8baeaec",
+  "content": {
+   "text": "The rollout has been staggered to minimise disruption to customers."
+  },
+  "answer_set": {
+   "exact": "The rollout has been staggered to minimise disruption to customers."
+  }
+ },
+ {
+  "replaces": "90b78e42-aecf-40f1-a6a1-ec88fe3413b7",
+  "content": {
+   "text": "The restructuring is unlikely to be completed before the end of the year."
+  },
+  "answer_set": {
+   "exact": "The restructuring is unlikely to be completed before the end of the year."
+  }
+ },
+ {
+  "replaces": "a816d038-995f-4c7e-8d95-f76e636a09d4",
+  "content": {
+   "text": "The departure gate was changed at the last minute, causing widespread confusion."
+  },
+  "answer_set": {
+   "exact": "The departure gate was changed at the last minute, causing widespread confusion."
+  }
+ },
+ {
+  "replaces": "e138809f-366d-4c69-b7a3-2b83769bd2e0",
+  "content": {
+   "text": "The deadline has been extended in light of the unforeseen technical problems."
+  },
+  "answer_set": {
+   "exact": "The deadline has been extended in light of the unforeseen technical problems."
+  }
+ },
+ {
+  "replaces": "cd6c6073-6153-4229-97d8-f69a3b844f6a",
+  "content": {
+   "text": "The festival drew record crowds despite the unseasonably cold weather."
+  },
+  "answer_set": {
+   "exact": "The festival drew record crowds despite the unseasonably cold weather."
+  }
+ },
+ {
+  "replaces": "33f32648-98c3-43c8-a748-16028f60b5ee",
+  "content": {
+   "text": "The gym has invested heavily in state-of-the-art equipment."
+  },
+  "answer_set": {
+   "exact": "The gym has invested heavily in state-of-the-art equipment."
+  }
+ },
+ {
+  "replaces": "2d4097dc-2e45-478d-a200-fff1e8e0dc0a",
+  "content": {
+   "text": "The weekly market has relocated indoors for the duration of the winter."
+  },
+  "answer_set": {
+   "exact": "The weekly market has relocated indoors for the duration of the winter."
+  }
+ },
+ {
+  "replaces": "868febe1-fcbc-423a-aade-57b5209064cf",
+  "content": {
+   "text": "The latest update has resolved the vast majority of reported issues."
+  },
+  "answer_set": {
+   "exact": "The latest update has resolved the vast majority of reported issues."
+  }
+ },
+ {
+  "replaces": "e848dd3e-0696-4ccd-a57e-1f918ac571be",
+  "content": {
+   "text": "The workshop has been rescheduled to accommodate participants from abroad."
+  },
+  "answer_set": {
+   "exact": "The workshop has been rescheduled to accommodate participants from abroad."
+  }
+ },
+ {
+  "replaces": "27a8f3e9-6e28-40ee-a5ea-5dde44299813",
+  "content": {
+   "text": "Interest rates are expected to remain elevated well into next year."
+  },
+  "answer_set": {
+   "exact": "Interest rates are expected to remain elevated well into next year."
+  }
+ },
+ {
+  "replaces": "11b104da-e67c-46fe-84b6-30c0ae3e15ae",
+  "content": {
+   "text": "Rising fuel prices have prompted many commuters to switch to cycling."
+  },
+  "answer_set": {
+   "exact": "Rising fuel prices have prompted many commuters to switch to cycling."
+  }
+ },
+ {
+  "replaces": "71b4630c-70f8-4c35-9720-5da2a90cb8e6",
+  "content": {
+   "text": "Refunds are typically processed within five working days of the request."
+  },
+  "answer_set": {
+   "exact": "Refunds are typically processed within five working days of the request."
+  }
+ },
+ {
+  "replaces": "b1dd2abe-6a27-4b42-b756-72de3b0a088a",
+  "content": {
+   "text": "Customers will be compensated for any inconvenience caused by the delay."
+  },
+  "answer_set": {
+   "exact": "Customers will be compensated for any inconvenience caused by the delay."
+  }
+ },
+ {
+  "replaces": "39ae2b53-747f-4f09-8866-bf09941e4aba",
+  "content": {
+   "text": "Exam results will be made available online at the end of the month."
+  },
+  "answer_set": {
+   "exact": "Exam results will be made available online at the end of the month."
+  }
+ },
+ {
+  "replaces": "c20b0714-f619-4d1b-80d3-caa871f06234",
+  "content": {
+   "text": "The results of the inquiry are expected to be published imminently."
+  },
+  "answer_set": {
+   "exact": "The results of the inquiry are expected to be published imminently."
+  }
+ },
+ {
+  "replaces": "d7cd58e8-f931-4ec7-aad3-903f7d8d72cb",
+  "content": {
+   "text": "Provisional results suggest a narrow victory for the opposition."
+  },
+  "answer_set": {
+   "exact": "Provisional results suggest a narrow victory for the opposition."
+  }
+ },
+ {
+  "replaces": "bd92ad6c-a9f8-445a-95ff-39a2168e109c",
+  "content": {
+   "text": "Preliminary findings will be shared with participants in due course."
+  },
+  "answer_set": {
+   "exact": "Preliminary findings will be shared with participants in due course."
+  }
+ },
+ {
+  "replaces": "2ba18fef-1218-4266-8925-96bf9e506ba0",
+  "content": {
+   "text": "Tickets are expected to sell out within hours of going on sale."
+  },
+  "answer_set": {
+   "exact": "Tickets are expected to sell out within hours of going on sale."
+  }
+ },
+ {
+  "replaces": "885fafd7-f6e9-4066-9c2f-7b5421e5a82e",
+  "content": {
+   "text": "The app prompts users to take regular breaks from their screens."
+  },
+  "answer_set": {
+   "exact": "The app prompts users to take regular breaks from their screens."
+  }
+ },
+ {
+  "replaces": "f75f9479-8587-4fbe-bd5e-0a77e6f212a2",
+  "content": {
+   "text": "Confidential documents should never be forwarded without authorisation."
+  },
+  "answer_set": {
+   "exact": "Confidential documents should never be forwarded without authorisation."
+  }
+ },
+ {
+  "replaces": "809ecc0b-9c12-49bf-bf0c-28f8da071b86",
+  "content": {
+   "text": "Forecasters have issued a severe weather warning for the coastal regions."
+  },
+  "answer_set": {
+   "exact": "Forecasters have issued a severe weather warning for the coastal regions."
+  }
+ },
+ {
+  "replaces": "bd5a4080-f438-4148-bd07-1cac1b573892",
+  "content": {
+   "text": "The proposed tax changes will disproportionately affect small businesses."
+  },
+  "answer_set": {
+   "exact": "The proposed tax changes will disproportionately affect small businesses."
+  }
+ },
+ {
+  "replaces": "38579c96-0645-4422-a6c9-c2216e47b412",
+  "content": {
+   "text": "The renovation went ahead despite vocal opposition from local residents."
+  },
+  "answer_set": {
+   "exact": "The renovation went ahead despite vocal opposition from local residents."
+  }
+ },
+ {
+  "replaces": "abfa4e42-4c99-4c37-8d74-268a3177a9c8",
+  "content": {
+   "text": "The project was shelved despite strong support from senior management."
+  },
+  "answer_set": {
+   "exact": "The project was shelved despite strong support from senior management."
+  }
+ },
+ {
+  "replaces": "d4c1dc96-95aa-4c8a-9211-704697db4f1c",
+  "content": {
+   "text": "The security team detected a series of suspicious login attempts overnight."
+  },
+  "answer_set": {
+   "exact": "The security team detected a series of suspicious login attempts overnight."
+  }
+ },
+ {
+  "replaces": "6de499b7-4472-4872-a52a-1447ecbae795",
+  "content": {
+   "text": "The move was delayed until the necessary repairs had been carried out."
+  },
+  "answer_set": {
+   "exact": "The move was delayed until the necessary repairs had been carried out."
+  }
+ },
+ {
+  "replaces": "bbe80124-0d88-4984-8448-ff4e0d1ebe39",
+  "content": {
+   "text": "The tour was called off at the last minute owing to torrential rain."
+  },
+  "answer_set": {
+   "exact": "The tour was called off at the last minute owing to torrential rain."
+  }
+ },
+ {
+  "replaces": "24c48435-cc1e-4e83-b306-e6f47e8ff643",
+  "content": {
+   "text": "The appointment was postponed until the consultant had returned from leave."
+  },
+  "answer_set": {
+   "exact": "The appointment was postponed until the consultant had returned from leave."
+  }
+ },
+ {
+  "replaces": "7e0570c9-df5a-42c7-8753-809e8b02e951",
+  "content": {
+   "text": "The match was abandoned after the pitch became waterlogged."
+  },
+  "answer_set": {
+   "exact": "The match was abandoned after the pitch became waterlogged."
+  }
+ },
+ {
+  "replaces": "a394bfa0-c23d-4942-a7f2-eeb1aff1c777",
+  "content": {
+   "text": "The new regulations will come into force at the beginning of next month."
+  },
+  "answer_set": {
+   "exact": "The new regulations will come into force at the beginning of next month."
+  }
+ },
+ {
+  "replaces": "b3ce6610-eb09-4c24-80cb-b638710304da",
+  "content": {
+   "text": "My colleague remained unswayed by the board's repeated assurances."
+  },
+  "answer_set": {
+   "exact": "My colleague remained unswayed by the board's repeated assurances."
+  }
+ },
+ {
+  "replaces": "b204f525-b383-4a3c-aea8-b34a51ee0276",
+  "content": {
+   "text": "My cousin was conspicuously reluctant to elaborate on the discrepancy."
+  },
+  "answer_set": {
+   "exact": "My cousin was conspicuously reluctant to elaborate on the discrepancy."
+  }
+ },
+ {
+  "replaces": "d2a59dfa-5e04-4415-8cbe-add00c25061f",
+  "content": {
+   "text": "She performed a remarkable volte-face on her earlier, more strident claim."
+  },
+  "answer_set": {
+   "exact": "She performed a remarkable volte-face on her earlier, more strident claim."
+  }
+ },
+ {
+  "replaces": "6c31dff7-333c-4fe9-9c87-3c27bbfaa142",
+  "content": {
+   "text": "The company weathered the downturn with an almost uncanny resilience."
+  },
+  "answer_set": {
+   "exact": "The company weathered the downturn with an almost uncanny resilience."
+  }
+ },
+ {
+  "replaces": "8c620a8a-264d-4008-a0db-902067e91a5f",
+  "content": {
+   "text": "The dessert is an exquisite interplay of tartness and subtle sweetness."
+  },
+  "answer_set": {
+   "exact": "The dessert is an exquisite interplay of tartness and subtle sweetness."
+  }
+ },
+ {
+  "replaces": "2a4c6e54-cfe3-488e-8666-0c4853de1b6e",
+  "content": {
+   "text": "The director sought to trivialise the significance of the damning findings."
+  },
+  "answer_set": {
+   "exact": "The director sought to trivialise the significance of the damning findings."
+  }
+ },
+ {
+  "replaces": "5747b7cc-20e1-42db-93db-f9d2bf320958",
+  "content": {
+   "text": "Her abrupt recantation of her earlier claims baffled even her allies."
+  },
+  "answer_set": {
+   "exact": "Her abrupt recantation of her earlier claims baffled even her allies."
+  }
+ },
+ {
+  "replaces": "696d1481-bf0f-4932-b8ad-58d602c18c14",
+  "content": {
+   "text": "The proposal elicited only tepid enthusiasm from prospective investors."
+  },
+  "answer_set": {
+   "exact": "The proposal elicited only tepid enthusiasm from prospective investors."
+  }
+ },
+ {
+  "replaces": "1b6bb065-0fb6-4618-9562-76edbefaff9f",
+  "content": {
+   "text": "The spokesman was evasive when pressed on the glaring discrepancy."
+  },
+  "answer_set": {
+   "exact": "The spokesman was evasive when pressed on the glaring discrepancy."
+  }
+ },
+ {
+  "replaces": "36fc8307-52b8-4c94-9fce-712f218ef723",
+  "content": {
+   "text": "Their belated contrition rang hollow, coming as it did only after exposure."
+  },
+  "answer_set": {
+   "exact": "Their belated contrition rang hollow, coming as it did only after exposure."
+  }
+ },
+ {
+  "replaces": "528dbc4c-43d4-4ff5-a58d-96a1d2e64568",
+  "content": {
+   "story": "The school had to close for two days because nobody had checked its heating system before the winter. Parents complained that they had to take time off work at short notice.",
+   "question": "Why did the school close?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the heating system had not been checked",
+    "because the heating wasn't checked",
+    "the heating broke",
+    "the heating didn't work",
+    "nobody checked the heating"
+   ]
+  }
+ },
+ {
+  "replaces": "5b69454f-5010-4e38-a111-392b484b9c18",
+  "content": {
+   "story": "The design team delivered the new website a week ahead of schedule, so their manager gave them an extra day off and took them out for lunch.",
+   "question": "How did the manager reward the team?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "with an extra day off and lunch",
+    "an extra day off",
+    "a day off and lunch",
+    "took them out for lunch and gave them a day off"
+   ]
+  }
+ },
+ {
+  "replaces": "9be0df61-593b-40d4-9170-48f6ce77d58a",
+  "content": {
+   "story": "Several senior managers had voiced misgivings about the new reporting structure, but the board pressed ahead regardless, arguing that any delay would be more costly than the disruption.",
+   "question": "Why did the board go ahead despite the objections?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "it thought a delay would be more costly",
+    "a delay would cost more than the disruption",
+    "delay would be more expensive",
+    "they thought waiting would cost more"
+   ]
+  }
+ },
+ {
+  "replaces": "06f0f8e5-2087-4268-a0a2-40bcbb2e6ae1",
+  "content": {
+   "story": "The board's eventual admission was prompted not by any internal soul-searching but by sustained pressure from regulators and shareholders, who had threatened legal action.",
+   "question": "What prompted the board's admission?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "pressure from regulators and shareholders",
+    "sustained pressure from regulators and shareholders",
+    "external pressure",
+    "the threat of legal action",
+    "regulators and shareholders"
+   ]
+  }
+ },
+ {
+  "replaces": "5fc7f243-626b-4152-aa70-26ed5d422e86",
+  "content": {
+   "story": "The much-heralded recovery has proved considerably narrower than official statements implied, with most of the gains concentrated in a handful of affluent districts.",
+   "question": "Where have most of the gains been concentrated?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "in a handful of affluent districts",
+    "a few wealthy districts",
+    "affluent districts",
+    "rich areas",
+    "a few rich districts"
+   ]
+  }
+ },
+ {
+  "replaces": "7287e101-882d-40f6-addf-80446a6db278",
+  "content": {
+   "story": "The dissenting opinion raised a series of searching questions that the majority judgment conspicuously failed to address, leaving many commentators unconvinced by the ruling.",
+   "question": "How did the majority judgment deal with the dissenting questions?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "it failed to address them",
+    "it didn't address them",
+    "it ignored them",
+    "it did not answer them",
+    "it avoided them"
+   ]
+  }
+ },
+ {
+  "replaces": "8cb1d707-61da-48fd-ba4a-a96d714b1e30",
+  "content": {
+   "story": "Only after several years of data had been painstakingly collated did it become apparent that the policy was being enforced far more stringently in some regions than in others.",
+   "question": "What did the data eventually reveal?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "the policy was enforced unevenly",
+    "it was enforced more strictly in some regions",
+    "selective enforcement",
+    "enforcement varied between regions",
+    "some regions enforced it more strictly"
+   ]
+  }
+ },
+ {
+  "replaces": "37889584-28a3-431c-b324-84911332fdae",
+  "content": {
+   "story": "Conservationists had been quick to claim credit for the species' recovery, but a recent study attributes it largely to a succession of unusually mild winters.",
+   "question": "What does the study say mainly caused the recovery?"
+  },
+  "answer_set": {
+   "acceptable_answers": [
+    "a succession of mild winters",
+    "mild winters",
+    "unusually mild winters",
+    "the weather"
+   ]
+  }
+ }
+]

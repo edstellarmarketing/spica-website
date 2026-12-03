@@ -1,0 +1,29 @@
+Page: content/faq/faq.html
+Title (54 chars): Spica English Test FAQ: Tests, Scores and Certificates
+Meta  (144 chars): The Spica English test FAQ: short answers on tests, test time, scores, practice, proctoring, certificates and pricing, grouped by who is asking.
+H1 x1: ['Spica English test FAQ']
+
+Words 1160 (main content) · prose 788 words in 103 sentences · avg 7.7 words/sentence
+Flesch Reading Ease (prose): 80.7 (easy)
+
+By section:
+    65.1  plain English       46 w  (before first H2)
+    86.0  easy               251 w  Spica English test FAQ for test takers
+    71.4  fairly easy         90 w  Questions from job candidates
+    85.3  easy               158 w  Questions from companies and HR teams
+    76.2  fairly easy         77 w  Questions from recruiters and staffing agencies
+    78.4  fairly easy         77 w  Questions from universities and training providers
+    80.7  easy                74 w  Questions about certificates
+    72.0  fairly easy         15 w  Didn't find your answer?
+
+Primary: "Spica English test FAQ"  count 3  density 1.03%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.52%  how long is the Spica test
+    1x   0.17%  Spica score
+    1x   0.17%  Spica certificate

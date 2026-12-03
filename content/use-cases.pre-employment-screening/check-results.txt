@@ -1,0 +1,32 @@
+Page: content/use-cases.pre-employment-screening/use-cases.pre-employment-screening.html
+Title (52 chars): Pre-Employment English Test for Hiring Teams | Spica
+Meta  (146 chars): Run a pre-employment English test before the interview. Set a CEFR level per job, invite up to 200 candidates and read proctored reports by skill.
+H1 x1: ['Pre-employment English test: check English before the interview']
+
+Words 1010 (main content) · prose 723 words in 79 sentences · avg 9.2 words/sentence
+Flesch Reading Ease (prose): 73.2 (fairly easy)
+
+By section:
+    67.2  plain English       58 w  (before first H2)
+    74.0  fairly easy         92 w  Why check English before the interview?
+    74.2  fairly easy         72 w  How does pre-employment English screening work?
+    87.3  easy                57 w  Which pre-employment English test should candidates take?
+    80.2  easy                79 w  What do candidates see?
+    70.9  fairly easy         62 w  What does a candidate report show?
+    65.4  plain English       67 w  How does Spica keep results honest and fair?
+    76.6  fairly easy         70 w  Results from hiring teams
+    66.8  plain English      149 w  Questions hiring teams ask
+    68.8  plain English       17 w  Interview only candidates whose English fits
+
+Primary: "pre-employment English test"  count 4  density 1.19%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x    0.4%  English test for hiring
+    1x    0.3%  candidate English screening
+    1x    0.3%  pre-employment English screening
+    1x   0.59%  English proficiency test for job applicants

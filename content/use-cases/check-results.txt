@@ -1,0 +1,29 @@
+Page: content/use-cases/use-cases.html
+Title (56 chars): English Assessment Use Cases: Hire, Train, Study | Spica
+Meta  (153 chars): Nine English assessment use cases from Spica: screen candidates, find training needs, run programs, admit students and certify English on one CEFR scale.
+H1 x1: ['English assessment use cases for hiring, training and education']
+
+Words 1114 (main content) · prose 707 words in 81 sentences · avg 8.7 words/sentence
+Flesch Reading Ease (prose): 78.2 (fairly easy)
+
+By section:
+    76.1  fairly easy         68 w  (before first H2)
+    76.1  fairly easy        114 w  What can you do with an English assessment?
+    72.8  fairly easy        156 w  Nine English assessment use cases in three groups
+    87.1  easy                94 w  Which use case fits your goal?
+    87.9  easy                75 w  How does each use case work?
+    85.9  easy                19 w  Use cases by type of organization
+    70.5  fairly easy        153 w  Questions about using English tests
+    94.6  very easy           28 w  Find the right English test for your team
+
+Primary: "English assessment use cases"  count 3  density 1.08%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.27%  English language assessment
+    1x   0.27%  workplace English assessment
+    1x   0.36%  English testing for education

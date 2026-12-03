@@ -1,0 +1,31 @@
+Page: content/tests.speaking-and-listening/tests.speaking-and-listening.html
+Title (47 chars): English Speaking Test Online, AI-Scored | Spica
+Meta  (152 chars): Take an English speaking test online: 42 spoken questions in 20–35 minutes, scored on clarity, not accent, with a CEFR level for speaking and listening.
+H1 x1: ['An English speaking test online, in 20 to 35 minutes']
+
+Words 1173 (main content) · prose 793 words in 82 sentences · avg 9.7 words/sentence
+Flesch Reading Ease (prose): 76.3 (fairly easy)
+
+By section:
+    66.6  plain English       82 w  (before first H2)
+    62.5  plain English       56 w  Who uses this spoken English test?
+    75.5  fairly easy        117 w  What is in the English speaking test online?
+    87.1  easy                51 w  Try a real practice question
+    78.6  fairly easy         99 w  Does my accent affect my score?
+    79.6  fairly easy         16 w  What result do I get?
+    78.2  fairly easy        106 w  What is test day like?
+    76.0  fairly easy        110 w  How can I take the test?
+    78.7  fairly easy        140 w  Questions people ask
+    77.1  fairly easy         16 w  Hear the English before you hire
+
+Primary: "English speaking test online"  count 4  density 1.36%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    2x   0.51%  spoken English test
+    1x   0.26%  English listening test
+    1x   0.26%  AI speaking test

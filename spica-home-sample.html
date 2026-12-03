@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI English Assessment Platform for Hiring &amp; Training | Spica</title>
+<meta name="description" content="Spica is an AI English assessment platform to test speaking, listening, reading and writing, with CEFR levels (A1–C2) and certificates employers can verify.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===== Spica tokens: Sage & Clay (exact app values) ===== */
+:root {
+  --clay: #a95f43; --clay-deep: #8f4d34; --clay-soft: #dda084; --on-clay: #fdfbf6;
+  --paper: #f3ebd8; --paper-warm: #efe4cc; --paper-cream: #eadfc4; --surface: #ffffff;
+  --ink: #2e2419; --muted: #6b5f4f;
+  --moss: #4a6d3f; --moss-soft: #e3ead9; --on-moss: #ffffff;
+  --listening: #6e9660; --speaking: #d9713d; --reading: #e0aa52; --writing: #d98f72;
+  --rule: rgba(46,36,25,0.08); --rule-strong: rgba(46,36,25,0.16);
+  --shadow: 0 30px 60px -30px rgba(60,35,15,0.35);
+  --glow-clay: rgba(201,124,92,0.14); --glow-moss: rgba(110,150,96,0.10);
+  --r-focus: 6px; --r-input: 12px; --r-card: 20px; --r-pill: 100px;
+  --wrap: 1180px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --clay: #7fcb6b; --clay-deep: #9ddb8c; --clay-soft: #63a857; --on-clay: #18140d;
+    --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+    --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c; --on-moss: #18140d;
+    --listening: #7fcb6b; --speaking: #c97c5c; --reading: #ffcb66; --writing: #e08b9a;
+    --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+    --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+    --glow-clay: rgba(127,203,107,0.14); --glow-moss: rgba(201,124,92,0.16);
+  }
+}
+:root[data-theme="dark"] {
+  --clay: #7fcb6b; --clay-deep: #9ddb8c; --clay-soft: #63a857; --on-clay: #18140d;
+  --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+  --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c; --on-moss: #18140d;
+  --listening: #7fcb6b; --speaking: #c97c5c; --reading: #ffcb66; --writing: #e08b9a;
+  --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+  --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+  --glow-clay: rgba(127,203,107,0.14); --glow-moss: rgba(201,124,92,0.16);
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: Outfit, system-ui, sans-serif; color: var(--ink); margin: 0 0 .5em; letter-spacing: -0.025em; line-height: 1.15; }
+h1 { font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1.05; letter-spacing: -0.035em; font-weight: 700; }
+h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.12; font-weight: 600; }
+h3 { font-size: 1.25rem; font-weight: 600; }
+p { margin: 0 0 1em; }
+a { color: var(--clay-deep); }
+img, svg { max-width: 100%; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 16px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+.eyebrow { font: 600 .82rem Outfit, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--clay-deep); margin-bottom: 12px; }
+.lead { font-size: 1.15rem; line-height: 1.65; color: var(--muted); max-width: 640px; }
+.mono { font-family: "IBM Plex Mono", monospace; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--clay-deep); outline-offset: 3px; border-radius: var(--r-focus); }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 14px; border-radius: 8px; z-index: 100; }
+.skip:focus { left: 8px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 .95rem Outfit, sans-serif; padding: 12px 22px; border-radius: var(--r-input); text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: background .15s, color .15s, border-color .15s; white-space: nowrap; }
+.btn-primary { background: var(--clay); color: var(--on-clay); }
+.btn-primary:hover { background: var(--clay-deep); }
+.btn-outline { border-color: var(--clay); color: var(--clay-deep); background: transparent; }
+.btn-outline:hover { background: var(--clay); color: var(--on-clay); }
+.btn-sm { padding: 8px 16px; font-size: .88rem; }
+.btn-lg { padding: 15px 26px; font-size: 1.02rem; }
+
+/* ===== Utility bar ===== */
+.utility { background: var(--paper-cream); font-size: .84rem; border-bottom: 1px solid var(--rule); }
+.utility .wrap { display: flex; justify-content: flex-end; gap: 20px; height: 36px; align-items: center; overflow-x: auto; white-space: nowrap; }
+.utility a { color: var(--muted); text-decoration: none; }
+.utility a:hover { color: var(--ink); }
+.utility select { font: inherit; color: var(--muted); background: transparent; border: 0; cursor: pointer; }
+
+/* ===== Header ===== */
+.header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+.header .wrap { display: flex; align-items: center; gap: 24px; height: 68px; }
+.logo { text-decoration: none; color: var(--ink); white-space: nowrap; display: flex; align-items: baseline; gap: 6px; }
+.logo b { font: 700 1.55rem "Playfair Display", serif; letter-spacing: -0.01em; }
+.logo span { font: italic 400 .82rem "Playfair Display", serif; color: var(--muted); }
+.nav { display: none; flex: 1; }
+.nav > ul { list-style: none; display: flex; gap: 2px; margin: 0; padding: 0; }
+.nav > ul > li { position: relative; }
+.nav > ul > li > a, .nav > ul > li > button { white-space: nowrap; font: 500 .92rem Outfit, sans-serif; color: var(--ink); text-decoration: none; padding: 8px 9px; border-radius: 10px; background: none; border: 0; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
+.nav > ul > li > a:hover, .nav > ul > li > button:hover, .nav li.open > button { background: var(--paper-warm); }
+.caret { font-size: .7rem; opacity: .6; }
+.menu { position: absolute; top: calc(100% + 8px); left: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; box-shadow: var(--shadow); padding: 18px; min-width: 260px; display: none; }
+.nav li.open .menu { display: block; }
+.menu.mega { display: none; width: 640px; left: -120px; grid-template-columns: 1fr 1fr; gap: 20px; }
+.nav li.open .menu.mega { display: grid; }
+.menu h4 { font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 8px; }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.menu a { display: block; padding: 6px 8px; margin: 0 -8px; border-radius: 8px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+.menu a:hover { background: var(--paper); }
+.menu a small { display: block; color: var(--muted); font-size: .8rem; }
+.menu .feat { grid-column: 1 / -1; display: flex; gap: 10px; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 12px; }
+.menu .feat a { display: inline-block; margin: 0; background: var(--paper); font-weight: 500; }
+.header-cta { display: none; gap: 10px; margin-left: auto; }
+.burger { margin-left: auto; background: none; border: 1px solid var(--rule-strong); border-radius: 10px; width: 42px; height: 42px; cursor: pointer; color: var(--ink); font-size: 1.2rem; }
+@media (min-width: 1200px) { .nav { display: block; } .header-cta { display: flex; } .burger { display: none; } .header .wrap { gap: 16px; } }
+.mobile-menu { display: none; border-top: 1px solid var(--rule); background: var(--surface); }
+.mobile-menu.open { display: block; }
+.mobile-menu ul { list-style: none; margin: 0; padding: 8px 16px 16px; }
+.mobile-menu li a { display: block; padding: 12px 4px; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; font: 500 1rem Outfit, sans-serif; }
+
+/* ===== Hero ===== */
+/* Always dark ("Kiln Dusk"), whatever the page theme. Fixed colors on purpose. */
+.hero {
+  --h-dusk: #18140d; --h-cream: #f4e9d6; --h-cream-muted: rgba(244,233,214,.78);
+  --h-clay: #a95f43; --h-clay-warm: #c97c5c; --h-wheat: #e0aa52; --h-moss: #7fcb6b; --h-on-clay: #fdfbf6;
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: 600px; display: flex; align-items: center;
+  background: var(--h-dusk); color: var(--h-cream);
+}
+/* Motion background: light streaks */
+.h-bg { position: absolute; inset: 0; z-index: -2; }
+.h-bg .streak { position: absolute; left: -30%; width: 160%; height: 42%; border-radius: 50%; filter: blur(24px) saturate(1.3); mix-blend-mode: screen; animation: h-drift 18s ease-in-out infinite alternate; }
+.h-bg .s1 { top: 50%; background: radial-gradient(60% 50% at 50% 50%, #e2865c 0%, rgba(201,124,92,.6) 35%, transparent 72%); }
+.h-bg .s2 { top: 64%; height: 30%; background: radial-gradient(55% 45% at 40% 50%, var(--h-wheat), transparent 70%); opacity: .7; animation-duration: 23s; animation-delay: -6s; }
+.h-bg .s3 { top: 40%; height: 24%; background: radial-gradient(50% 40% at 60% 50%, var(--h-clay), transparent 70%); opacity: .85; animation-duration: 27s; animation-delay: -11s; }
+@keyframes h-drift {
+  0%   { transform: translate3d(-6%, 0, 0) rotate(-4deg) scaleY(1); }
+  50%  { transform: translate3d(4%, -4%, 0) rotate(-1deg) scaleY(1.15); }
+  100% { transform: translate3d(8%, 2%, 0) rotate(-5deg) scaleY(.9); }
+}
+.h-bg .grain { position: absolute; inset: 0; opacity: .12; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(90deg, rgba(24,20,13,.88) 0%, rgba(24,20,13,.55) 45%, rgba(24,20,13,.05) 100%), linear-gradient(180deg, rgba(24,20,13,.55) 0%, transparent 35%); }
+.hero.is-paused .streak { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .h-bg .streak { animation: none; } }
+
+.hero-grid { position: relative; width: 100%; display: grid; gap: 32px; grid-template-columns: minmax(0, 1fr); align-items: center; padding-top: 56px; padding-bottom: 64px; }
+@media (min-width: 960px) { .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } }
+.hero .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--h-wheat); }
+.hero .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--h-moss); box-shadow: 0 0 0 4px rgba(127,203,107,.18); }
+.hero h1 { font-size: clamp(2.1rem, 4.2vw, 3.2rem); color: var(--h-cream); font-weight: 600; letter-spacing: -0.03em; line-height: 1.08; text-wrap: balance; }
+.hero h1 { margin-bottom: 14px; }
+.hero .tagline { font: 600 clamp(1.25rem, 2.2vw, 1.6rem)/1.25 Outfit, sans-serif; letter-spacing: -0.02em; color: var(--h-wheat); margin: 0 0 18px; }
+.hero .lead { color: var(--h-cream-muted); }
+.doors { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); margin-top: 28px; max-width: 600px; }
+@media (min-width: 560px) { .doors { grid-template-columns: 1fr 1fr; } }
+.door { display: block; text-decoration: none; color: var(--h-cream); background: rgba(244,233,214,.06); border: 1px solid rgba(244,233,214,.22); border-radius: 16px; padding: 16px 18px; backdrop-filter: blur(6px); transition: border-color .15s, transform .15s, background .15s; }
+.door:hover { border-color: var(--h-wheat); background: rgba(244,233,214,.1); transform: translateY(-2px); }
+.door .who { font: 600 .74rem Outfit, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: var(--h-cream-muted); }
+.door b { display: block; font: 600 1.08rem Outfit, sans-serif; margin: 4px 0 10px; }
+.door .go { font: 600 .9rem Outfit, sans-serif; color: var(--h-wheat); }
+.door.primary { background: var(--h-clay); color: var(--h-on-clay); border-color: transparent; box-shadow: 0 10px 30px -12px rgba(201,124,92,.7); }
+.door.primary:hover { background: var(--h-clay-warm); }
+.door.primary .who, .door.primary .go { color: var(--h-on-clay); }
+.door.primary .who { opacity: .85; }
+.hero-note { font-size: .88rem; color: var(--h-cream-muted); margin-top: 16px; }
+.hero :focus-visible { outline-color: var(--h-wheat); }
+
+/* Proficiency animation (right side, transparent) */
+.h-visual { display: none; }
+@media (min-width: 960px) { .h-visual { display: block; } }
+.h-visual svg { width: 100%; height: auto; display: block; overflow: visible; }
+.h-visual text { font-family: Outfit, system-ui, sans-serif; }
+.h-pause { position: absolute; right: 20px; bottom: 20px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(244,233,214,.3); background: rgba(24,20,13,.5); color: var(--h-cream); display: grid; place-items: center; cursor: pointer; backdrop-filter: blur(6px); }
+.h-pause svg { width: 18px; height: 18px; }
+@media (max-width: 1199px) { .h-pause { bottom: 84px; } }   /* stay above the mobile sticky CTA bar */
+
+.seal { width: 42px; height: 42px; border-radius: 50%; background: var(--moss); color: var(--on-moss); display: grid; place-items: center; font: 700 1.1rem "Playfair Display", serif; flex: none; }
+
+/* ===== Proof & facts ===== */
+.proof { padding: 40px 0 10px; text-align: center; }
+.proof p { font: 500 .9rem Outfit, sans-serif; color: var(--muted); }
+.logos { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-top: 14px; }
+.logo-ph { height: 48px; border: 1px dashed var(--rule-strong); border-radius: 12px; display: grid; place-items: center; font-size: .76rem; color: var(--muted); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 36px 0 0; }
+.fact { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 16px 18px; }
+.fact b { display: block; font: 700 1.5rem Outfit, sans-serif; letter-spacing: -0.03em; }
+.fact span { color: var(--muted); font-size: .88rem; }
+
+/* ===== Sections ===== */
+section.s { padding: 80px 0; }
+section.alt { background: var(--paper-warm); }
+.s-head { max-width: 720px; margin-bottom: 36px; }
+.cards { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 980px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; }
+.card p { color: var(--muted); font-size: .95rem; }
+.card .meta { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 14px; }
+.tag { font: 500 .76rem Outfit, sans-serif; padding: 2px 10px; border-radius: var(--r-pill); background: var(--paper); color: var(--muted); border: 1px solid var(--rule); }
+.dots { display: flex; gap: 5px; margin-bottom: 14px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; }
+.card .more { margin-top: auto; font: 600 .92rem Outfit, sans-serif; text-decoration: none; }
+.card.free { background: var(--clay); color: var(--on-clay); border-color: transparent; }
+.card.free h3, .card.free p { color: var(--on-clay); }
+.card.free .tag { background: rgba(255,255,255,.15); color: var(--on-clay); border-color: transparent; }
+.card.free .more { color: var(--on-clay); }
+
+/* Steps */
+.steps { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); counter-reset: st; }
+.step { position: relative; padding: 26px 24px; background: var(--surface); border-radius: var(--r-card); border: 1px solid var(--rule); }
+.step::before { counter-increment: st; content: counter(st); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--clay); color: var(--on-clay); font: 700 1.1rem Outfit, sans-serif; margin-bottom: 14px; }
+.step p { color: var(--muted); margin: 0; font-size: .95rem; }
+
+/* Tabs */
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 22px; }
+.tab { font: 600 .95rem Outfit, sans-serif; padding: 10px 18px; border-radius: var(--r-pill); border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.panel { display: none; }
+.panel.active { display: grid; gap: 24px; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 900px) { .panel.active { grid-template-columns: .9fr 1.1fr; } }
+.panel ul.uc { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.panel ul.uc a { display: block; background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 16px; text-decoration: none; color: var(--ink); }
+.panel ul.uc a:hover { border-color: var(--clay); }
+.panel ul.uc b { font: 600 1rem Outfit, sans-serif; display: block; }
+.panel ul.uc span { color: var(--muted); font-size: .88rem; }
+.who-list { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 20px; }
+
+/* Samples */
+.samples { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 420px) { .verify .row { flex-direction: column; } }
+@media (min-width: 900px) { .samples { grid-template-columns: 1.15fr .85fr; } }
+.certificate { background: var(--surface); border-radius: var(--r-card); border: 1px solid var(--rule); box-shadow: var(--shadow); padding: 28px; position: relative; overflow: hidden; }
+.certificate::before { content: ""; position: absolute; inset: 10px; border: 1px solid var(--rule-strong); border-radius: 14px; pointer-events: none; }
+.cert-brand { font: 700 1.4rem "Playfair Display", serif; }
+.cert-brand i { font-weight: 400; font-size: .85rem; color: var(--muted); }
+.cert-name { font: 600 1.6rem Outfit, sans-serif; margin: 16px 0 4px; }
+.cert-row { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 16px; font-size: .88rem; }
+.cert-row b { display: block; font: 600 1rem Outfit, sans-serif; }
+.cert-row span { color: var(--muted); }
+.verify { background: var(--surface); border-radius: var(--r-card); border: 1px solid var(--rule); padding: 24px; }
+.verify label { font: 600 .9rem Outfit, sans-serif; display: block; margin-bottom: 8px; }
+.verify .row { display: flex; gap: 8px; }
+.verify input { flex: 1; min-width: 0; font: 500 1rem "IBM Plex Mono", monospace; padding: 12px 14px; border-radius: var(--r-input); border: 1px solid var(--rule-strong); background: var(--paper); color: var(--ink); text-transform: uppercase; }
+.verify .out { margin-top: 12px; font-size: .9rem; min-height: 1.5em; }
+.ok { color: var(--moss); font-weight: 600; }
+
+/* Trust */
+.trust { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.trust .card { padding: 22px; }
+.icon { width: 44px; height: 44px; border-radius: 12px; background: var(--moss-soft); color: var(--moss); display: grid; place-items: center; margin-bottom: 14px; }
+.icon svg { width: 22px; height: 22px; }
+
+/* Pricing teaser */
+.price-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.price { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 26px; display: flex; flex-direction: column; }
+.price.feat { border: 2px solid var(--clay); }
+.price .from { color: var(--muted); font-size: .86rem; }
+.price .amt { font: 700 2.4rem/1 Outfit, sans-serif; letter-spacing: -0.04em; margin: 6px 0 4px; }
+.price .amt small { font-size: .95rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.price ul { padding-left: 18px; color: var(--muted); font-size: .92rem; margin: 14px 0 20px; }
+.price .btn { margin-top: auto; }
+
+/* FAQ */
+.faq { max-width: 820px; }
+.faq details { border-bottom: 1px solid var(--rule-strong); }
+.faq summary { cursor: pointer; padding: 18px 0; font: 600 1.06rem Outfit, sans-serif; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--clay-deep); font-size: 1.3rem; line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { color: var(--muted); margin: 0 0 18px; }
+
+/* Final CTA */
+.cta-band { background: linear-gradient(135deg, var(--clay), var(--clay-deep)); color: var(--on-clay); border-radius: 28px; padding: 52px 32px; text-align: center; }
+.cta-band h2 { color: var(--on-clay); }
+.cta-band p { opacity: .9; max-width: 560px; margin: 0 auto 26px; }
+.cta-band .btn-light { background: var(--on-clay); color: var(--clay-deep); }
+.cta-band .btn-ghost { border-color: var(--on-clay); color: var(--on-clay); }
+.cta-band .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* Footer */
+footer { background: var(--paper-cream); margin-top: 80px; padding: 56px 0 100px; font-size: .9rem; }
+@media (min-width: 1200px) { footer { padding-bottom: 32px; } }
+.f-grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+footer h4 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 12px; }
+footer ul { list-style: none; margin: 0; padding: 0; }
+footer li { margin-bottom: 8px; }
+footer a { color: var(--ink); text-decoration: none; }
+footer a:hover { color: var(--clay-deep); text-decoration: underline; }
+.f-bottom { border-top: 1px solid var(--rule-strong); margin-top: 36px; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; color: var(--muted); font-size: .82rem; }
+.f-bottom a { color: var(--muted); }
+.f-legal { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+
+/* Mobile sticky bar */
+.sticky-cta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; gap: 10px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--rule-strong); }
+.sticky-cta .btn { flex: 1; }
+@media (min-width: 1200px) { .sticky-cta { display: none; } }
+
+.theme-toggle { background: none; border: 0; color: var(--muted); cursor: pointer; font: inherit; }
+.sample-note { background: var(--moss-soft); color: var(--moss); text-align: center; font-size: .8rem; padding: 6px 12px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .door, .btn { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sample-note">Sample home page · Spica brand style guide (Sage &amp; Clay) · Logos and some content are placeholders</div>
+
+<!-- Utility bar -->
+<div class="utility">
+  <div class="wrap">
+    <a href="#invited">Taking a test?</a>
+    <a href="#verify">Verify a certificate</a>
+    <a href="#signin">Sign in</a>
+    <label><span class="sr" style="position:absolute;left:-999px">Language</span>
+      <select aria-label="Language"><option>🌐 English</option><option>Español</option><option>Français</option><option>Deutsch</option><option>Português</option><option>العربية</option><option>हिन्दी</option><option>日本語</option><option>中文</option></select>
+    </label>
+    <button class="theme-toggle" id="themeBtn" type="button" aria-label="Switch light or dark theme">◐ Theme</button>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Spica by Edstellar, home"><b>Spica</b><span>by Edstellar</span></a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><button type="button" aria-expanded="false">Tests <span class="caret">▾</span></button>
+          <div class="menu">
+            <h4>Start here</h4>
+            <ul><li><a href="#tests"><b>Free English Level Test</b><small>Your level in every skill, free</small></a></li></ul>
+            <h4 style="margin-top:12px">For work</h4>
+            <ul>
+              <li><a href="#tests">English 4 Skills Essentials</a></li>
+              <li><a href="#tests">Professional English</a></li>
+              <li><a href="#tests">Speaking &amp; Listening</a></li>
+              <li><a href="#tests">English Writing</a></li>
+            </ul>
+            <h4 style="margin-top:12px">For schools</h4>
+            <ul><li><a href="#tests">English Placement</a></li><li><a href="#tests">Level Tests A1–C2</a></li><li><a href="#tests">Practice &amp; Prep</a></li></ul>
+          </div>
+        </li>
+        <li><button type="button" aria-expanded="false">For Individuals <span class="caret">▾</span></button>
+          <div class="menu">
+            <ul>
+              <li><a href="#tests">Find your level (free)<small>Placement test and study plan</small></a></li>
+              <li><a href="#samples">Get certified<small>Proctored test, shareable certificate</small></a></li>
+              <li><a href="#tests">Prepare for an employer's test</a></li>
+              <li><a href="#how">How to take a test</a></li>
+              <li><a href="#samples">Understanding your score</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><button type="button" aria-expanded="false">For Organizations <span class="caret">▾</span></button>
+          <div class="menu mega">
+            <div>
+              <h4>By organization</h4>
+              <ul>
+                <li><a href="#who">Companies<small>Train teams and prove the gain</small></a></li>
+                <li><a href="#who">Recruiters &amp; Staffing<small>Screen before the interview</small></a></li>
+                <li><a href="#who">BPO &amp; Contact Centers<small>High-volume spoken English hiring</small></a></li>
+                <li><a href="#who">Training Providers<small>Show clients your courses work</small></a></li>
+                <li><a href="#who">Universities &amp; Colleges<small>Admit, place and certify</small></a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>By use case</h4>
+              <ul>
+                <li><a href="#who">Pre-employment screening</a></li>
+                <li><a href="#who">High-volume hiring</a></li>
+                <li><a href="#who">Training needs analysis</a></li>
+                <li><a href="#who">English training programs</a></li>
+                <li><a href="#who">Admissions screening</a></li>
+                <li><a href="#who">Measuring training impact</a></li>
+              </ul>
+            </div>
+            <div class="feat"><a href="#demo">Book a demo</a><a href="#pricing">Start a 30-day pilot</a><a href="#samples">Sample reports</a><a href="#trust">Trust Center</a></div>
+          </div>
+        </li>
+        <li><button type="button" aria-expanded="false">English Levels <span class="caret">▾</span></button>
+          <div class="menu">
+            <ul>
+              <li><a href="#facts">A1 · Beginner</a></li><li><a href="#facts">A2 · Elementary</a></li><li><a href="#facts">B1 · Intermediate</a></li>
+              <li><a href="#facts">B2 · Upper intermediate</a></li><li><a href="#facts">C1 · Advanced</a></li><li><a href="#facts">C2 · Proficient</a></li>
+              <li><a href="#facts">CEFR vs IELTS / TOEFL / Duolingo</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><button type="button" aria-expanded="false">Why Spica <span class="caret">▾</span></button>
+          <div class="menu">
+            <ul>
+              <li><a href="#trust">Recognition</a></li><li><a href="#trust">Research &amp; test quality</a></li><li><a href="#trust">How AI is used</a></li>
+              <li><a href="#trust">Security &amp; privacy</a></li><li><a href="#trust">About Spica &amp; Edstellar</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><button type="button" aria-expanded="false">Resources <span class="caret">▾</span></button>
+          <div class="menu">
+            <ul><li><a href="#faq">Blog</a></li><li><a href="#faq">Help Center</a></li><li><a href="#faq">FAQ</a></li><li><a href="#faq">Compare English tests</a></li><li><a href="#faq">Developers (API)</a></li></ul>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-outline btn-sm" href="#demo">Book a demo</a>
+      <a class="btn btn-primary btn-sm" href="#start">Start free</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#tests">Tests</a></li><li><a href="#start">For Individuals</a></li><li><a href="#who">For Organizations</a></li>
+      <li><a href="#facts">English Levels</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#trust">Why Spica</a></li>
+      <li><a href="#faq">Resources</a></li><li><a href="#verify">Verify a certificate</a></li><li><a href="#signin">Sign in</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1 · Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="h-bg" aria-hidden="true">
+      <div class="streak s1"></div><div class="streak s2"></div><div class="streak s3"></div><div class="grain"></div>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">For hiring · training · education</div>
+        <h1 id="hero-title">The AI English assessment platform</h1>
+        <p class="tagline">Measure English. Build it. Certify it.</p>
+        <p class="lead">Spica is an AI English assessment platform for hiring, training and education. Test speaking, listening, reading and writing online, get a CEFR level (A1–C2) for every skill, and issue proctored certificates anyone can verify. Individuals can start with a free online English proficiency test.</p>
+        <div class="doors" id="start">
+          <a class="door primary" href="#tests"><span class="who">For individuals</span><b>Find your English level, free</b><span class="go">Start free →</span></a>
+          <a class="door" href="#who"><span class="who">For organizations</span><b>Test candidates, teams or students</b><span class="go">See solutions →</span></a>
+        </div>
+        <p class="hero-note">No credit card for the free test · Results by skill · Certificate you can add to LinkedIn</p>
+      </div>
+
+      <!-- Proficiency rising: transparent SVG, driven by the script at the end -->
+      <div class="h-visual">
+        <svg id="prof" viewBox="0 0 520 440" role="img" aria-labelledby="prof-title">
+          <title id="prof-title">Animation: an English level rising from A1 to C1 as speaking, listening, reading and writing scores improve</title>
+          <defs>
+            <linearGradient id="pg-line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c97c5c"/><stop offset=".55" stop-color="#e0aa52"/><stop offset="1" stop-color="#7fcb6b"/></linearGradient>
+            <linearGradient id="pg-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0aa52" stop-opacity=".28"/><stop offset="1" stop-color="#e0aa52" stop-opacity="0"/></linearGradient>
+            <filter id="pg-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <clipPath id="pg-reveal"><rect id="pg-reveal-rect" x="0" y="0" width="0" height="440"/></clipPath>
+          </defs>
+          <g id="pg-cols">
+            <g><rect x="52" y="352" width="36" height="28" rx="6"/><text x="70" y="404" text-anchor="middle">A1</text></g>
+            <g><rect x="132" y="306" width="36" height="74" rx="6"/><text x="150" y="404" text-anchor="middle">A2</text></g>
+            <g><rect x="212" y="258" width="36" height="122" rx="6"/><text x="230" y="404" text-anchor="middle">B1</text></g>
+            <g><rect x="292" y="208" width="36" height="172" rx="6"/><text x="310" y="404" text-anchor="middle">B2</text></g>
+            <g><rect x="372" y="156" width="36" height="224" rx="6"/><text x="390" y="404" text-anchor="middle">C1</text></g>
+            <g><rect x="452" y="102" width="36" height="278" rx="6"/><text x="470" y="404" text-anchor="middle">C2</text></g>
+          </g>
+          <line x1="40" y1="380" x2="500" y2="380" stroke="#f4e9d6" stroke-opacity=".18"/>
+          <g id="pg-dyn">
+            <path d="M70 352 C150 346 190 312 235 266 S330 166 400 132 L400 380 L70 380 Z" fill="url(#pg-area)" clip-path="url(#pg-reveal)"/>
+            <path id="pg-curve" d="M70 352 C150 346 190 312 235 266 S330 166 400 132" fill="none" stroke="url(#pg-line)" stroke-width="4" stroke-linecap="round" filter="url(#pg-glow)"/>
+            <g id="pg-dot"><circle r="14" fill="#e0aa52" fill-opacity=".18"/><circle r="6.5" fill="#fdfbf6" stroke="#e0aa52" stroke-width="3"/></g>
+            <g id="pg-badge"><rect x="-34" y="-58" width="68" height="36" rx="18" fill="#18140d" fill-opacity=".72" stroke="#e0aa52" stroke-opacity=".6"/><text id="pg-level" x="0" y="-34" text-anchor="middle" font-size="17" font-weight="700" fill="#f4e9d6">A1</text></g>
+            <g transform="translate(40 34)">
+              <text x="0" y="0" font-size="11" font-weight="600" letter-spacing="1.3" fill="#f4e9d6" fill-opacity=".6">OVERALL SCORE</text>
+              <text id="pg-score" x="0" y="44" font-size="44" font-weight="700" fill="#f4e9d6" letter-spacing="-1.5">28</text>
+              <text x="62" y="44" font-size="13" fill="#f4e9d6" fill-opacity=".55">/ 90</text>
+              <g transform="translate(0 66)">
+                <g><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Speaking</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="pg-bar" data-max=".82" x="70" y="2" width="0" height="7" rx="3.5" fill="#d9713d"/></g>
+                <g transform="translate(0 20)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Listening</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="pg-bar" data-max=".9" x="70" y="2" width="0" height="7" rx="3.5" fill="#7fcb6b"/></g>
+                <g transform="translate(0 40)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Reading</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="pg-bar" data-max=".78" x="70" y="2" width="0" height="7" rx="3.5" fill="#e0aa52"/></g>
+                <g transform="translate(0 60)"><text y="9" font-size="11" fill="#f4e9d6" fill-opacity=".7">Writing</text><rect x="70" y="2" width="120" height="7" rx="3.5" fill="#f4e9d6" fill-opacity=".1"/><rect class="pg-bar" data-max=".72" x="70" y="2" width="0" height="7" rx="3.5" fill="#e08b9a"/></g>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <button class="h-pause" id="heroPause" type="button" aria-pressed="false" aria-label="Pause animations">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+    </button>
+  </section>
+
+  <!-- 2 · Proof & facts -->
+  <div class="wrap proof">
+    <p>From Edstellar, the corporate training partner working with organizations in 100+ countries</p>
+    <div class="logos" aria-label="Client logos (placeholders)">
+      <div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div>
+      <div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div><div class="logo-ph">Client logo</div>
+    </div>
+    <div class="facts" id="facts">
+      <div class="fact"><b>4 skills</b><span>Speaking, listening, reading, writing</span></div>
+      <div class="fact"><b>A1–C2</b><span>CEFR level for every skill</span></div>
+      <div class="fact"><b class="num">10–90</b><span>One scale for progress over time</span></div>
+      <div class="fact"><b>6 tests</b><span>For hiring, training and study</span></div>
+      <div class="fact"><b>17</b><span>Website languages</span></div>
+    </div>
+  </div>
+
+  <!-- 3 · Tests -->
+  <section class="s" id="tests">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">The tests</div>
+        <h2>One platform, six English tests</h2>
+        <p class="lead">Every test reports on the same 10–90 scale with CEFR levels, so results compare across people and over time.</p>
+      </div>
+      <div class="cards">
+        <div class="card free">
+          <div class="meta"><span class="tag">Free</span><span class="tag">4 skills</span></div>
+          <h3>Free English Level Test</h3>
+          <p>Find your level in every skill and get a study plan. No card needed.</p>
+          <a class="more" href="#start">Start free →</a>
+        </div>
+        <div class="card">
+          <div class="dots"><i style="background:var(--speaking)"></i><i style="background:var(--listening)"></i><i style="background:var(--reading)"></i><i style="background:var(--writing)"></i></div>
+          <div class="meta"><span class="tag">30–50 min</span><span class="tag">Work &amp; study</span></div>
+          <h3>English 4 Skills Essentials</h3>
+          <p>One reliable overall level for all four skills.</p>
+          <a class="more" href="#tests">See the test →</a>
+        </div>
+        <div class="card">
+          <div class="dots"><i style="background:var(--speaking)"></i><i style="background:var(--listening)"></i><i style="background:var(--reading)"></i><i style="background:var(--writing)"></i></div>
+          <div class="meta"><span class="tag">45–70 min</span><span class="tag">Workplace</span></div>
+          <h3>Professional English</h3>
+          <p>Emails, meetings and workplace tasks for client-facing roles.</p>
+          <a class="more" href="#tests">See the test →</a>
+        </div>
+        <div class="card">
+          <div class="dots"><i style="background:var(--speaking)"></i><i style="background:var(--listening)"></i></div>
+          <div class="meta"><span class="tag">20–35 min</span><span class="tag">Hiring</span></div>
+          <h3>Speaking &amp; Listening</h3>
+          <p>Spoken English for voice roles and contact centers.</p>
+          <a class="more" href="#tests">See the test →</a>
+        </div>
+        <div class="card">
+          <div class="dots"><i style="background:var(--writing)"></i><i style="background:var(--reading)"></i><i style="background:var(--listening)"></i></div>
+          <div class="meta"><span class="tag">30–50 min</span><span class="tag">Written roles</span></div>
+          <h3>English Writing</h3>
+          <p>Typing, grammar in context and real business emails.</p>
+          <a class="more" href="#tests">See the test →</a>
+        </div>
+        <div class="card">
+          <div class="dots"><i style="background:var(--speaking)"></i><i style="background:var(--listening)"></i><i style="background:var(--reading)"></i><i style="background:var(--writing)"></i></div>
+          <div class="meta"><span class="tag">40–75 min</span><span class="tag">Schools</span></div>
+          <h3>English Placement</h3>
+          <p>Put every learner in the right class or program.</p>
+          <a class="more" href="#tests">See the test →</a>
+        </div>
+      </div>
+      <p style="margin-top:18px"><a href="#tests" style="font:600 .95rem Outfit,sans-serif">Also: Level Tests A1–C2 · Compare all tests →</a></p>
+    </div>
+  </section>
+
+  <!-- 4 · How it works -->
+  <section class="s alt" id="how">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">How it works</div>
+        <h2>Measure, build, certify</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Measure</h3><p>Take a placement test online. AI scores every answer, and you get a CEFR level for each skill on one 10–90 scale.</p></div>
+        <div class="step"><h3>Build</h3><p>Follow a study plan for your level, with practice for every question type and feedback after every answer.</p></div>
+        <div class="step"><h3>Certify</h3><p>Take the proctored test and receive a certificate with a check code that employers can verify in seconds.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Who it's for (use cases) -->
+  <section class="s" id="who">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">Who it's for</div>
+        <h2>What do you need English results for?</h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Use cases">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="p-hire" id="t-hire">Hire</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-train" id="t-train" tabindex="-1">Train</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-teach" id="t-teach" tabindex="-1">Teach</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-prove" id="t-prove" tabindex="-1">Prove my English</button>
+      </div>
+
+      <div class="panel active" id="p-hire" role="tabpanel" aria-labelledby="t-hire">
+        <div>
+          <h3 style="font-size:1.6rem">Interview only candidates whose English fits the role</h3>
+          <p style="color:var(--muted)">Set a minimum level per job, invite candidates by email, spreadsheet or a public job link, and read proctored results before the interview.</p>
+          <div class="who-list"><span class="tag">Recruiters &amp; staffing</span><span class="tag">BPO &amp; contact centers</span><span class="tag">HR teams</span></div>
+          <a class="btn btn-primary" href="#demo">Book a demo</a>
+        </div>
+        <ul class="uc">
+          <li><a href="#who"><b>Pre-employment screening</b><span>Minimum level per job opening, integrity review by people</span></a></li>
+          <li><a href="#who"><b>High-volume hiring</b><span>Invite up to 200 candidates at once; fast AI scoring</span></a></li>
+          <li><a href="#who"><b>Campus &amp; graduate hiring</b><span>One public link for a whole graduate batch</span></a></li>
+        </ul>
+      </div>
+
+      <div class="panel" id="p-train" role="tabpanel" aria-labelledby="t-train" hidden>
+        <div>
+          <h3 style="font-size:1.6rem">Know who needs English training, and show that it worked</h3>
+          <p style="color:var(--muted)">Place everyone with one test, give each person a plan, track progress by team, and certify the result.</p>
+          <div class="who-list"><span class="tag">Companies</span><span class="tag">L&amp;D teams</span></div>
+          <a class="btn btn-primary" href="#pricing">Start a 30-day pilot</a>
+        </div>
+        <ul class="uc">
+          <li><a href="#who"><b>Training needs analysis</b><span>Level by person, team and skill</span></a></li>
+          <li><a href="#who"><b>English programs to a target level</b><span>Target level, mock tests, manager views, reminders</span></a></li>
+          <li><a href="#who"><b>Client-facing readiness</b><span>Certify staff before international client work</span></a></li>
+        </ul>
+      </div>
+
+      <div class="panel" id="p-teach" role="tabpanel" aria-labelledby="t-teach" hidden>
+        <div>
+          <h3 style="font-size:1.6rem">Admit, place and prepare students on one platform</h3>
+          <p style="color:var(--muted)">Online admission and placement tests, class progress reports, and certificates students can share with employers.</p>
+          <div class="who-list"><span class="tag">Universities &amp; colleges</span><span class="tag">Training providers</span><span class="tag">Language schools</span></div>
+          <a class="btn btn-primary" href="#demo">Talk to us</a>
+        </div>
+        <ul class="uc">
+          <li><a href="#who"><b>Admissions screening</b><span>Intakes, invitations and admit / waitlist decisions</span></a></li>
+          <li><a href="#who"><b>Measuring training impact</b><span>Before-and-after gains on the same scale</span></a></li>
+          <li><a href="#who"><b>Employability certification</b><span>Proctored certificates for placements and jobs</span></a></li>
+        </ul>
+      </div>
+
+      <div class="panel" id="p-prove" role="tabpanel" aria-labelledby="t-prove" hidden>
+        <div>
+          <h3 style="font-size:1.6rem">Find your level, improve it and prove it</h3>
+          <p style="color:var(--muted)">Start with a free test, practice every question type, then get a certificate you can add to your CV and LinkedIn.</p>
+          <div class="who-list"><span class="tag">Job seekers</span><span class="tag">Professionals</span><span class="tag">Students 18+</span></div>
+          <a class="btn btn-primary" href="#start">Start free</a>
+        </div>
+        <ul class="uc">
+          <li><a href="#tests"><b>Find my level</b><span>Free placement test with a study plan</span></a></li>
+          <li><a href="#samples"><b>Prove my English for jobs</b><span>Proctored certificate with a check code</span></a></li>
+          <li><a href="#tests"><b>Prepare for an employer's test</b><span>Practice modules and timed mock tests</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Samples & verify -->
+  <section class="s alt" id="samples">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">Results you can trust</div>
+        <h2>A certificate anyone can check</h2>
+        <p class="lead">Each certificate has a unique code. Employers and universities verify it in seconds, with no account needed.</p>
+      </div>
+      <div class="samples">
+        <div class="certificate" aria-label="Sample certificate">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+            <div class="cert-brand">Spica <i>by Edstellar</i></div>
+            <div class="seal" aria-hidden="true">S</div>
+          </div>
+          <div class="eyebrow" style="margin:20px 0 0">Certificate of English proficiency</div>
+          <div class="cert-name">Sample Candidate</div>
+          <div style="color:var(--muted)">has achieved CEFR level <b style="color:var(--ink)">B2 · Upper intermediate</b> in English 4 Skills Essentials</div>
+          <div class="cert-row">
+            <div><span>Overall</span><b class="num">68 / 90</b></div>
+            <div><span>Issued</span><b class="num">1 Dec 2026</b></div>
+            <div><span>Valid</span><b>12 months</b></div>
+            <div><span>Check code</span><b class="mono">SPC-4821-B2</b></div>
+          </div>
+        </div>
+        <div class="verify" id="verify">
+          <h3>Verify a certificate</h3>
+          <p style="color:var(--muted);font-size:.95rem">Enter the code printed on the certificate.</p>
+          <form id="verifyForm">
+            <label for="code">Certificate code</label>
+            <div class="row">
+              <input id="code" name="code" placeholder="SPC-0000-XX" autocomplete="off" spellcheck="false">
+              <button class="btn btn-primary" type="submit">Verify</button>
+            </div>
+            <div class="out" id="verifyOut" aria-live="polite"></div>
+          </form>
+          <p style="font-size:.88rem;color:var(--muted);margin:16px 0 0">Hiring? <a href="#who">Use Spica to test your own candidates →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · Trust -->
+  <section class="s" id="trust">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">Why Spica</div>
+        <h2>Fair, secure and transparent</h2>
+      </div>
+      <div class="trust">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 0 6h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4z"/></svg></div>
+          <h3>AI scoring, people in charge</h3>
+          <p>AI scores answers on content and language. You can ask a person to review any score.</p>
+          <a class="more" href="#trust">How AI is used →</a>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3>Proctored and verified</h3>
+          <p>Identity checks, snapshots and recordings, with integrity decisions made by people.</p>
+          <a class="more" href="#trust">Security →</a>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+          <h3>Aligned to the CEFR</h3>
+          <p>Levels A1–C2 for every skill on a 10–90 scale, with our method published.</p>
+          <a class="more" href="#trust">Test quality →</a>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Your data, protected</h3>
+          <p>Clear consent for biometric data, a data processing agreement and company sign-in (SSO).</p>
+          <a class="more" href="#trust">Privacy &amp; data →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · Pricing teaser -->
+  <section class="s alt" id="pricing">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">Pricing</div>
+        <h2>Start free. Pay only for what you need.</h2>
+      </div>
+      <div class="price-grid">
+        <div class="price">
+          <h3>Individuals</h3>
+          <div class="from">Certificates from</div>
+          <div class="amt num">$15</div>
+          <ul><li>Free placement test and study plan</li><li>Proctored test with certificate</li><li>Monthly prep access available</li></ul>
+          <a class="btn btn-primary" href="#start">Start free</a>
+        </div>
+        <div class="price feat">
+          <h3>Teams &amp; training</h3>
+          <div class="from">Licenses from</div>
+          <div class="amt num">$15 <small>per learner / month</small></div>
+          <ul><li>Placement, programs and certification</li><li>Reports by team and skill</li><li>30-day pilot with 10 licenses</li></ul>
+          <a class="btn btn-primary" href="#demo">Start a pilot</a>
+        </div>
+        <div class="price">
+          <h3>Hiring</h3>
+          <div class="from">Tests from</div>
+          <div class="amt num">$3 <small>per candidate</small></div>
+          <ul><li>Pay-as-you-go credits</li><li>Unused invitations refunded</li><li>Volume plans for BPOs</li></ul>
+          <a class="btn btn-outline" href="#demo">Get a quote</a>
+        </div>
+      </div>
+      <p style="font-size:.85rem;color:var(--muted);margin-top:14px">Prices in USD. Lowest prices apply at volume tiers. 15% education discount.</p>
+    </div>
+  </section>
+
+  <!-- 9 · FAQ -->
+  <section class="s" id="faq">
+    <div class="wrap">
+      <div class="s-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>Questions people ask</h2>
+      </div>
+      <div class="faq">
+        <details><summary>What is the Spica English test?</summary><p>An online English proficiency test that measures speaking, listening, reading and writing, and reports a CEFR level (A1–C2) for each skill on a 10–90 scale.</p></details>
+        <details><summary>Is the level test really free?</summary><p>Yes. The placement test is free and gives you a level for each skill and a study plan. You pay only if you want practice access or a certificate.</p></details>
+        <details><summary>How do employers check my certificate?</summary><p>Every certificate has a unique code. Anyone can enter it on the Verify page to see that it's real and what the level means.</p></details>
+        <details><summary>Can Spica be used for visas or immigration?</summary><p>No. Spica is designed for work, training and study placement, not for visa or immigration decisions.</p></details>
+        <details><summary>Can my organization try Spica first?</summary><p>Yes. Companies can start a 30-day pilot with 10 licenses, and hiring teams can run a pilot batch with real candidates.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · Final CTA -->
+  <div class="wrap" id="demo">
+    <div class="cta-band">
+      <h2>Know your English. Prove it.</h2>
+      <p>Take the free level test today, or see how Spica works for your team.</p>
+      <div class="btns">
+        <a class="btn btn-lg btn-light" href="#start">Start free</a>
+        <a class="btn btn-lg btn-outline btn-ghost" href="#demo">Book a demo</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><h4>Tests</h4><ul><li><a href="#tests">Free level test</a></li><li><a href="#tests">All tests</a></li><li><a href="#tests">Practice &amp; prep</a></li><li><a href="#tests">Compare tests</a></li></ul></div>
+      <div><h4>For Individuals</h4><ul><li><a href="#start">Start free</a></li><li><a href="#facts">English levels</a></li><li><a href="#how">How to take a test</a></li><li><a href="#samples">Score guide</a></li><li><a href="#verify">Verify a certificate</a></li></ul></div>
+      <div><h4>For Organizations</h4><ul><li><a href="#who">Companies</a></li><li><a href="#who">Recruiters</a></li><li><a href="#who">BPO &amp; contact centers</a></li><li><a href="#who">Training providers</a></li><li><a href="#who">Universities</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
+      <div><h4>Resources</h4><ul><li><a href="#faq">Blog</a></li><li><a href="#faq">Help Center</a></li><li><a href="#faq">FAQ</a></li><li><a href="#invited" id="invited">Invited to a test?</a></li><li><a href="#faq">Developers</a></li></ul></div>
+      <div><h4>Trust</h4><ul><li><a href="#trust">Recognition</a></li><li><a href="#trust">Test quality</a></li><li><a href="#trust">How AI is used</a></li><li><a href="#trust">Security &amp; privacy</a></li><li><a href="#trust">Accessibility</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#trust">About</a></li><li><a href="#demo">Partners</a></li><li><a href="#demo">Contact</a></li><li><a href="https://www.edstellar.com">Edstellar.com</a></li></ul></div>
+    </div>
+    <div class="f-bottom">
+      <div class="f-legal"><a href="#top">Terms</a><a href="#top">Privacy</a><a href="#top">Cookies</a><a href="#top">Refunds</a><a href="#top">Biometric data</a><a href="#top">Certificates</a><a href="#top">Grievance</a><a href="#top">Test rules</a></div>
+      <div>© 2026 Edstellar Inc. · Lewisville, Texas, USA</div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<div class="sticky-cta">
+  <a class="btn btn-primary" href="#start">Start free</a>
+  <a class="btn btn-outline" href="#demo">Book a demo</a>
+</div>
+
+<script>
+(function () {
+  // Desktop dropdowns: click to open, Escape / outside click to close
+  var items = document.querySelectorAll(".nav > ul > li");
+  function closeAll(except) {
+    items.forEach(function (li) { if (li !== except) { li.classList.remove("open"); var b = li.querySelector("button"); if (b) b.setAttribute("aria-expanded", "false"); } });
+  }
+  items.forEach(function (li) {
+    var btn = li.querySelector("button");
+    if (!btn) return;
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var open = !li.classList.contains("open");
+      closeAll(li);
+      li.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    });
+    li.addEventListener("mouseenter", function () { if (matchMedia("(hover: hover)").matches) { closeAll(li); li.classList.add("open"); btn.setAttribute("aria-expanded", "true"); } });
+    li.addEventListener("mouseleave", function () { if (matchMedia("(hover: hover)").matches) { li.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); } });
+  });
+  document.addEventListener("click", function () { closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+  document.querySelectorAll(".menu a").forEach(function (a) { a.addEventListener("click", function () { closeAll(); }); });
+
+  // Mobile menu
+  var burger = document.getElementById("burger"), mm = document.getElementById("mobileMenu");
+  burger.addEventListener("click", function () {
+    var open = mm.classList.toggle("open");
+    burger.setAttribute("aria-expanded", String(open));
+    burger.textContent = open ? "✕" : "☰";
+  });
+  mm.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { mm.classList.remove("open"); burger.textContent = "☰"; burger.setAttribute("aria-expanded", "false"); }); });
+
+  // Tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(t) {
+    tabs.forEach(function (x) {
+      var on = x === t;
+      x.setAttribute("aria-selected", String(on));
+      x.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(x.getAttribute("aria-controls"));
+      p.hidden = !on; p.classList.toggle("active", on);
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { select(t); });
+    t.addEventListener("keydown", function (e) {
+      var n = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (n) { var next = tabs[(i + n + tabs.length) % tabs.length]; select(next); next.focus(); }
+    });
+  });
+
+  // Verify demo
+  document.getElementById("verifyForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = document.getElementById("code").value.trim().toUpperCase();
+    var out = document.getElementById("verifyOut");
+    if (!v) { out.textContent = "Enter a certificate code."; return; }
+    if (v === "SPC-4821-B2") { out.innerHTML = '<span class="ok">✓ Valid certificate</span> · Sample Candidate · B2 · issued 1 Dec 2026'; }
+    else { out.textContent = "Sample page: try SPC-4821-B2. On the live site this checks the real certificate."; }
+  });
+
+  // Hero: pause control + proficiency animation
+  var hero = document.getElementById("top"), hpb = document.getElementById("heroPause");
+  var PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>', PAUSE = hpb.innerHTML;
+  hpb.addEventListener("click", function () {
+    var p = hero.classList.toggle("is-paused");
+    hpb.setAttribute("aria-pressed", String(p));
+    hpb.setAttribute("aria-label", p ? "Play animations" : "Pause animations");
+    hpb.innerHTML = p ? PLAY : PAUSE;
+  });
+  (function () {
+    var svg = document.getElementById("prof"); if (!svg) return;
+    var curve = document.getElementById("pg-curve"), len = curve.getTotalLength();
+    var dot = document.getElementById("pg-dot"), badge = document.getElementById("pg-badge");
+    var levelEl = document.getElementById("pg-level"), scoreEl = document.getElementById("pg-score");
+    var reveal = document.getElementById("pg-reveal-rect"), dyn = document.getElementById("pg-dyn");
+    var bars = svg.querySelectorAll(".pg-bar"), cols = svg.querySelectorAll("#pg-cols > g");
+    var LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"], COLX = [70, 150, 230, 310, 390, 470];
+    var GROW = 6000, HOLD = 2200, FADE = 900, CYCLE = GROW + HOLD + FADE;
+    curve.style.strokeDasharray = len;
+    cols.forEach(function (g) {
+      g.querySelector("rect").setAttribute("fill", "#f4e9d6");
+      var t = g.querySelector("text"); t.setAttribute("fill", "#f4e9d6"); t.setAttribute("font-size", "13"); t.setAttribute("font-weight", "600");
+    });
+    function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+    function clamp(v) { return Math.max(0, Math.min(1, v)); }
+    function render(p, fade) {
+      var e = ease(p), pt = curve.getPointAtLength(len * e);
+      curve.style.strokeDashoffset = len * (1 - e);
+      dot.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")");
+      badge.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")");
+      reveal.setAttribute("width", pt.x);
+      var li = 0; for (var i = 0; i < COLX.length; i++) if (pt.x >= COLX[i] - 4) li = i;
+      levelEl.textContent = LEVELS[li];
+      cols.forEach(function (g, i) {
+        var on = i <= li;
+        g.querySelector("rect").setAttribute("fill-opacity", on ? (i === li ? ".22" : ".12") : ".05");
+        g.querySelector("text").setAttribute("fill-opacity", on ? (i === li ? "1" : ".75") : ".35");
+      });
+      scoreEl.textContent = Math.round(28 + e * 50);
+      bars.forEach(function (b, i) { b.setAttribute("width", 120 * +b.dataset.max * ease(clamp(p * 1.15 - i * 0.05))); });
+      dyn.style.opacity = fade;
+    }
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { render(1, 1); return; }
+    var elapsed = 0, last = null;
+    (function tick(now) {
+      if (last !== null && !hero.classList.contains("is-paused") && !document.hidden) elapsed += now - last;
+      last = now;
+      var t = elapsed % CYCLE;
+      if (t < GROW) render(t / GROW, 1);
+      else if (t < GROW + HOLD) render(1, 1);
+      else render(1, 1 - (t - GROW - HOLD) / FADE);
+      requestAnimationFrame(tick);
+    })(performance.now());
+  })();
+
+  // Theme toggle
+  var root = document.documentElement, KEY = "spica-home-sample-theme";
+  try { var t = localStorage.getItem(KEY); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var cur = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

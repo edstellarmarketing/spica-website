@@ -1,0 +1,30 @@
+Page: content/use-cases.client-facing-readiness/use-cases.client-facing-readiness.html
+Title (57 chars): Client-Facing English Skills Assessment for Staff | Spica
+Meta  (155 chars): A client-facing English skills assessment for your staff. Test emails, calls and meetings with Professional English, then certify who is ready for clients.
+H1 x1: ['Client-facing English skills assessment for your teams']
+
+Words 1066 (main content) · prose 773 words in 78 sentences · avg 9.9 words/sentence
+Flesch Reading Ease (prose): 72.7 (fairly easy)
+
+By section:
+    67.8  plain English       63 w  (before first H2)
+    72.2  fairly easy         73 w  Why is client-ready English so hard to judge?
+    78.7  fairly easy         88 w  How does a client-facing English skills assessment work?
+    71.0  fairly easy        137 w  Which English test for client-facing roles?
+    71.0  fairly easy         92 w  What does the readiness report show?
+    75.5  fairly easy         66 w  How do clients check the certificate?
+    70.7  fairly easy         72 w  What does readiness checking look like in practice?
+    74.1  fairly easy        157 w  Questions managers ask
+    65.6  plain English       25 w  Know who is ready for client work
+
+Primary: "client-facing English skills assessment"  count 3  density 1.13%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.47%  English test for client-facing roles
+    1x   0.47%  business English certification for employees
+    1x   0.28%  English communication assessment

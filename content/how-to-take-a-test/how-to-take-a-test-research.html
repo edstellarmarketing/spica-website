@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to take a test Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · How to take a test · batch 2 · 2 December 2026</div>
+  <h1>How to take a test: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, run hands-free in one pass (the user pre-approved every stage decision on 2 December 2026). This report holds the full detail behind each answer.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Approved</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Approved</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>How to take a test: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/how-to-take-a-test</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 2 brief: build <b>/how-to-take-a-test</b>. No extra input. The page exists on the live site (six steps and a 'What you need' list); this run rewrites it as a full guide.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code>: Q2 (keyword 'how to take an online English test', P3), Q3 (A1 job seekers need 'How to take a test'; A3 BPO applicants are nervous about the format), Q5 (Resources › How to Take a Test)</li><li>Live <code>website/app/(site)/how-to-take-a-test/page.tsx</code> (6 steps, needs list), <code>/legal/test-rules</code> (before, during, proctoring, rule breaks, reviews, retakes), <code>/understanding-your-score</code> (how answers are marked), FAQ page (phone, fault on our side, retakes)</li><li><code>tests.ts</code> (times)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/how-to-take-a-test</code> (exists)</td><td>Q5</td></tr><tr><td><b>Job of the page</b></td><td>Take nerves out of the first online test: steps, device needs, test day, rules, tips, results. Cut support questions.</td><td>Q3, Q5</td></tr><tr><td><b>Main audiences</b></td><td>A1 job seekers, A3 BPO applicants, A4 students, invited candidates and employees (who are sent to /invited first)</td><td>Q3</td></tr><tr><td><b>Primary CTA</b></td><td><b>Start free</b>; secondary <b>Choose a test</b></td><td>live page</td></tr><tr><td><b>Breadcrumb</b></td><td>Home › Resources › How to take a test (Q5 puts it under Resources; the home header also lists it under For Individuals)</td><td>Q5</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What the page must do</h4><ul><li>Give the steps in order, from sign-up to certificate</li><li>List exactly what a test taker needs</li><li>Explain test day and the rules in plain words</li><li>Give tips based on how Spica marks answers</li></ul></div>
+      <div class="card"><h4>Constraints</h4><ul><li>Facts only from the test rules and the live pages; no invented device specs (no OS versions or bandwidth figures)</li><li>Do not take /security's keyword ('proctored English test online')</li><li>B1 readers, often nervous: short sentences, reassuring tone</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the page is <b>How to take a test (/how-to-take-a-test)</b>, a guide for test takers. Main action: <b>Start free</b>.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the test guide rank for?</h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Starting primary from the register: <b>how to take an online English test</b>. /invited shares this stage's searches (test-day and candidate-invite results).</p></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul><li>Five standard US web searches on 2 December 2026 (four below plus the invited-candidate search, shared with /invited)</li><li>No paid SEO tool: volume unknown; difficulty estimated from who appears; search API results, not live positions. Check in Google Keyword Planner.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit for this page</th></tr></thead><tbody><tr><td><b>how to take an online English test</b></td><td>Universities (UCAS, Reading, Sacred Heart, Wichita), free-test pages (Berlitz, British Council, Kaplan, Preply), Oxford placement instructions</td><td>Learn / do</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact; no strong commercial owner</td></tr><tr><td>online English test requirements (camera, microphone, browser)</td><td>ETS TOEFL Essentials, IELTS Online, Cambridge Linguaskill admin pages, Pearson VUE OnVUE, Proctorio</td><td>Do</td><td><span class="tag">Medium</span></td><td>Exam boards; good secondary for the 'what you need' section</td></tr><tr><td>online proctored English test: what to expect, test day rules</td><td>ETS (ProctorU, Wheebox), PSI, Aptis remote test day, Prometric</td><td>Do</td><td><span class="tag">Medium</span></td><td>Fits the test-day section; close to /security's keyword, so not used as a phrase</td></tr><tr><td>online English test tips</td><td>Oxford blog, British Council teens, UCAS, Duolingo blog, Preply blog, GCF</td><td>Learn</td><td><span class="tag">Medium</span></td><td>Blog-heavy; 'English test tips' kept as a secondary</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why the pick wins</h4><ul><li>Low competition: results are university help pages and quiz pages, not one strong owner</li><li>Exactly what the page answers, step by step</li><li>Fits AI answers: a numbered list with a HowTo schema</li></ul></div>
+      <div class="card"><h4>Risks</h4><ul><li>Long phrase (7 words): density rises fast, so it is used only in the H1 and one H2 in the body</li><li>Volume probably low; the page also serves people sent from other Spica pages</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "how to take an online English test"</b><br><b>Close variants and secondary keywords:</b> online English test requirements · English test tips · remote proctoring · system check<br>Kept the register's starting primary unchanged.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.ucas.com/international/international-students/applying-university-international-student/english-language-tests-elts/how-prepare-english-language-test-elt">UCAS: prepare for an ELT</a> · <a href="https://wur.nl/nl/show/oxford-placement-test-instructions.htm">Oxford placement instructions (WUR)</a> · <a href="https://www.berlitz.com/english-level-test">Berlitz</a></li><li><a href="https://www.ets.org/toefl/test-takers/essentials/register/equipment-environment-requirements.html">ETS TOEFL Essentials equipment</a> · <a href="https://takeielts.britishcouncil.org/take-ielts/book/ielts-online/requirements">IELTS Online requirements</a> · <a href="https://www.pearsonvue.com/us/en/peic/onvue.html">Pearson VUE OnVUE (PEIC)</a> · <a href="https://proctorio.com/setup">Proctorio setup</a></li><li><a href="https://www.psiexams.com/knowledge-hub/proctored-exam-rules/">PSI proctored exam rules</a> · <a href="https://www.britishcouncil.org/exam/english/aptis/practice-materials/remote/test-day%20">Aptis remote test day</a></li><li><a href="https://learningenglishwithoxford.oup.com/2020/03/06/stress-free-oxford-test-english">Oxford stress-free tips</a> · <a href="https://blog.duolingo.com/duolingo-english-test-readiness/">Duolingo readiness</a></li></ul></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "how to take an online English test", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches: the primary, 'online English test requirements camera microphone browser' and 'online proctored English test what to expect test day rules'. Shared with /invited.</li><li>This is an informational page, so 3–5 provider pages were the target. <b>2 read in full</b> (Pearson Versant test-taker preparation; Pearson VUE OnVUE requirements). <b>3 from search snippets</b> because the fetch failed: ETS TOEFL Essentials (header error), Aptis remote test day (timeout), TestGorilla candidate help (403).</li><li><b>Excluded:</b> university pages (UCAS, Reading, Wichita, Sacred Heart), blogs (Oxford, Duolingo, Preply, FluentU), PDFs (Examity, Prometric), forms (Jotform).</li><li>Search API results, not live positions. Check with an incognito US Google search.</li></ul></div>
+    <h3>Findings: the provider pages</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>Pricing</th><th>FAQ</th></tr></thead><tbody><tr><td><b>Pearson Versant</b> test-taker preparation</td><td>Test taker preparation</td><td>~650 · 4 + FAQ</td><td>Official guides, demo</td><td>Practice test sold</td><td>9 Qs</td></tr><tr><td><b>Pearson VUE</b> OnVUE (PEIC)</td><td>Online testing requirements</td><td>~900 · 5 tabs</td><td>None; detailed rules</td><td>n/a</td><td>None</td></tr><tr><td><b>ETS</b> TOEFL Essentials (snippet)</td><td>Equipment and environment requirements</td><td>n/a</td><td>Brand</td><td>n/a</td><td>n/a</td></tr><tr><td><b>British Council</b> Aptis remote (snippet)</td><td>On the day of your test</td><td>n/a</td><td>Brand</td><td>n/a</td><td>n/a</td></tr><tr><td><b>TestGorilla</b> candidates (snippet)</td><td>Candidate help article</td><td>n/a</td><td>None</td><td>n/a</td><td>n/a</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What most of them share</h4><ul><li>Steps in order: invitation or booking → get ready → take the test</li><li>Device and room requirements as a checklist</li><li>Prohibited conduct listed</li><li>What happens if there is a technical problem</li><li>FAQ on retakes and scores (Versant)</li></ul></div>
+      <div class="card"><h4>Keyword use</h4><ul><li>None uses 'how to take an online English test' as a heading; they use 'test day', 'requirements', 'preparation'</li><li>So the exact phrase in the H1 and one H2 is open</li></ul></div>
+    </div>
+    <h4>Gaps none of them cover well, and what Spica can show with real facts</h4>
+    <div class="card tbl"><table><thead><tr><th>Gap across competitors</th><th>What Spica has today (from the codebase)</th></tr></thead><tbody><tr><td><b>Tips tied to marking</b>: no page explains how answers are marked</td><td>Accent not scored; one small typing slip accepted; recordings play once; blank = wrong</td></tr><tr><td><b>A free rehearsal</b>: some sell practice; few offer a free device check with the same checks</td><td>Free sample with the same checks as the real test</td></tr><tr><td><b>Consent for biometrics</b>: rules pages skip it</td><td>Face and voice matching only with consent; manual identity check instead</td></tr><tr><td><b>Human review of flags</b>: rarely stated</td><td>Nothing decided automatically; a trained person reviews flagged sessions</td></tr><tr><td><b>What happens after</b>: results, reviews, retakes in one place</td><td>Score report, scoring in progress note, one review per result, retakes after 30 or 7 days</td></tr></tbody></table></div>
+    <div class="note"><b>Not copied:</b> exam-board device specs (OS versions, Mbps figures, 360° room scans). Spica's rules don't state them, so the page doesn't either.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> about <b>1,000–1,200 words</b>: 6 steps, what you need, test day, rules, tips, results, FAQ, CTA. Win on tips tied to marking, the free sample, consent and human review.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://pearson.com/languages/test-takers/versant-by-pearson/test-taker-preparation.html">Versant test-taker preparation</a> · <a href="https://www.pearsonvue.com/us/en/peic/onvue.html">Pearson VUE OnVUE</a></li><li><a href="https://www.ets.org/toefl/test-takers/essentials/register/equipment-environment-requirements.html">ETS (snippet)</a> · <a href="https://www.britishcouncil.org/exam/english/aptis/practice-materials/remote/test-day%20">Aptis remote (snippet)</a> · <a href="https://candidates.testgorilla.com/hc/en-us/articles/19092940874395">TestGorilla (snippet)</a></li></ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section, heading and paragraph?</h2></div>
+    <h3>Scope &amp; inputs</h3>
+    <div class="card"><ul><li><b>Primary:</b> how to take an online English test. <b>Secondary:</b> online English test requirements · English test tips · remote proctoring · system check.</li><li><b>Target:</b> about 1,000–1,200 words. A 7-word primary used twice in the body (H1 and one H2) gives about 1.3%; a third use would pass 1.5%.</li></ul></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead><tbody><tr><td>Title (51)</td><td>How to Take an Online English Test: 6 Steps | Spica</td><td><b>Primary</b> (start)</td></tr><tr><td>Meta (152)</td><td>How to take an online English test with Spica: what you need, the free device check, test day rules, tips, and when your results and certificate arrive.</td><td><b>Primary</b></td></tr><tr><td>URL</td><td><code>/how-to-take-a-test</code></td><td>n/a</td></tr><tr><td>Structured data</td><td>Organization · BreadcrumbList · HowTo · FAQPage</td><td>Primary as HowTo name</td></tr></tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section · purpose</th><th>Heading draft</th><th>Keywords</th><th>Where used</th></tr></thead><tbody><tr><td>1</td><td><b>Hero</b></td><td><b>H1: How to take an online English test with Spica</b></td><td><b>Primary</b></td><td>H1 · answer block (51 words) · checklist alt</td></tr><tr><td>2</td><td><b>Steps</b></td><td><b>H2: How to take an online English test in six steps</b></td><td><b>Primary</b></td><td>H2 · 6 steps (HowTo) · link to /invited</td></tr><tr><td>3</td><td><b>Needs</b></td><td>H2: What do you need for an online English test?</td><td>online English test requirements · system check</td><td>Lead · ticks · free sample card</td></tr><tr><td>4</td><td><b>Test day</b></td><td>H2: What happens on test day?</td><td>(none)</td><td>3 steps · callout</td></tr><tr><td>5</td><td><b>Rules</b></td><td>H2: What are the rules for a Spica test?</td><td>remote proctoring</td><td>Do-not list · proctoring card · links</td></tr><tr><td>6</td><td><b>Tips</b></td><td>H2: English test tips for your best result</td><td>English test tips</td><td>6 tips from the marking rules</td></tr><tr><td>7</td><td><b>Results</b></td><td>H2: When do I get my results?</td><td>(none)</td><td>Ticks · link to score guide and certificate</td></tr><tr><td>8</td><td><b>FAQ</b></td><td>H2: Questions people ask</td><td>system check (Q1)</td><td>6 questions</td></tr><tr><td>9</td><td><b>CTA</b></td><td>H2: Ready when you are</td><td>(none)</td><td>Start free · Choose a test</td></tr></tbody></table></div>
+    <div class="grid2">
+      <div class="card"><h4>Keyword budget (body)</h4><table style="min-width:0"><thead><tr><th>Keyword</th><th>Uses</th><th>Sections</th></tr></thead><tbody><tr><td><b>how to take an online English test</b></td><td>2 + title + meta</td><td>1 · 2</td></tr><tr><td>online English test requirements</td><td>1</td><td>3</td></tr><tr><td>English test tips</td><td>1</td><td>6 (H2)</td></tr><tr><td>remote proctoring</td><td>1</td><td>5</td></tr><tr><td>system check</td><td>2</td><td>3 · 8</td></tr></tbody></table></div>
+      <div class="card"><h4>FAQ questions (6, phrased like searches)</h4><ol style="margin:0;padding-left:20px"><li>Can I take a Spica test on my phone?</li><li>Do I need an account?</li><li>How long does a test take?</li><li>Can I pause a real test?</li><li>What if something goes wrong during the test?</li><li>When can I take a test again?</li></ol></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>9 sections</b>; primary in title, meta, H1, first 100 words and one H2 only, to keep density under 1.5%.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul><li>Facts from the live page (6 steps, needs), <code>/legal/test-rules</code> (identity checks, consent, screen sharing, timers, recordings play once, blank = wrong, prohibited conduct, proctoring, rule breaks, retakes), <code>/understanding-your-score</code> (marking rules, scoring in progress) and the FAQ (fault on our side, phone).</li><li>Full copy: <code>content/how-to-take-a-test/content.md</code> · raw check output: <code>content/how-to-take-a-test/check-results.txt</code></li></ul></div>
+    <h3>Findings: check results (final file)</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>80.5</b> easy · lowest section 72.3 (What are the rules for a Spica test?)</td></tr><tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>8.9</b> · 0 sentences over 25 words</td></tr><tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.31 %</b> (2 uses of "how to take an online English test")</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr><tr><td>Secondary keywords</td><td>1–3 uses each</td><td>online English test requirements 1 · English test tips 1 · remote proctoring 1 · system check 2</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>51 / 152</b></td></tr><tr><td>Word count (main)</td><td>900–1,200</td><td><b>1,072</b></td></tr></tbody></table></div>
+    <div class="card tbl"><table><thead><tr><th>Section</th><th>Flesch</th><th>Words</th></tr></thead><tbody><tr><td>(before first H2)</td><td>80.4</td><td>51</td></tr><tr><td>How to take an online English test in six steps</td><td>85.4</td><td>162</td></tr><tr><td>What do you need for an online English test?</td><td>73.4</td><td>87</td></tr><tr><td>What happens on test day?</td><td>85.0</td><td>102</td></tr><tr><td>What are the rules for a Spica test?</td><td>72.3</td><td>98</td></tr><tr><td>English test tips for your best result</td><td>77.4</td><td>117</td></tr><tr><td>When do I get my results?</td><td>87.0</td><td>95</td></tr><tr><td>Questions people ask</td><td>77.0</td><td>143</td></tr><tr><td>Ready when you are</td><td>87.9</td><td>22</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes made after the first run</h4><ul><li>'free sample' was tracked as a secondary but reads naturally 4 times; swapped for 'system check' (2 uses)</li><li>No sentence over 25 words; lowest section 72.3</li></ul></div>
+      <div class="card"><h4>AEO / GEO: all done</h4><ul><li>Answer block of 51 words under the H1</li><li>Question headings with direct answers</li><li>Citable facts: test times, one review per result, retakes after 30 / 7 days, recordings play once, blank = wrong</li><li>Numbered steps, checklists and a do-not list</li><li>Entity clarity: Spica by Edstellar test rules; links to test rules and security</li><li>Outbound link not needed here (no claims that need an outside source); CEFR link is on the score and certificate pages</li><li>FAQ (6) with FAQPage JSON-LD; HowTo with tools and 6 steps</li><li>Visible 'Last updated: 2 December 2026'</li><li>Internal links: free test, tests, invited, test rules, security, score guide, certificate</li></ul></div>
+    </div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready for the build:</b> 1,072 words, Flesch 80.5, primary keyword 1.31% in every required place. All facts come from the codebase.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul><li><b>File:</b> <code>content/how-to-take-a-test/how-to-take-a-test.html</code>, standalone. Shell copied from <code>content/home/home.html</code>: tokens, utility bar, header with mega menu, mobile menu, footer, sticky phone CTA and theme switch. Sign in links go to <code>https://spica.edstellar.com/app/login</code>. No draft banner.</li><li><b>Sections:</b> dark hero with a 'Before you start' checklist card, 6 steps, needs + free sample card, test-day steps with a callout, rules (do-not list + proctoring), tips, results, FAQ, CTA band</li><li><b>Head:</b> JSON-LD for Organization, BreadcrumbList, FAQPage and HowTo (with tools)</li><li><b>Breadcrumbs:</b> Home › Resources › How to take a test</li></ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease (prose)</td><td><b>80.5</b> · lowest section 72.3</td></tr><tr><td>Average sentence</td><td>8.9 words · 0 over 25</td></tr><tr><td>Primary keyword</td><td><b>1.31 %</b> (2 uses) · title, meta, H1, first 100 words, H2 all OK</td></tr><tr><td>Title / meta</td><td>51 / 152 characters</td></tr><tr><td>HTML and JSON-LD</td><td>4 JSON-LD blocks; HTML parses and every block is valid JSON (Python check)</td></tr><tr><td>Browser</td><td>Checked with Playwright on a local server (port 8802): desktop 1440 and phone 390, no horizontal scroll, one H1, all JSON-LD blocks parse in the browser; console shows only a missing favicon on the test server.</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>Confirm with the product team whether phones or tablets are blocked for real tests; the page only says 'use a laptop or desktop'</li><li>List supported browsers by name if the app has a fixed list (the live page says only 'up-to-date browser')</li><li>The breadcrumb parent /resources is a planned hub (batch 9); until it exists, the crumb link will 404</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b> The pipeline for this page is complete.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

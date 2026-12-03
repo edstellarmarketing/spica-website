@@ -1,0 +1,31 @@
+Page: content/individuals/individuals.html
+Title (54 chars): Test My English Level, Improve It and Prove It | Spica
+Meta  (155 chars): Test my English level for free with Spica: a CEFR level for speaking, listening, reading and writing, a study plan, practice and a certificate to prove it.
+H1 x1: ['Test my English level, improve it and prove it']
+
+Words 1142 (main content) · prose 881 words in 92 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 82.4 (easy)
+
+By section:
+    70.7  fairly easy         57 w  (before first H2)
+    84.8  easy                94 w  How do I test my English level with Spica?
+    78.1  fairly easy        113 w  What do I get for free?
+    86.3  easy                78 w  Which Spica test fits my goal?
+    85.3  easy               124 w  How do I pay for more practice or a certificate?
+    88.5  easy               119 w  How can I prove my English level to employers?
+    70.0  fairly easy         83 w  Is a Spica test fair to me?
+    85.4  easy               195 w  Questions people ask
+    69.1  plain English       18 w  Find your level today
+
+Primary: "test my English level"  count 2  density 0.7%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.35%  prove my English level
+    1x   0.44%  English test for job seekers
+    1x   0.35%  English certificate for CV
+    1x   0.35%  English level test online

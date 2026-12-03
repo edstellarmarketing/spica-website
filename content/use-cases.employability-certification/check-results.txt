@@ -1,0 +1,30 @@
+Page: content/use-cases.employability-certification/use-cases.employability-certification.html
+Title (54 chars): Employability English Certificate for Students | Spica
+Meta  (152 chars): Give graduates an employability English certificate. Prepare classes to a CEFR target, certify with a proctored test, and let employers check it online.
+H1 x1: ['An employability English certificate for every graduate']
+
+Words 879 (main content) · prose 605 words in 61 sentences · avg 9.9 words/sentence
+Flesch Reading Ease (prose): 72.7 (fairly easy)
+
+By section:
+    59.9  fairly difficult    62 w  (before first H2)
+    63.5  plain English       65 w  Why do students need proof of their English?
+    83.6  easy                72 w  How does an employability English certificate work in Spica?
+    70.8  fairly easy         78 w  Which test should students take?
+    80.0  easy                68 w  What does the placement office see?
+    71.7  fairly easy         61 w  What can employers check?
+    68.3  plain English       48 w  What does employability certification look like in practice?
+    75.9  fairly easy        128 w  Questions colleges ask
+    73.8  fairly easy         23 w  Give your graduates proof of their English
+
+Primary: "employability English certificate"  count 3  density 1.02%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.46%  English certificate for students
+    1x   0.23%  graduate employability
+    1x   0.34%  English exit test

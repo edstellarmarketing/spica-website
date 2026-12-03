@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Page Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Home · started 1 December 2026</div>
+  <h1>Home page: research &amp; content pipeline</h1>
+  <p class="lead">Six stages, answered one at a time on the pipeline page and approved before the next one starts. This report holds the full detail behind each answer.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <!-- ===== STAGE 1 ===== -->
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Home: spica.edstellar.com <code style="background:rgba(255,255,255,.15);color:inherit">/</code></h2></div>
+
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Your input: <b>"Home (/)"</b>, with no extra notes. This stage confirms what the home page is for, who it must serve, and what it must lead to. The keyword and content come in the stages after this.</p></div>
+
+    <h3>Sources</h3>
+    <div class="card"><ul>
+      <li><code>research.html</code>: Q2 (keywords, plus the 1 Dec update to the platform keyword), Q3 (audiences and markets), Q4–Q5 (hierarchy, navigation, home section order), Q6 (business models), Q7–Q8 (colors and fonts)</li>
+      <li><code>spica-home-sample.html</code>: the current home draft (dark animated hero, 10 sections)</li>
+      <li><code>website/lib/solutions.ts</code>, <code>tests.ts</code>, <code>prices.ts</code>, <code>site.ts</code>: Spica facts</li>
+      <li>Live site code <code>website/app/(site)/page.tsx</code>: current title "Spica by Edstellar | Measure, build and certify English" (no keyword)</li>
+    </ul></div>
+
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead>
+      <tbody>
+        <tr><td><b>URL</b></td><td><code>https://spica.edstellar.com/</code> (US English at the root; other languages at <code>/es/</code>, <code>/fr/</code>…)</td><td>Q2, Q5</td></tr>
+        <tr><td><b>Job of the page</b></td><td>1) Say in five seconds what Spica is: an AI English assessment platform that measures, improves and certifies English. 2) Send each visitor through the right front door. 3) Build trust for a new brand. 4) Rank for the platform keyword.</td><td>Q3, Q4</td></tr>
+        <tr><td><b>Main audiences (Tier 1)</b></td><td>Companies / L&amp;D heads (B1), recruiters &amp; staffing (B2), BPOs &amp; contact centers (B3), job seekers (A1), BPO applicants (A3)</td><td>Q3</td></tr>
+        <tr><td><b>Also served</b></td><td>Professionals (A2), training providers (B4), universities (B5), gatekeepers (IT, legal, procurement), certificate verifiers, partners</td><td>Q3</td></tr>
+        <tr><td><b>Market &amp; language</b></td><td>USA &amp; Global first: US spelling, USD, written for B1-level readers and busy HR buyers</td><td>Q3 (updated)</td></tr>
+        <tr><td><b>Primary CTAs</b></td><td><b>Start free</b> (individuals) · <b>Book a demo</b> (organizations)</td><td>Q4, Q5</td></tr>
+        <tr><td><b>Secondary CTAs</b></td><td>Start a 30-day pilot (10 licenses) · Verify a certificate · See sample reports</td><td>Q6, prices.ts</td></tr>
+        <tr><td><b>Must link to</b></td><td>/free-english-test, /tests and the 6 test pages, /individuals, /organizations and its 5 pages, /use-cases, /levels, /pricing, /why-spica, /recognition, /certificate-check</td><td>Q5</td></tr>
+        <tr><td><b>Section plan (draft)</b></td><td>Hero → proof bar → the tests → how it works → who it's for (Hire · Train · Teach · Prove) → certificate &amp; verify → why Spica → pricing teaser → FAQ → final CTA</td><td>Q4, home sample</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Already decided (carried forward)</h4><ul>
+        <li>H1 direction "The AI English assessment platform", with the tagline as subtext. Stage 2 confirms the keyword.</li>
+        <li>Two front doors in the hero (individuals / organizations)</li>
+        <li>Sage &amp; Clay colors, Outfit + Inter, dark animated hero</li>
+      </ul></div>
+      <div class="card"><h4>Constraints</h4><ul>
+        <li>Prices are hidden on the live site (<code>SHOW_PRICES = false</code>). Pricing lines must work either way.</li>
+        <li>No real client logos or testimonials approved yet, so placeholders only</li>
+        <li>No visa or immigration claims; no invented statistics</li>
+        <li>One H1, so the slogan stays a subtext</li>
+      </ul></div>
+    </div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> the page is the <b>Home page (/)</b>. Its job is to explain Spica in five seconds, send individuals to <b>Start free</b> and organizations to <b>Book a demo</b>, build trust, and link into every main section. It speaks first to US &amp; global HR, hiring and L&amp;D buyers, and to job seekers.</div>
+    <div class="note"><b>Open questions for you (they don't block stage 2):</b> 1) Show prices on the home page ("from $3 / $15")? 2) Can we use real Edstellar client logos? 3) Keep "Build it" in the tagline, or change it to "Improve it"?</div>
+  </section>
+
+  <!-- ===== STAGE 2 ===== -->
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should the home page rank for?</h2></div>
+
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Your input: none. You asked earlier for a <b>platform</b> keyword that is <b>not highly competitive</b>, because big exam brands already dominate the test keywords. The home page serves every audience, so the keyword must describe the whole product, not one test or one buyer.</p></div>
+
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul>
+      <li>Five US web searches on 1 December 2026, one per candidate (below), plus the earlier Q2 searches in <code>research.html</code></li>
+      <li>Who appears in the results was judged by type: exam boards (Pearson, Cambridge, ETS, Duolingo, British Council, EF), mid-size vendors, blogs and research</li>
+      <li>No paid SEO tool was available, so <b>search volume is unknown</b> and difficulty is estimated from who appears. Results come from a search API, not live Google positions.</li>
+    </ul></div>
+
+    <h3>Findings</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit for Spica home</th></tr></thead>
+      <tbody>
+        <tr><td><b>AI English assessment platform</b></td><td>Mostly research papers and blogs (Pearson blog, Bridge blog, university studies); few vendor pages: SmallTalk2Me (via SHRM vendor directory), Promova, EnglishScore blog, Tracktest listing</td><td>Mixed: buying + learning</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Exact: AI scoring + full platform</td></tr>
+        <tr><td>English proficiency assessment platform</td><td>EF Corporate, British Council corporate, Cambridge Linguaskill, iMocha, HackerEarth, Toggl, SmallTalk2Me, Voxy, FlashAcademy</td><td>Buying (B2B)</td><td><span class="tag">Medium</span></td><td>Strong, but EF and the British Council compete directly</td></tr>
+        <tr><td>Online English testing platform</td><td>Tracktest, Cambridge Linguaskill, Berlitz, EF SET, Burlington VTest, Bridge blogs</td><td>Buying (schools-leaning)</td><td><span class="tag">Medium</span></td><td>Good, leans to schools</td></tr>
+        <tr><td>English language assessment platform for organizations</td><td>EF, British Council, Tracktest, Bridge, Pearson Versant</td><td>Buying (B2B)</td><td><span class="tag warn">Medium–hard</span></td><td>Too narrow for home (organizations only)</td></tr>
+        <tr><td>AI English test</td><td>Pearson (PTE), Cambridge, Duolingo, UCL research, apps (Promova, Talkpal)</td><td>Mostly learning / test takers</td><td><span class="tag warn">Hard</span></td><td>Weak: consumer intent, big brands</td></tr>
+        <tr><td>English assessment platform <small>(Q2, earlier search)</small></td><td>Pearson, British Council, WIDA (US schools K-12), Tracktest, SmallTalk2Me</td><td>Mixed, K-12 noise</td><td><span class="tag">Medium</span></td><td>OK, but school-test noise</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Why "AI English assessment platform" wins</h4><ul>
+        <li><b>Few real competitors:</b> most results are articles and research, and only small vendors have landing pages. A focused home page can rank.</li>
+        <li><b>Describes Spica exactly:</b> AI-scored tests, plus training and certification, in one platform.</li>
+        <li><b>Matches decisions already made:</b> the Q2 update and the current H1 in the home sample.</li>
+        <li><b>Different from other pages' keywords</b> (tests, free test, companies, recruiters), so no two pages compete.</li>
+      </ul></div>
+      <div class="card"><h4>Risks</h4><ul>
+        <li><b>Volume is probably low</b> and the results are part research. Fine for a brand-new home page, but most traffic will come from test and use-case pages.</li>
+        <li><b>Mixed intent:</b> some searchers want to read about AI in testing. The home page should answer "what is it" clearly, which also suits AI answer engines.</li>
+        <li>Confirm volume in <b>Google Keyword Planner</b> (US) before final copy.</li>
+      </ul></div>
+    </div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "AI English assessment platform"</b><br>
+    <b>Close variants and secondary keywords</b> (to place in stage 4): English proficiency assessment platform · online English testing platform · online English proficiency test · English test with certificate · CEFR English test · English assessment for companies</div>
+    <div class="note"><b>Not used as primary:</b> "AI English test" (exam brands and learning intent) and "English language assessment platform for organizations" (too narrow for home). "English assessment for companies" stays secondary here, because the Companies page owns "English assessment for employees".</div>
+
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://vendordirectory.shrm.org/company/938111/products/249585/ai-english-oral-assessment-platform">SHRM vendor directory: AI English oral assessment platform</a></li>
+      <li><a href="https://promova.com/test-your-english-level">Promova: AI-powered English level assessment</a> · <a href="https://www.englishscore.com/resources/blog/introducing-new-ai-powered-assessments-from-englishscore/">EnglishScore blog</a> · <a href="https://pearson.com/languages/community/blogs/2023/05/the-role-of-ai-in-english-assessment.html">Pearson blog</a></li>
+      <li><a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate assessments</a> · <a href="https://corporate.britishcouncil.org/testing-assessment">British Council corporate testing</a> · <a href="https://www.imocha.io/products/englishpro-business-english-assessment">iMocha EnglishPro</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a> · <a href="https://smalltalk2.me/assessment">SmallTalk2Me</a></li>
+      <li><a href="https://tracktest.eu/english-for-companies/">Tracktest</a> · <a href="https://cambridgeenglish.org/in/exams-and-tests/Linguaskill">Cambridge Linguaskill</a> · <a href="https://www.berlitz.com/es-us/testing/english">Berlitz testing</a> · <a href="https://burlingtonenglish.com/about">Burlington VTest</a></li>
+      <li><a href="https://www.britishcouncil.org/exam/english/assessment-business">British Council: English assessment for business</a> · <a href="https://www.ef.com/wwes/corporate/language-testing/">EF language testing</a></li>
+      <li><a href="https://pearson.com/languages/why-pearson/pioneering-ai.html">Pearson: Pioneering AI</a> · <a href="https://www.cambridgeenglish.org/news/view/can-ai-measure-our-english-speaking-skills/">Cambridge: can AI measure speaking</a></li>
+    </ul></div>
+  </section>
+
+  <!-- ===== STAGE 3 ===== -->
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "AI English assessment platform", and how are their pages built?</h2></div>
+
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul>
+      <li>Searches on 1 December 2026: the primary keyword, plus "AI English assessment platform for hiring and training CEFR" (extended) and "AI-powered English proficiency assessment platform speaking writing certificate". The stage 2 searches were reused.</li>
+      <li><b>Kept:</b> only service-provider pages, meaning a company selling the service on its product or landing page. <b>10 pages</b> were read in full.</li>
+      <li><b>Excluded:</b> listicles (Testlify "9 picks", Talketet "13 tools" blog); directories (SHRM vendor directory, SourceForge, Slashdot, Product Hunt); blogs (Pearson, Bridge, EnglishScore); research papers (De Gruyter, Inderscience, Southampton, arXiv); a government course page (Swayam); a dev.to article; help-center articles (Voxy, WeCP).</li>
+      <li>Results come from a web search API, not live Google positions, so this report says "appears in results", not "ranks #N". Check with an incognito Google search set to the US. JSON-LD wasn't visible in the fetched pages.</li>
+    </ul></div>
+
+    <h3>Findings: the 10 provider pages</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Provider</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>Pricing</th><th>FAQ</th></tr></thead>
+      <tbody>
+        <tr><td><b>SmallTalk2Me</b> <span class="tag" style="background:var(--clay);color:var(--on-clay)">Closest</span><br><small>/business</small></td><td>Corporate English Learning &amp; Assessment. Bias-free. AI-powered<br><small>Title: "AI English Assessment &amp; Training Platform for Businesses"</small></td><td>~1,600 · 12</td><td>Accelerator logos, many % claims, named testimonials</td><td>Yes: $10/test (hiring), from $89/license/year (training)</td><td>11 Qs</td></tr>
+        <tr><td><b>Talketet</b></td><td>AI language tests for recruitment</td><td>~1,400 · 7</td><td>Client logos, GDPR + AI Act, peer-reviewed papers</td><td>No</td><td>8 Qs</td></tr>
+        <tr><td><b>Evalingo</b></td><td>AI language assessment in 7 minutes</td><td>~1,800 · 10</td><td>None (sample report marked "illustrative")</td><td>Yes: $29–$375/mo, from $0.60/test, 10 free</td><td>4 Qs</td></tr>
+        <tr><td><b>FlashLevel</b> (Lingueo)</td><td>The only test that measures the ability to actually work in a foreign language</td><td>~1,300 · 15</td><td>Client logos, stats, anonymous testimonials</td><td>No</td><td>None</td></tr>
+        <tr><td><b>EZclass</b></td><td>Stop Guessing English Levels. Place Candidates with AI.</td><td>~600 · 6</td><td>None; states the certificate is not an official credential</td><td>Linked page</td><td>None</td></tr>
+        <tr><td><b>Hyring</b></td><td>English Proficiency Test for Recruiters</td><td>~2,100 · 15</td><td>Review ratings, ISO 27001 / SOC 2 claims, CEFR-by-role table, vs IELTS/TOEFL/PTE and vs Versant/Duolingo tables</td><td>Yes: $0–$239/mo</td><td>15 Qs</td></tr>
+        <tr><td><b>iMocha</b> AI-EnglishPro</td><td>AI-Powered English Communication Skills Evaluation</td><td>~1,500 · 9</td><td>Enterprise logos, SOC 2 / ISO / GDPR, analyst awards, "Reliability &amp; Validity"</td><td>No</td><td>None</td></tr>
+        <tr><td><b>EF</b> Corporate Learning</td><td>Language assessments for organizations at scale</td><td>~700 · 5</td><td>Scale numbers, anonymous case</td><td>No</td><td>None</td></tr>
+        <tr><td><b>HackerEarth</b></td><td>English Proficiency Test: Hire Confident Communicators…</td><td>~1,600 · 13</td><td>Big-tech logos, % claims, G2 badges</td><td>No</td><td>6 Qs</td></tr>
+        <tr><td><b>Cambridge</b> Linguaskill</td><td>The fast and online certificated English exam</td><td>~350 · 1</td><td>Brand only (ALTE, BSI logos)</td><td>No</td><td>None</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>What most of them share</h4><ul>
+        <li>Hero with one clear CTA: <b>Book a demo</b> (most), or <b>Start free</b> (Evalingo, Hyring)</li>
+        <li><b>How it works</b> in 3–4 steps (8 of 10)</li>
+        <li><b>CEFR</b> mentioned on all 10; a CEFR explainer on 3</li>
+        <li>What's measured (skills), use cases and industries, integrations (ATS / API)</li>
+        <li>Trust: logos, testimonials, security and compliance</li>
+        <li><b>FAQ</b> (5 of 10), closing CTA band</li>
+        <li><b>Length:</b> median ~1,300–1,500 words, with 8–14 H2s</li>
+      </ul></div>
+      <div class="card"><h4>Keyword use</h4><ul>
+        <li>"AI English assessment" appears only in <b>SmallTalk2Me's</b> title and navigation</li>
+        <li><b>No page uses "English assessment platform"</b> word for word. That's an opening for Spica's exact phrase in the H1.</li>
+        <li>"English proficiency assessment" appears on 2 pages (SmallTalk2Me, Hyring)</li>
+        <li>So the exact primary keyword is <b>barely contested on provider pages</b></li>
+      </ul></div>
+    </div>
+
+    <h4>Gaps none of them cover well, and what Spica can show with real facts</h4>
+    <div class="card tbl"><table>
+      <thead><tr><th>Gap across competitors</th><th>What Spica has today (from the codebase)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Verifiable certificates</b>: most give a PDF; few let a third party check it</td><td>Certificate with a check code, public verify page, LinkedIn sharing, 12-month validity (extend or lifetime)</td></tr>
+        <tr><td><b>Fairness and human review</b>: addressed only in marketing or FAQ text</td><td>"Ask for a person to review your score"; integrity decisions made by people, not AI</td></tr>
+        <tr><td><b>Measure → improve → certify in one place</b>: most only test (SmallTalk2Me and FlashLevel come closest)</td><td>Placement, study plans and practice, mock tests, proctored final assessment, certificate</td></tr>
+        <tr><td><b>One platform for hiring, training and education</b>: most pick one</td><td>Companies, recruiters, universities, training providers, individuals; 6 tests</td></tr>
+        <tr><td><b>Candidate experience and consent</b>: rarely explained</td><td>Biometric-data policy with consent; "Invited to a Spica test?" page (planned); accessibility page</td></tr>
+        <tr><td><b>Transparent method</b>: no page gives method details</td><td>Test quality and "How AI is used" pages; one 10–90 scale with CEFR levels per skill</td></tr>
+        <tr><td><b>Transparent pricing</b>: only 3 of 10 show it</td><td>Price list exists (hidden today); 30-day pilot with 10 licenses</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="note"><b>Pricing signal (for the business-model decision, not the copy):</b> AI start-ups price hiring tests low. Evalingo is from $0.60 per test, and SmallTalk2Me charges $10 per test and $89 per license per year. Spica's credits ($3–$5 per test) sit in the middle. Its license price ($15–$25 per learner per month) is well above SmallTalk2Me's yearly license. Lead with the full platform (training + proctoring + verifiable certificate), not with price.</div>
+    <div class="note"><b>What Spica must not copy:</b> percentage claims ("95% accuracy", "320% ROI"), review badges, and ISO / SOC 2 badges. Spica has none of these confirmed, so none can appear until they're real.</div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction for the home page:</b> about <b>1,300–1,600 words</b>, 9–11 sections, keeping what every competitor has (clear hero CTA, how it works, what's measured, use cases, trust, FAQ, final CTA). It wins on the gaps with real facts: <b>verifiable certificates, human review, measure → improve → certify, one platform for hiring, training and education, a clear candidate experience, and an open method</b>. Use the exact phrase "AI English assessment platform", which no competitor owns in an H1.</div>
+
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem">
+      <li><a href="https://smalltalk2.me/business">SmallTalk2Me for Business</a> · <a href="https://www.talketet.com/">Talketet</a> · <a href="https://evalingo.ai/">Evalingo</a> · <a href="https://flashlevel.ai/en">FlashLevel</a> · <a href="https://placement.ezclass.io/en/companies">EZclass</a></li>
+      <li><a href="https://hyring.com/english-proficiency-test">Hyring</a> · <a href="https://www.imocha.io/products/englishpro-business-english-assessment">iMocha AI-EnglishPro</a> · <a href="https://corporatelearning.ef.com/en/solutions/assessments/">EF Corporate Learning</a> · <a href="https://www.hackerearth.com/tests/english-proficiency-test">HackerEarth</a> · <a href="https://cambridgeenglish.org/in/exams-and-tests/Linguaskill">Cambridge Linguaskill</a></li>
+      <li>Excluded for type: <a href="https://testlify.com/talent-assessment-tools-for-testing-language-skills/">Testlify listicle</a> · <a href="https://talketet.com/blog/best-english-tests-for-recruitment">Talketet blog listicle</a> · <a href="https://vendordirectory.shrm.org/company/938111/products/249585/ai-english-oral-assessment-platform">SHRM directory</a></li>
+    </ul></div>
+  </section>
+
+  <!-- ===== STAGE 4 ===== -->
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section, heading and paragraph?</h2></div>
+
+    <h3>Scope &amp; inputs</h3>
+    <div class="card"><ul>
+      <li>Stage 3 was approved in chat on 1 December 2026. Your input for stage 4: none.</li>
+      <li><b>Primary:</b> AI English assessment platform. <b>Secondary:</b> English proficiency assessment platform · online English testing platform · online English proficiency test · English test with certificate · CEFR English test · English assessment for companies.</li>
+      <li><b>Supporting terms</b> (natural use, no target count): CEFR levels A1–C2, speaking listening reading writing, proctored, verify a certificate, English training, hiring.</li>
+      <li><b>Other pages' keywords</b> appear here only as <b>link text</b>, never in headings: pre-employment English test, BPO English test, English placement test, free English level test, English assessment for employees.</li>
+      <li><b>Target length:</b> 1,300–1,600 words (stage 3). The primary keyword at 0.5–1.5% means about <b>3–6 uses</b> in the body, plus title and meta.</li>
+    </ul></div>
+
+    <h3>Head of page</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead>
+      <tbody>
+        <tr><td>Title (60)</td><td>AI English Assessment Platform for Hiring &amp; Training | Spica</td><td><b>Primary</b> (start)</td></tr>
+        <tr><td>Meta description (≤155)</td><td>Spica is an AI English assessment platform to test speaking, listening, reading and writing, with CEFR levels (A1–C2) and certificates employers can verify.</td><td><b>Primary</b> · CEFR · certificate</td></tr>
+        <tr><td>URL</td><td><code>/</code> (home); canonical <code>https://spica.edstellar.com/</code></td><td>n/a</td></tr>
+        <tr><td>Structured data</td><td>Organization (Spica by Edstellar, parent Edstellar Inc.) · WebSite · Service ("AI English assessment platform") · FAQPage</td><td><b>Primary</b> as Service name</td></tr>
+        <tr><td>OG / social</td><td>Same title and meta; image = hero animation still</td><td>Primary</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Section map</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>#</th><th>Section · purpose</th><th>Heading draft</th><th>Keywords</th><th>Where used</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><b>Hero</b>: say what Spica is; two front doors</td><td>Eyebrow: For hiring · training · education<br><b>H1: The AI English assessment platform</b><br>Subtext: Measure English. Build it. Certify it.</td><td><b>Primary</b> · online English proficiency test</td><td>H1 · <b>answer block</b> (first 100 words, 40–60 words) · animation alt text · "online English proficiency test" in the last line ("Individuals can start with a free…")</td></tr>
+        <tr><td>2</td><td><b>Proof bar</b>: trust for a new brand</td><td>(no heading) "From Edstellar, working with organizations in 100+ countries"</td><td>CEFR (fact)</td><td>Fact tiles: 4 skills · A1–C2 · 10–90 scale · 6 tests · 17 languages · logo placeholders</td></tr>
+        <tr><td>3</td><td><b>Definition</b> (AEO): a quotable answer</td><td><b>H2: What is an AI English assessment platform?</b></td><td><b>Primary</b> · English proficiency assessment platform</td><td><b>Primary in H2</b> · 1–2 sentence direct answer, then a 3-point list (measure, improve, certify) · secondary once in the paragraph</td></tr>
+        <tr><td>4</td><td><b>The tests</b>: route to 6 test pages</td><td>H2: Six English tests on one CEFR scale</td><td>CEFR English test · English test with certificate</td><td>Intro paragraph (CEFR English test) · free test card · card text "…ends in an English test with certificate" (once) · links to each test page</td></tr>
+        <tr><td>5</td><td><b>How it works</b>: 3 steps</td><td>H2: How does Spica work?</td><td>online English testing platform</td><td>Intro sentence ("Spica is an online English testing platform…") · steps Measure → Build/Improve → Certify (HowTo-style list)</td></tr>
+        <tr><td>6</td><td><b>Who it's for</b>: tabs Hire · Train · Teach · Prove</td><td>H2: Who uses Spica?<br>H3 per tab</td><td>English assessment for companies</td><td>"Train" tab H3 or first sentence · link text only: <i>pre-employment English test</i>, <i>BPO English test</i>, <i>English placement test</i>, <i>English assessment for employees</i></td></tr>
+        <tr><td>7</td><td><b>Certificate &amp; verify</b> (gap: verifiability)</td><td>H2: An English test with a certificate anyone can check</td><td>English test with certificate</td><td>H2 (2nd use; max 3) · facts: check code, 12 months, LinkedIn · verify box</td></tr>
+        <tr><td>8</td><td><b>Fairness &amp; method</b> (gap: human review, open method)</td><td>H2: Is AI English scoring fair?</td><td>AI English assessment (partial) · CEFR</td><td>Direct answer first · human review · integrity decided by people · biometric consent · <b>outbound link to Council of Europe CEFR</b> · links to How AI is used, Test quality, Security</td></tr>
+        <tr><td>9</td><td><b>Test-taker experience</b> (gap)</td><td>H3 inside section 8 or FAQ: What does a test taker need?</td><td>(none)</td><td>Device, microphone, camera, link to "Invited to a Spica test?"</td></tr>
+        <tr><td>10</td><td><b>Pricing teaser</b></td><td>H2: How much does Spica cost?</td><td>(none)</td><td>Free start · pilot (10 licenses, 30 days) · quote; price figures only if prices are switched on</td></tr>
+        <tr><td>11</td><td><b>FAQ</b> (AEO, FAQPage)</td><td>H2: Questions people ask</td><td><b>Primary</b> (Q1) · online English proficiency test · CEFR English test</td><td>Q1 "What is Spica?" answer uses primary · 7 questions in total (list below)</td></tr>
+        <tr><td>12</td><td><b>Final CTA</b></td><td>H2: Measure, improve and certify English with Spica</td><td>(none, brand)</td><td>Start free · Book a demo</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="grid2">
+      <div class="card"><h4>Keyword budget (body)</h4><table style="min-width:0">
+        <thead><tr><th>Keyword</th><th>Uses</th><th>Sections</th></tr></thead>
+        <tbody>
+          <tr><td><b>AI English assessment platform</b></td><td>4–5</td><td>1 (H1, answer, alt) · 3 (H2) · 11 (FAQ)</td></tr>
+          <tr><td>English proficiency assessment platform</td><td>1</td><td>3</td></tr>
+          <tr><td>online English testing platform</td><td>1</td><td>5</td></tr>
+          <tr><td>online English proficiency test</td><td>2</td><td>1 · 11</td></tr>
+          <tr><td>English test with certificate</td><td>2</td><td>4 · 7 (H2)</td></tr>
+          <tr><td>CEFR English test</td><td>2</td><td>4 · 11</td></tr>
+          <tr><td>English assessment for companies</td><td>1</td><td>6</td></tr>
+        </tbody>
+      </table></div>
+      <div class="card"><h4>FAQ questions (7, phrased like searches)</h4><ol style="margin:0;padding-left:20px">
+        <li>What is Spica? <i>(primary in answer)</i></li>
+        <li>Is there a free online English proficiency test?</li>
+        <li>Which skills and CEFR levels does Spica test?</li>
+        <li>How do employers check a Spica certificate?</li>
+        <li>Can a person review my AI score?</li>
+        <li>What do I need to take a test? <i>(device, microphone, camera)</i></li>
+        <li>Can Spica be used for a visa? <i>(No, it's for work, training and study)</i></li>
+      </ol></div>
+    </div>
+
+    <div class="note"><b>Open question carried from stage 1:</b> the tagline. The map keeps "Measure English. Build it. Certify it." Section 5 uses the clearer step name <b>Improve</b> in the steps. Say if you want the tagline changed to "Improve it" as well.</div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>12 sections</b>, with the primary keyword in the <b>title, meta, H1, answer block, one H2 ("What is an AI English assessment platform?"), alt text and FAQ</b>. Each secondary keyword has one home section and 1–2 uses. Other pages' keywords appear only as link text. The sections fill the stage 3 gaps: a verifiable certificate (7), fairness and human review (8) and the test-taker experience (9).</div>
+  </section>
+
+  <!-- ===== STAGE 5 ===== -->
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The home page copy, checked for readability, keywords, AEO and GEO</h2></div>
+
+    <h3>Scope &amp; sources</h3>
+    <div class="card"><ul>
+      <li>Written from the approved stage 4 map. Your input: none. The tagline stays "Build it" (open question), and the steps use "Improve".</li>
+      <li>Facts confirmed in the codebase before writing: test times (<code>tests.ts</code>); invites, programs, intakes and pilot (<code>solutions.ts</code>, <code>prices.ts</code>); device needs (<code>how-to-take-a-test</code>); score review and proctoring flags (<code>faq</code>, <code>how-ai-is-used</code>); certificate validity and QR code (<code>legal/certificates</code>); separate consent with a manual alternative (<code>legal/biometric-data</code>).</li>
+      <li>Full copy: <code>content/home/content.md</code> · draft used for checks: <code>content/home/draft.html</code> · raw results: <code>content/home/check-results.txt</code></li>
+    </ul></div>
+
+    <h3>Findings: check results</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch Reading Ease (prose)</td><td>≥ 60; no section &lt; 50</td><td><b>74.0</b> fairly easy · lowest section 63.7 (hero)</td></tr>
+        <tr><td>Average sentence length</td><td>≤ 18 words</td><td><b>9.1</b> · no sentence over 25 words</td></tr>
+        <tr><td>Primary keyword density</td><td>0.5–1.5 %</td><td><b>1.19 %</b> (4 uses)</td></tr>
+        <tr><td>Primary placement</td><td>title, meta, H1, first 100 words, one H2</td><td><b>All OK</b></td></tr>
+        <tr><td>Secondary keywords</td><td>1–3 uses each</td><td>All 1–2 uses (see content.md)</td></tr>
+        <tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>60 / 154</b></td></tr>
+        <tr><td>Word count</td><td>1,300–1,600</td><td><b>1,343</b></td></tr>
+      </tbody>
+    </table></div>
+    <div class="card tbl"><table>
+      <thead><tr><th>Section</th><th>Flesch</th><th>Words</th></tr></thead>
+      <tbody>
+        <tr><td>Hero (answer block)</td><td>63.7</td><td>127</td></tr>
+        <tr><td>What is an AI English assessment platform?</td><td>71.5</td><td>100</td></tr>
+        <tr><td>Six English tests on one CEFR scale</td><td>78.1</td><td>113</td></tr>
+        <tr><td>How does Spica work?</td><td>81.4</td><td>72</td></tr>
+        <tr><td>Who uses Spica?</td><td>71.2</td><td>120</td></tr>
+        <tr><td>An English test with a certificate anyone can check</td><td>82.5</td><td>68</td></tr>
+        <tr><td>Is AI English scoring fair?</td><td>74.3</td><td>115</td></tr>
+        <tr><td>How much does Spica cost?</td><td>78.0</td><td>106</td></tr>
+        <tr><td>Questions people ask</td><td>71.5</td><td>192</td></tr>
+        <tr><td>Final CTA</td><td>85.9</td><td>19</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Analysis</h3>
+    <div class="grid2">
+      <div class="card"><h4>Fixes made after the first run</h4><ul>
+        <li>Meta description cut from 156 to 154 characters</li>
+        <li>Primary keyword density was 1.49% (at the limit); one use removed for natural reading, now 1.19%</li>
+        <li>"English test with certificate" is used in its natural form "with <b>a</b> certificate"; search engines treat both as the same query</li>
+      </ul></div>
+      <div class="card"><h4>AEO / GEO: all done</h4><ul>
+        <li>44-word answer block under the H1</li>
+        <li>Question H2s with the direct answer first</li>
+        <li>Citable facts, one per sentence; lists and a table</li>
+        <li>What Spica is and isn't (not a visa test)</li>
+        <li>Council of Europe CEFR link; FAQPage, Organization, WebSite and Service schema (stage 6)</li>
+        <li>"Last updated" date; internal links to every main section</li>
+      </ul></div>
+    </div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>Content ready for the build:</b> 11 sections and 1,343 words. Flesch 74 (fairly easy), primary keyword 1.19% in every required place. All facts come from the codebase.</div>
+    <div class="note"><b>Still open:</b> client logos (permission), showing prices (<code>SHOW_PRICES</code>), and the tagline wording.</div>
+  </section>
+
+  <!-- ===== STAGE 6 ===== -->
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built home page</h2></div>
+
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/home/home.html</code>, standalone. Shell from <code>spica-home-sample.html</code>: tokens, utility bar, header with mega menu, mobile menu, dark animated hero, footer, sticky phone CTA and theme switch. Components from <code>spica-components.html</code>.</li>
+      <li><b>Content:</b> the approved stage 5 copy, all 11 sections, one H1</li>
+      <li><b>Head:</b> title, meta description, canonical, Open Graph and Twitter tags, and JSON-LD for Organization (with the Edstellar Inc. address), WebSite, Service ("AI English assessment platform") and FAQPage (7 questions)</li>
+      <li><b>Links:</b> header, menus and footer point to the real site URLs from the hierarchy (e.g. <code>/organizations/recruiters</code>, <code>/use-cases/pre-employment-screening</code>, <code>/legal/privacy</code>). Sign in goes to the app.</li>
+      <li><b>Breadcrumbs:</b> none on the home page; it is the top level</li>
+    </ul></div>
+
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table>
+      <thead><tr><th>Check</th><th>Result</th></tr></thead>
+      <tbody>
+        <tr><td>Flesch Reading Ease (prose)</td><td><b>73.4</b> fairly easy · lowest section 60.0 (hero)</td></tr>
+        <tr><td>Average sentence</td><td>9.3 words · none over 25</td></tr>
+        <tr><td>Primary keyword</td><td><b>1.09 %</b> (4 uses) · title, meta, H1, first 100 words, H2 all OK</td></tr>
+        <tr><td>Secondary keywords</td><td>All 1–2 uses</td></tr>
+        <tr><td>Title / meta</td><td>60 / 154 characters</td></tr>
+        <tr><td>Structured data</td><td>4 JSON-LD blocks; all parse in the browser</td></tr>
+        <tr><td>Browser, desktop 1440</td><td>One H1; tabs switch; animation runs; no horizontal scroll</td></tr>
+        <tr><td>Browser, phone 390</td><td>No horizontal scroll; animation hidden; sticky Start free / Book a demo bar</td></tr>
+        <tr><td>Console</td><td>Only a missing favicon on the local test server</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note">Fix made during the check: the 7 test cards left one card alone on the last row. The free test card now spans two columns, so the grid fills evenly at every width (2 columns → 4 rows, 4 columns → 2 rows).</div>
+
+    <h3>Before it goes live</h3>
+    <div class="note"><ul>
+      <li>Replace the 6 <b>[Client logo]</b> placeholders (written permission needed)</li>
+      <li>Decide on <b>prices</b>: keep the price lines (needs <code>SHOW_PRICES</code> on) or remove the figures</li>
+      <li>Tagline: keep "Build it" or change it to "Improve it"</li>
+      <li>Remove the "Draft for review" banner, and add a favicon and a social share image (1200×630)</li>
+      <li>Port to the Next.js site (<code>website/app/(site)/page.tsx</code>), keeping the same copy, headings and JSON-LD</li>
+    </ul></div>
+
+    <h3>Decision</h3>
+    <div class="note good"><b>Home page built and verified.</b> The pipeline for Home is complete once you approve this stage.</div>
+  </section>
+</div>
+</body>
+</html>

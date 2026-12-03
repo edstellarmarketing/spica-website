@@ -1,0 +1,480 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Spica Page Pipeline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single working column — page picker on top, six stage cards in order, each with your input and Claude's answer. */
+:root {
+  --bg: #f3ebd8; --surface: #ffffff; --raised: #fbf7ef; --ink: #2e2419; --muted: #6b5f4f;
+  --clay: #a95f43; --clay-deep: #8f4d34; --on-clay: #fdfbf6;
+  --moss: #4a6d3f; --moss-soft: #e3ead9; --warn: #8a5a12; --warn-soft: #f3e3c3; --err: #b4523f; --err-soft: #f6e1dc;
+  --rule: rgba(46,36,25,.10); --rule-strong: rgba(46,36,25,.18);
+  --f-display: "Outfit", system-ui, sans-serif; --f-body: "Inter", system-ui, sans-serif; --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #18140d; --surface: #241e15; --raised: #1e1810; --ink: #f4e9d6; --muted: #b8a98f;
+    --clay: #c97c5c; --clay-deep: #e0a07f; --on-clay: #18140d;
+    --moss: #7fcb6b; --moss-soft: #22301c; --warn: #ffcb66; --warn-soft: #3a2e14; --err: #e07a62; --err-soft: #3a1f18;
+    --rule: rgba(244,233,214,.10); --rule-strong: rgba(244,233,214,.2); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #18140d; --surface: #241e15; --raised: #1e1810; --ink: #f4e9d6; --muted: #b8a98f;
+  --clay: #c97c5c; --clay-deep: #e0a07f; --on-clay: #18140d;
+  --moss: #7fcb6b; --moss-soft: #22301c; --warn: #ffcb66; --warn-soft: #3a2e14; --err: #e07a62; --err-soft: #3a1f18;
+  --rule: rgba(244,233,214,.10); --rule-strong: rgba(244,233,214,.2); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 80px; }
+h1, h2, h3 { font-family: var(--f-display); letter-spacing: -0.02em; line-height: 1.15; margin: 0; text-wrap: balance; }
+button, input, textarea, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--clay-deep); outline-offset: 2px; border-radius: 6px; }
+
+/* Top */
+.top { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-end; justify-content: space-between; margin-bottom: 20px; }
+.brand { font: 600 .78rem var(--f-display); letter-spacing: .1em; text-transform: uppercase; color: var(--clay-deep); margin-bottom: 6px; }
+.top h1 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); }
+.top p { margin: 6px 0 0; color: var(--muted); max-width: 60ch; }
+.picker { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.picker label { font: 600 .8rem var(--f-display); color: var(--muted); }
+select, input[type=text], textarea {
+  background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 10px; padding: 9px 12px;
+}
+select { min-width: 300px; max-width: 100%; }
+@media (max-width: 560px) { .picker { width: 100%; } select { min-width: 0; flex: 1; } }
+.page-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; margin: -4px 0 16px; font-size: .88rem; color: var(--muted); }
+.page-meta b { font: 600 1.05rem var(--f-display); color: var(--ink); }
+.page-meta code { font: 500 .82rem var(--f-mono); background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 1px 8px; }
+textarea { width: 100%; min-height: 88px; resize: vertical; line-height: 1.5; }
+input[type=text] { width: 100%; }
+select:focus, input:focus, textarea:focus { outline: none; border-color: var(--clay); box-shadow: 0 0 0 3px color-mix(in srgb, var(--clay) 22%, transparent); }
+
+.btn { display: inline-flex; align-items: center; gap: 8px; border: 1.5px solid transparent; border-radius: 10px; padding: 9px 16px; font: 600 .9rem var(--f-display); cursor: pointer; white-space: nowrap; }
+.btn-primary { background: var(--clay); color: var(--on-clay); }
+.btn-primary:hover { background: var(--clay-deep); }
+.btn-outline { border-color: var(--rule-strong); background: var(--surface); }
+.btn-outline:hover { border-color: var(--clay); }
+.btn-good { background: var(--moss); color: var(--surface); }
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+/* Notice */
+.notice { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; background: var(--warn-soft); border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; font-size: .92rem; }
+.notice b { font-family: var(--f-display); }
+.cmd { font: 500 .88rem var(--f-mono); background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 8px; padding: 4px 10px; user-select: all; }
+.notice .btn { padding: 5px 12px; font-size: .82rem; }
+.status-line { font-size: .86rem; color: var(--muted); margin: 0 0 14px; min-height: 1.4em; }
+
+/* New page form */
+.newpage { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 18px; margin-bottom: 18px; display: grid; gap: 12px; }
+.newpage .row { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .newpage .row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); } }
+.field { display: grid; gap: 6px; min-width: 0; }
+.field > span { font: 600 .84rem var(--f-display); }
+.field small { color: var(--muted); font-size: .8rem; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+/* Progress */
+.progress { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin: 4px 0 20px; }
+.progress a { text-decoration: none; color: var(--muted); font: 500 .72rem var(--f-display); text-align: center; }
+.progress i { display: block; height: 6px; border-radius: 6px; background: var(--rule-strong); margin-bottom: 6px; }
+.progress a[data-s="approved"] i { background: var(--moss); }
+.progress a[data-s="answered"] i { background: var(--clay); }
+.progress a[data-s="requested"] i, .progress a[data-s="working"] i, .progress a[data-s="changes"] i { background: var(--warn); }
+.progress a.cur { color: var(--ink); }
+
+/* Stage cards */
+.stages { display: grid; gap: 14px; }
+.stage { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; scroll-margin-top: 16px; }
+.stage.locked { opacity: .62; }
+.s-head { display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; }
+.num { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font: 700 .95rem var(--f-display); background: var(--raised); border: 1px solid var(--rule-strong); }
+.stage[data-s="approved"] .num { background: var(--moss); color: var(--surface); border-color: transparent; }
+.s-title { flex: 1; min-width: 0; }
+.s-title h2 { font-size: 1.08rem; }
+.s-title p { margin: 3px 0 0; color: var(--muted); font-size: .9rem; }
+.pill { flex: none; font: 600 .74rem var(--f-display); border-radius: 100px; padding: 3px 10px; white-space: nowrap; background: var(--raised); color: var(--muted); border: 1px solid var(--rule); }
+.pill[data-s="requested"], .pill[data-s="changes"] { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+.pill[data-s="working"] { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+.pill[data-s="answered"] { background: var(--clay); color: var(--on-clay); border-color: transparent; }
+.pill[data-s="approved"] { background: var(--moss-soft); color: var(--moss); border-color: transparent; }
+.s-body { padding: 0 18px 18px 66px; display: grid; gap: 14px; }
+@media (max-width: 560px) { .s-body { padding-left: 18px; } }
+.lock-note { font-size: .86rem; color: var(--muted); }
+
+.answer { background: var(--raised); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; min-width: 0; }
+.answer .lbl { font: 600 .72rem var(--f-display); letter-spacing: .08em; text-transform: uppercase; color: var(--clay-deep); }
+.answer .text { white-space: pre-wrap; }
+.answer ul { margin: 0; padding-left: 18px; }
+.answer li { margin-bottom: 3px; }
+.tbl { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: .86rem; }
+th { text-align: left; font: 600 .74rem var(--f-display); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); background: var(--raised); padding: 8px 10px; border-bottom: 1px solid var(--rule-strong); white-space: nowrap; }
+td { padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+.files { display: flex; flex-wrap: wrap; gap: 6px; }
+.files code { font: 500 .8rem var(--f-mono); background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 2px 8px; overflow-wrap: anywhere; }
+.when { font-size: .78rem; color: var(--muted); }
+.feedback { display: grid; gap: 8px; }
+
+.empty { background: var(--surface); border: 1px dashed var(--rule-strong); border-radius: 16px; padding: 28px; text-align: center; color: var(--muted); }
+.empty h2 { color: var(--ink); font-size: 1.2rem; margin-bottom: 6px; }
+.offline { background: var(--err-soft); color: var(--err); border-radius: 12px; padding: 12px 16px; margin-bottom: 16px; font-size: .9rem; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="brand">Spica by Edstellar · Content</div>
+      <h1>Page content pipeline</h1>
+      <p>Answer each stage, then send it to Claude. Claude researches, writes and builds the page, and posts its answer here for you to approve.</p>
+    </div>
+    <div class="picker">
+      <label for="pageSelect">Page</label>
+      <select id="pageSelect" aria-label="Choose a page"><option value="">Loading pages…</option></select>
+      <button class="btn btn-outline" id="newBtn" type="button">+ Custom page</button>
+    </div>
+  </header>
+
+  <div class="offline" id="offline" hidden></div>
+
+  <div class="notice" id="notice" hidden>
+    <span><b id="noticeCount">1 stage</b> waiting for Claude. In Claude Code, say:</span>
+    <span class="cmd" id="cmd">Run the content pipeline</span>
+    <button class="btn btn-outline" id="copyCmd" type="button">Copy</button>
+  </div>
+
+  <form class="newpage" id="newForm" hidden>
+    <h2 style="font-size:1.1rem">Custom page · a page that isn't in the list</h2>
+    <div class="row">
+      <label class="field"><span>Page name</span><input type="text" id="newName" placeholder="e.g. English test for nurses" required maxlength="80"><small>Pages from the site plan are already in the dropdown.</small></label>
+      <label class="field"><span>Notes for Claude (optional)</span><textarea id="newNotes" placeholder="Audience, the offer, facts that must appear, pages to link to…"></textarea></label>
+    </div>
+    <div class="actions">
+      <button class="btn btn-primary" type="submit">Create page and send stage 1</button>
+      <button class="btn btn-outline" type="button" id="cancelNew">Cancel</button>
+      <span class="status-line" id="newStatus" role="status"></span>
+    </div>
+  </form>
+
+  <p class="status-line" id="saveStatus" role="status" aria-live="polite"></p>
+
+  <div id="pageArea">
+    <div class="empty" id="emptyState">
+      <h2>No pages in the pipeline yet</h2>
+      <p>Start with stage 1: name the page you want to write. Claude takes it from there, one stage at a time.</p>
+      <button class="btn btn-primary" type="button" id="emptyNew">Name the first page</button>
+    </div>
+    <div class="page-meta" id="pageMeta" hidden></div>
+    <nav class="progress" id="progress" hidden aria-label="Stages"></nav>
+    <div class="stages" id="stages"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var STAGES = [
+    { key: "s1", title: "Page", q: "Which page do you want to write content for?", hint: "Page name, plus anything Claude should know: audience, offer, facts that must appear.", inputLabel: "Page and notes" },
+    { key: "s2", title: "Primary keyword", q: "Which one primary keyword should this page rank for?", hint: "Optional: keywords you have in mind, or ones to avoid.", inputLabel: "Your input (optional)" },
+    { key: "s3", title: "Top-ranking providers", q: "Who are the top-ranking service providers on the first page?", hint: "Optional: competitors to include or leave out. Blogs, articles, documents and news sites are excluded.", inputLabel: "Your input (optional)" },
+    { key: "s4", title: "Section keyword map", q: "Which keywords go in which section, heading and paragraph?", hint: "Optional: sections you must have, or sections to skip.", inputLabel: "Your input (optional)" },
+    { key: "s5", title: "Final content", q: "Write the final content: Flesch score, keyword density, AEO and GEO checked.", hint: "Optional: tone, length, offers or facts that must appear.", inputLabel: "Your input (optional)" },
+    { key: "s6", title: "HTML page", q: "Build the HTML page from the approved content.", hint: "Optional: layout or component requests.", inputLabel: "Your input (optional)" }
+  ];
+  var STATUS_TEXT = { empty: "Not started", requested: "Waiting for Claude", working: "Claude is working", answered: "Ready for review", changes: "Changes requested", approved: "Approved" };
+
+  /* Site pages from the Spica hierarchy (research Q5). id = URL path with "/" → "." ("home" for "/"). */
+  var SITE = [
+    ["Home", [["Home", "/"]]],
+    ["Tests", [["Tests (hub)", "/tests"], ["Free English Level Test", "/free-english-test"], ["English 4 Skills Essentials", "/tests/english-4-skills-essentials"], ["Professional English", "/tests/professional-english"], ["Speaking & Listening", "/tests/speaking-and-listening"], ["English Writing", "/tests/writing"], ["English Placement", "/tests/english-placement"], ["Level Tests A1–C2", "/tests/level-tests"], ["Practice & Prep", "/tests/prep"]]],
+    ["For Individuals", [["For Individuals", "/individuals"], ["Get Certified", "/certificate"]]],
+    ["For Organizations", [["For Organizations (hub)", "/organizations"], ["Companies", "/organizations/companies"], ["Recruiters & Staffing", "/organizations/recruiters"], ["BPO & Contact Centers", "/organizations/bpo-contact-centers"], ["Training Providers", "/organizations/training-providers"], ["Universities & Colleges", "/organizations/universities"], ["Book a Demo / Pilot", "/demo"]]],
+    ["Use cases", [["Use cases (hub)", "/use-cases"], ["Pre-employment screening", "/use-cases/pre-employment-screening"], ["High-volume hiring", "/use-cases/high-volume-hiring"], ["Campus & graduate hiring", "/use-cases/campus-hiring"], ["Training needs analysis", "/use-cases/training-needs-analysis"], ["English training programs", "/use-cases/english-training-programs"], ["Client-facing readiness", "/use-cases/client-facing-readiness"], ["Admissions screening", "/use-cases/admissions-screening"], ["Measuring training impact", "/use-cases/measure-training-impact"], ["Employability certification", "/use-cases/employability-certification"]]],
+    ["English Levels", [["English Levels (hub)", "/levels"], ["A1 level", "/levels/a1"], ["A2 level", "/levels/a2"], ["B1 level", "/levels/b1"], ["B2 level", "/levels/b2"], ["C1 level", "/levels/c1"], ["C2 level", "/levels/c2"], ["CEFR vs IELTS / TOEFL / Duolingo", "/levels/score-comparison"]]],
+    ["Pricing", [["Pricing", "/pricing"]]],
+    ["Why Spica", [["Why Spica (hub)", "/why-spica"], ["Recognition & validity", "/recognition"], ["Research & test quality", "/test-quality"], ["How AI is used", "/how-ai-is-used"], ["Security & privacy", "/security"], ["Customer stories", "/customers"], ["About Spica & Edstellar", "/about"]]],
+    ["Resources", [["Resources (hub)", "/resources"], ["Blog", "/blog"], ["Help Center", "/help"], ["FAQ", "/faq"], ["How to take a test", "/how-to-take-a-test"], ["Understanding your score", "/understanding-your-score"], ["Invited to a Spica test?", "/invited"], ["Sample reports & certificate", "/samples"], ["Compare (hub)", "/compare"], ["Spica vs Versant", "/compare/spica-vs-versant"], ["Duolingo English Test alternative", "/compare/duolingo-english-test-alternative"], ["Pipplet alternative", "/compare/pipplet-alternative"], ["English tests compared", "/compare/english-tests"], ["Developers (API)", "/developers"]]],
+    ["Company & utility", [["Partners", "/partners"], ["Contact", "/contact"], ["Verify a certificate", "/certificate-check"]]]
+  ];
+  var SITE_MAP = {}, SITE_ORDER = [];
+  SITE.forEach(function (g) { g[1].forEach(function (p) { var id = p[1] === "/" ? "home" : p[1].slice(1).replace(/\//g, "."); SITE_MAP[id] = { name: p[0], url: p[1], section: g[0] }; SITE_ORDER.push(id); }); });
+  function info(id) { var d = pages[id], s = SITE_MAP[id]; if (!d && !s) return null; return { name: (d && d.name) || s.name, url: (d && d.url) || (s && s.url) || "", section: (d && d.section) || (s && s.section) || "Custom" }; }
+  function progressLabel(id) {
+    var d = pages[id]; if (!d) return "";
+    var done = 0, wait = false, review = false;
+    STAGES.forEach(function (s) { var x = stageOf(d, s.key).status; if (x === "approved") done++; if (x === "requested" || x === "changes" || x === "working") wait = true; if (x === "answered") review = true; });
+    if (done === 6) return " · done";
+    return " · " + done + "/6 approved" + (review ? " · review" : wait ? " · with Claude" : "");
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var db = null, pages = {}, order = [], current = null, built = null, dirty = {}, writing = Promise.resolve();
+  try { current = localStorage.getItem("spica-pipeline-page"); } catch (e) {}
+
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function now() { return new Date().toISOString(); }
+  function fmt(iso) { try { return new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }); } catch (e) { return ""; } }
+  function slugify(s) { return (s || "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) || "page"; }
+  function stageOf(p, key) { return (p && p.stages && p.stages[key]) || { status: "empty" }; }
+  function say(msg) { $("saveStatus").textContent = msg; }
+
+  /* One write at a time, in order */
+  function queue(fn) { writing = writing.then(fn).catch(function (e) { say(errText(e)); }); return writing; }
+  function errText(e) {
+    var c = e && e.code;
+    if (c === "invalid_argument") return "You can view this pipeline but not change it. Ask the owner for edit access.";
+    if (c === "quota_exceeded") return "The pipeline is full. Delete an old page before adding a new one.";
+    if (c === "resource_exhausted") return "Too many changes at once. Wait a moment and try again.";
+    return "Couldn't save. Check your connection and try again.";
+  }
+
+  /* ---------- Build stage cards for the selected page (once per page) ---------- */
+  function buildCards() {
+    var box = $("stages"), prog = $("progress");
+    box.textContent = ""; prog.textContent = ""; dirty = {};
+    var meta = $("pageMeta"); meta.textContent = "";
+    var inf = current && info(current);
+    if (!inf) { built = null; meta.hidden = true; return; }
+    built = current;
+    meta.hidden = false;
+    meta.appendChild(el("b", null, inf.name));
+    if (inf.url) meta.appendChild(el("code", null, inf.url));
+    meta.appendChild(el("span", null, inf.section));
+    STAGES.forEach(function (s, i) {
+      var a = el("a"); a.href = "#" + s.key; a.dataset.key = s.key;
+      a.appendChild(el("i")); a.appendChild(document.createTextNode((i + 1) + " · " + s.title));
+      prog.appendChild(a);
+
+      var card = el("section", "stage"); card.id = s.key; card.dataset.key = s.key;
+      var head = el("div", "s-head");
+      head.appendChild(el("div", "num", String(i + 1)));
+      var t = el("div", "s-title"); t.appendChild(el("h2", null, s.title)); t.appendChild(el("p", null, s.q));
+      head.appendChild(t);
+      var pill = el("span", "pill"); pill.dataset.role = "pill"; head.appendChild(pill);
+      card.appendChild(head);
+
+      var body = el("div", "s-body");
+      var lock = el("p", "lock-note", "Approve stage " + i + " first to unlock this stage."); lock.dataset.role = "lock"; body.appendChild(lock);
+
+      var f = el("label", "field");
+      f.appendChild(el("span", null, s.inputLabel));
+      var ta = el("textarea"); ta.id = "in-" + s.key; ta.placeholder = s.hint; ta.dataset.role = "input";
+      ta.addEventListener("input", function () { dirty[s.key] = true; });
+      f.appendChild(ta); body.appendChild(f);
+
+      var acts = el("div", "actions"); acts.dataset.role = "send-row";
+      var send = el("button", "btn btn-primary", "Send to Claude"); send.type = "button"; send.dataset.role = "send";
+      send.addEventListener("click", function () { sendStage(s.key); });
+      acts.appendChild(send); body.appendChild(acts);
+
+      var ans = el("div", "answer"); ans.dataset.role = "answer"; ans.hidden = true; body.appendChild(ans);
+
+      var fb = el("div", "feedback"); fb.dataset.role = "review"; fb.hidden = true;
+      var fbl = el("label", "field"); fbl.appendChild(el("span", null, "What should Claude change? (only for “Ask for changes”)"));
+      var fta = el("textarea"); fta.id = "fb-" + s.key; fta.placeholder = "e.g. Pick a keyword with hiring intent; drop the second competitor."; fta.style.minHeight = "64px";
+      fbl.appendChild(fta); fb.appendChild(fbl);
+      var ra = el("div", "actions");
+      var ok = el("button", "btn btn-good", "Approve"); ok.type = "button"; ok.addEventListener("click", function () { approve(s.key); });
+      var ch = el("button", "btn btn-outline", "Ask for changes"); ch.type = "button"; ch.addEventListener("click", function () { askChanges(s.key); });
+      ra.appendChild(ok); ra.appendChild(ch); fb.appendChild(ra); body.appendChild(fb);
+
+      card.appendChild(body); box.appendChild(card);
+    });
+  }
+
+  function renderAnswer(box, st) {
+    box.textContent = "";
+    var has = st.answer || (st.points && st.points.length) || (st.table && st.table.rows && st.table.rows.length) || (st.files && st.files.length);
+    if (!has) { box.hidden = true; return; }
+    box.hidden = false;
+    box.appendChild(el("div", "lbl", "Claude's answer"));
+    if (st.answer) box.appendChild(el("div", "text", String(st.answer)));
+    if (st.points && st.points.length) { var ul = el("ul"); st.points.forEach(function (p) { ul.appendChild(el("li", null, String(p))); }); box.appendChild(ul); }
+    if (st.table && st.table.rows && st.table.rows.length) {
+      var w = el("div", "tbl"), tb = el("table"), thead = el("thead"), tr = el("tr");
+      (st.table.cols || []).forEach(function (c) { tr.appendChild(el("th", null, String(c))); });
+      thead.appendChild(tr); tb.appendChild(thead);
+      var tbody = el("tbody");
+      st.table.rows.forEach(function (r) { var row = el("tr"); (r || []).forEach(function (c) { row.appendChild(el("td", null, String(c))); }); tbody.appendChild(row); });
+      tb.appendChild(tbody); w.appendChild(tb); box.appendChild(w);
+    }
+    if (st.files && st.files.length) { var fl = el("div", "files"); st.files.forEach(function (f) { fl.appendChild(el("code", null, String(f))); }); box.appendChild(fl); }
+    if (st.answeredAt) box.appendChild(el("div", "when", "Answered " + fmt(st.answeredAt)));
+  }
+
+  function refresh() {
+    var sel = $("pageSelect");
+    sel.textContent = "";
+    // Pages already in the pipeline first, then every site page by menu section, then custom pages.
+    var started = order.filter(function (id) { return SITE_MAP[id]; });
+    if (started.length) {
+      var og0 = document.createElement("optgroup"); og0.label = "In progress";
+      started.forEach(function (id) { og0.appendChild(new Option(info(id).name + progressLabel(id), id)); });
+      sel.appendChild(og0);
+    }
+    SITE.forEach(function (g) {
+      var og = document.createElement("optgroup"); og.label = g[0];
+      g[1].forEach(function (p) {
+        var id = p[1] === "/" ? "home" : p[1].slice(1).replace(/\//g, ".");
+        if (pages[id]) return;              // listed under "In progress"
+        og.appendChild(new Option(p[0] + "  " + p[1], id));
+      });
+      if (og.children.length) sel.appendChild(og);
+    });
+    var custom = order.filter(function (id) { return !SITE_MAP[id]; });
+    if (custom.length) {
+      var ogc = document.createElement("optgroup"); ogc.label = "Custom pages";
+      custom.forEach(function (id) { ogc.appendChild(new Option(info(id).name + progressLabel(id), id)); });
+      sel.appendChild(ogc);
+    }
+    if (current && !info(current)) current = null;
+    if (!current) current = started[0] || custom[0] || "home";
+    sel.value = current;
+    $("emptyState").hidden = true;
+    $("progress").hidden = !current;
+
+    // waiting notice, across all pages
+    var waiting = 0;
+    order.forEach(function (id) { STAGES.forEach(function (s) { var x = stageOf(pages[id], s.key).status; if (x === "requested" || x === "changes") waiting++; }); });
+    $("notice").hidden = waiting === 0;
+    $("noticeCount").textContent = waiting + (waiting === 1 ? " stage" : " stages");
+
+    if (built !== current) buildCards();
+    if (!current) return;
+    var p = pages[current];
+    STAGES.forEach(function (s, i) {
+      var st = stageOf(p, s.key), card = $(s.key); if (!card) return;
+      var prevOk = i === 0 || stageOf(p, STAGES[i - 1].key).status === "approved";
+      var status = st.status || "empty";
+      card.dataset.s = status;
+      card.classList.toggle("locked", !prevOk && status === "empty");
+      var pill = card.querySelector('[data-role="pill"]'); pill.dataset.s = status; pill.textContent = STATUS_TEXT[status] || status;
+      card.querySelector('[data-role="lock"]').hidden = prevOk || status !== "empty";
+      var ta = card.querySelector('[data-role="input"]');
+      if (!dirty[s.key] && document.activeElement !== ta) {
+        var inf = info(current);
+        ta.value = st.input || (s.key === "s1" && !p && inf ? inf.name + (inf.url ? " (" + inf.url + ")" : "") + "\n\nNotes: " : "");
+      }
+      var busy = status === "requested" || status === "working";
+      ta.disabled = !prevOk || busy || status === "approved";
+      var send = card.querySelector('[data-role="send"]');
+      send.disabled = !prevOk || busy || status === "approved";
+      send.textContent = status === "answered" || status === "changes" ? "Send again" : busy ? STATUS_TEXT[status] + "…" : "Send to Claude";
+      card.querySelector('[data-role="send-row"]').hidden = status === "approved";
+      renderAnswer(card.querySelector('[data-role="answer"]'), st);
+      card.querySelector('[data-role="review"]').hidden = status !== "answered";
+      var link = $("progress").querySelector('[data-key="' + s.key + '"]'); if (link) link.dataset.s = status;
+    });
+  }
+
+  /* ---------- Writes ---------- */
+  function patchStage(key, fields) {
+    var id = current; if (!db || !id) { say("The pipeline isn't connected, so this can't be saved."); return Promise.resolve(); }
+    var stages = {}; stages[key] = fields;
+    if (!pages[id]) {
+      // First send for a site page: create its document.
+      var inf = info(id) || { name: id, url: "", section: "Custom" };
+      var doc = { name: inf.name, slug: id, url: inf.url, section: inf.section, createdAt: now(), updatedAt: now(), stages: stages };
+      return queue(function () { return db.doc("pages/" + id).set(doc); });
+    }
+    return queue(function () { return db.doc("pages/" + id).update({ stages: stages, updatedAt: now() }); });
+  }
+  function sendStage(key) {
+    var ta = $("in-" + key), txt = (ta.value || "").trim();
+    if (key === "s1" && !txt) { say("Add the page name and any notes first."); ta.focus(); return; }
+    if (key === "s1") txt = txt.replace(/\n\nNotes:\s*$/, "");
+    dirty[key] = false;
+    say("Sending to Claude…");
+    patchStage(key, { input: txt, status: "requested", requestedAt: now() }).then(function () { say("Sent. Now tell Claude in Claude Code: “Run the content pipeline”."); });
+  }
+  function approve(key) {
+    say("Saving approval…");
+    patchStage(key, { status: "approved", approvedAt: now() }).then(function () {
+      var i = STAGES.findIndex(function (s) { return s.key === key; });
+      say(i < 5 ? "Approved. Stage " + (i + 2) + " is unlocked." : "Approved. The page is done.");
+      if (i < 5) { var nx = $(STAGES[i + 1].key); if (nx) nx.scrollIntoView({ behavior: "smooth", block: "start" }); }
+    });
+  }
+  function askChanges(key) {
+    var fb = $("fb-" + key), txt = (fb.value || "").trim();
+    if (!txt) { say("Write what Claude should change, then press “Ask for changes”."); fb.focus(); return; }
+    say("Sending your changes…");
+    patchStage(key, { status: "changes", feedback: txt, requestedAt: now() }).then(function () { fb.value = ""; say("Sent. Tell Claude in Claude Code: “Run the content pipeline”."); });
+  }
+
+  function createPage(e) {
+    e.preventDefault();
+    var name = ($("newName").value || "").trim(); if (!name) return;
+    if (!db) { $("newStatus").textContent = "The pipeline isn't connected, so the page can't be saved."; return; }
+    var base = slugify(name), id = base, n = 2;
+    while (pages[id] || SITE_MAP[id]) id = base + "-" + (n++);
+    var notes = ($("newNotes").value || "").trim();
+    var doc = { name: name, slug: id, url: "", section: "Custom", createdAt: now(), updatedAt: now(), stages: { s1: { input: name + (notes ? "\n\n" + notes : ""), status: "requested", requestedAt: now() } } };
+    $("newStatus").textContent = "Creating…";
+    queue(function () { return db.doc("pages/" + id).set(doc); }).then(function () {
+      current = id; try { localStorage.setItem("spica-pipeline-page", id); } catch (er) {}
+      $("newForm").hidden = true; $("newName").value = ""; $("newNotes").value = ""; $("newStatus").textContent = "";
+      say("Page created and stage 1 sent. Tell Claude in Claude Code: “Run the content pipeline”.");
+      pages[id] = doc; if (order.indexOf(id) < 0) order.unshift(id); refresh();
+    });
+  }
+
+  /* ---------- UI wiring ---------- */
+  function openNew() { $("newForm").hidden = false; $("newName").focus(); }
+  $("newBtn").addEventListener("click", openNew);
+  $("emptyNew").addEventListener("click", openNew);
+  $("cancelNew").addEventListener("click", function () { $("newForm").hidden = true; });
+  $("newForm").addEventListener("submit", createPage);
+  $("pageSelect").addEventListener("change", function () {
+    current = this.value || null; try { localStorage.setItem("spica-pipeline-page", current || ""); } catch (e) {}
+    refresh();
+  });
+  $("copyCmd").addEventListener("click", function () {
+    var b = this, t = $("cmd").textContent;
+    try {
+      navigator.clipboard.writeText(t).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); },
+        function () { selectCmd(); });
+    } catch (e) { selectCmd(); }
+  });
+  function selectCmd() { var r = document.createRange(); r.selectNodeContents($("cmd")); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+
+  /* ---------- Connect ---------- */
+  refresh();
+  var timer = setTimeout(function () {
+    var o = $("offline"); o.hidden = false;
+    o.textContent = order.length ? "Can't reach the pipeline right now. What you see may be out of date." : "Can't reach the pipeline yet. Check your connection; this page keeps trying.";
+  }, 10000);
+  if (window.claude && window.claude.use) {
+    window.claude.use("db").then(function (store) {
+      if (!store) {
+        clearTimeout(timer);
+        var o = $("offline"); o.hidden = false; o.textContent = "This view can't save. Open the page on claude.ai while signed in to use the pipeline.";
+        $("pageSelect").firstChild && ($("pageSelect").firstChild.textContent = "Not connected");
+        return;
+      }
+      db = store;
+      db.collection("pages").orderBy("createdAt", "desc").onSnapshot(function (snap) {
+        if (!snap.metadata.fromCache) { clearTimeout(timer); $("offline").hidden = true; }
+        pages = {}; order = [];
+        snap.docs.forEach(function (d) { if (d.exists) { pages[d.id] = d.data(); order.push(d.id); } });
+        refresh();
+      }, function (err) {
+        clearTimeout(timer);
+        var o = $("offline"); o.hidden = false;
+        o.textContent = err && err.code === "revoked" ? "Your access to this pipeline changed. Reload to continue." : "Lost the connection to the pipeline. Reload the page to reconnect.";
+      });
+    });
+  } else {
+    clearTimeout(timer);
+    var o = $("offline"); o.hidden = false; o.textContent = "Open this page on claude.ai to use the pipeline.";
+    $("pageSelect").firstChild.textContent = "Not connected";
+  }
+})();
+</script>
+
+</body></html>

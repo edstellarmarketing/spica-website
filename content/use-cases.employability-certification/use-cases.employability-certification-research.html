@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employability certification Research | Spica Content Pipeline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --clay:#a95f43; --clay-deep:#8f4d34; --on-clay:#fdfbf6; --paper:#f3ebd8; --paper-warm:#efe4cc; --surface:#fff; --ink:#2e2419; --muted:#6b5f4f; --moss:#4a6d3f; --moss-soft:#e3ead9; --warn:#8a5a12; --warn-soft:#f3e3c3; --rule:rgba(46,36,25,.08); --rule-strong:rgba(46,36,25,.16); }
+@media (prefers-color-scheme: dark) { :root { --clay:#c97c5c; --clay-deep:#e0a07f; --on-clay:#18140d; --paper:#18140d; --paper-warm:#1e1810; --surface:#241e15; --ink:#f4e9d6; --muted:#b8a98f; --moss:#7fcb6b; --moss-soft:#22301c; --warn:#ffcb66; --warn-soft:#3a2e14; --rule:rgba(244,233,214,.09); --rule-strong:rgba(244,233,214,.18); } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 Inter,system-ui,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:40px 16px 80px; }
+h1,h2,h3,h4 { font-family:Outfit,sans-serif; letter-spacing:-.02em; line-height:1.15; margin:0 0 .5em; }
+h1 { font-size:clamp(2rem,4vw,2.8rem); }
+.eyebrow { font:600 .8rem Outfit,sans-serif; letter-spacing:.08em; text-transform:uppercase; color:var(--clay-deep); margin-bottom:8px; }
+.lead { color:var(--muted); font-size:1.08rem; max-width:760px; }
+code { font:500 .85em "IBM Plex Mono",monospace; background:var(--paper-warm); padding:1px 6px; border-radius:5px; }
+.pipeline { display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); margin:22px 0 8px; }
+.pq { background:var(--surface); border:1px solid var(--rule); border-radius:14px; padding:12px 14px; text-decoration:none; color:var(--ink); }
+.pq.done { border:2px solid var(--moss); } .pq.wait { border-style:dashed; color:var(--muted); }
+.pq b { display:block; font:600 .95rem Outfit,sans-serif; margin:2px 0 6px; }
+.pq small { font:700 .74rem "IBM Plex Mono",monospace; color:var(--muted); }
+.st { display:inline-block; font:600 .72rem Outfit,sans-serif; border-radius:100px; padding:2px 9px; }
+.st.ok { background:var(--moss-soft); color:var(--moss); } .st.no { background:var(--paper-warm); color:var(--muted); }
+section.q { padding:34px 0; border-top:1px solid var(--rule); }
+.qhead { background:var(--clay); color:var(--on-clay); border-radius:18px; padding:20px 22px; margin-bottom:18px; }
+.qhead .eyebrow { color:var(--on-clay); opacity:.85; } .qhead h2 { margin:0; font-size:1.6rem; }
+.card { background:var(--surface); border:1px solid var(--rule); border-radius:18px; padding:20px; margin-bottom:14px; }
+.grid2 { display:grid; gap:14px; grid-template-columns:minmax(0,1fr); } @media (min-width:820px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.tbl { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:.92rem; min-width:560px; }
+th { text-align:left; font:600 .74rem Outfit,sans-serif; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:9px 12px; background:var(--paper-warm); border-bottom:1px solid var(--rule-strong); }
+td { padding:9px 12px; border-bottom:1px solid var(--rule); vertical-align:top; } tr:last-child td { border-bottom:0; }
+.note { border-left:4px solid var(--warn); background:var(--warn-soft); border-radius:0 12px 12px 0; padding:12px 16px; margin:14px 0; font-size:.94rem; }
+.note.good { border-color:var(--moss); background:var(--moss-soft); }
+.tag { font:500 .74rem Outfit,sans-serif; border-radius:100px; padding:1px 9px; background:var(--paper-warm); color:var(--muted); border:1px solid var(--rule); white-space:nowrap; }
+ul { margin:0; padding-left:20px; } li { margin-bottom:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spica content pipeline · Use cases · Employability certification · 2 December 2026</div>
+  <h1>Employability certification: research &amp; content pipeline</h1>
+  <p class="lead">Batch 5 (workforce and education use cases), run hands-free. All six stages were pre-approved by the user in chat on 2 December 2026. This report holds the detail behind each decision.</p>
+
+  <div class="pipeline">
+    <a class="pq done" href="#s1"><small>STAGE 1</small><b>Which page?</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s2"><small>STAGE 2</small><b>Primary keyword</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s3"><small>STAGE 3</small><b>Top-ranking providers</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s4"><small>STAGE 4</small><b>Section keyword map</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s5"><small>STAGE 5</small><b>Final content &amp; checks</b><span class="st ok">Answered</span></a>
+    <a class="pq done" href="#s6"><small>STAGE 6</small><b>HTML page</b><span class="st ok">Answered</span></a>
+  </div>
+
+  <section class="q" id="s1">
+    <div class="qhead"><div class="eyebrow">Stage 1 · Which page?</div><h2>Employability certification <code style="background:rgba(255,255,255,.15);color:inherit">/use-cases/employability-certification</code></h2></div>
+    <h3>Scope</h3>
+    <div class="card"><p style="margin:0">Batch 5 brief: build the use-case page for "Employability certification" on the Q5 use-case template (problem → how it works in 3 steps → which test → sample report → results / case study → FAQ → CTA). Breadcrumb Home › Use cases › Employability certification.</p></div>
+    <h3>Sources</h3>
+    <div class="card"><ul><li><code>research.html</code> Q3 (B5: "give students proof of English for placements and jobs"; slow academic buying, by semester), Q5 use-case table</li><li><code>solutions.ts</code> (universities: certify step, LinkedIn certificate; example business school before placement week), <code>solutionExtras.ts</code> (certificate with QR code and public check page; education price), <code>tests.ts</code>, <code>prices.ts</code></li><li>Site code: <code>faq/page.tsx</code> (certificate is Spica's own; 12 months, extend or lifetime; retakes after 7 and 30 days), <code>understanding-your-score</code> (not for admissions requiring an approved test)</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Item</th><th>Decision</th><th>From</th></tr></thead><tbody><tr><td><b>URL</b></td><td><code>/use-cases/employability-certification</code></td><td>Q5</td></tr><tr><td><b>Job to be done</b></td><td>Give students proof of English for placements and jobs</td><td>Q5</td></tr><tr><td><b>Audience</b></td><td>B5 university and college staff: placement offices, language centres (Tier 2); students are the end users</td><td>Q3</td></tr><tr><td><b>Best test</b></td><td>English 4 Skills Essentials (Q5); Professional English, Level Tests, Placement as options</td><td>Q5, tests.ts</td></tr><tr><td><b>Spica features</b></td><td>Batches and programs by class, class reports and exports, proctored final assessment, LinkedIn-ready certificate, education price</td><td>solutions.ts</td></tr><tr><td><b>CTAs</b></td><td>Talk to us · Book a demo</td><td>solutions.ts</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why this page matters</h4><ul><li>Ties the education menu together: admit → prepare → certify</li><li>The certificate check is Spica's clearest edge</li></ul></div><div class="card"><h4>Constraints</h4><ul><li>No "accepted by employers" or accreditation claims</li><li>Not a visa test</li><li>/certificate owns "English certificate online": avoid it</li><li>No customer results; <code>SHOW_PRICES</code> false</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Stage 1 confirmed:</b> use-case page for colleges that want to certify students' English before placements. CTAs Talk to us and Book a demo.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s2">
+    <div class="qhead"><div class="eyebrow">Stage 2 · Primary keyword</div><h2>Which one keyword should this page rank for?</h2></div>
+    <h3>Sources &amp; method</h3>
+    <div class="card"><ul><li>4 standard US web searches on 2 December 2026, one per candidate below.</li><li><b>No paid SEO tool was available</b>, so search volume is unknown and difficulty is estimated from who appears. Results come from a search API, not live Google positions. Check the pick in <b>Google Keyword Planner</b>.</li></ul></div>
+    <h3>Findings</h3>
+    <div class="card tbl"><table><thead><tr><th>Candidate</th><th>Who appears in results</th><th>Intent</th><th>Difficulty (est.)</th><th>Fit</th></tr></thead><tbody><tr><td><b>employability English certificate</b></td><td>LanguageCert employability page and blog, EnglishScore, Pearson Versant certificate, Cambridge employability guide, vocational ESOL certificates (QQI, NZQA)</td><td>Mixed (student + institution)</td><td><span class="tag">Low–medium</span></td><td>Exact use case; no single owner</td></tr><tr><td>English certificate for students employability university partner</td><td>EnglishScore partner programme and case studies, LanguageCert, Linguaskill Malaysia study, AACSB article</td><td>Institution</td><td><span class="tag">Medium</span></td><td>Secondary ("English certificate for students")</td></tr><tr><td>English exit test for graduates employability colleges</td><td>Cambridge blog, ETS TOEIC higher education, Malaysian/Thai research</td><td>Research</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Low</span></td><td>Secondary ("English exit test")</td></tr><tr><td>English proficiency certification for college students placements jobs India</td><td>Cambridge Linguaskill India case studies, ETS report, Pearson Tamil Nadu, EnglishScore FICCI</td><td>Institution (India)</td><td><span class="tag">Medium</span></td><td>Supports the Q3 market (India)</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Why the pick</h4><ul><li>No exam board owns the exact phrase; results are a mix of providers and guides</li><li>Matches the job (proof for jobs), and avoids /certificate's keyword</li><li>No collision in the register</li></ul></div><div class="card"><h4>Risks</h4><ul><li>Big brands (Cambridge, EnglishScore, LanguageCert) offer recognized certificates; Spica's is its own. The page says so plainly</li><li>Volume unknown; confirm in Keyword Planner</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Primary keyword: "employability English certificate"</b> (unchanged from the register).<br><b>Secondary:</b> English certificate for students · graduate employability · English exit test<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 2)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.languagecert.org/en/about-us/employability">LanguageCert employability</a> · <a href="https://languagecert.org/en/about-us/blog/languagecert-academic-employability">LanguageCert blog</a> · <a href="https://www.englishscore.com/?p=2100">EnglishScore</a> · <a href="https://www.pearson.com/languages/test-takers/versant-by-pearson/versant-by-pearson-english-certificate.html">Pearson certificate</a></li><li><a href="https://www.cambridgeenglish.org/blog/graduate-employability-in-a-changing-world">Cambridge: graduate employability</a> · <a href="https://www.ets.org/toeic/higher-education.html">ETS TOEIC higher education</a> · <a href="https://www.cambridgeenglish.org/exams-and-tests/linguaskill/information-about-the-exam/testimonials/the-impact-of-linguaskill-business-in-indian-universities/index.aspx">Linguaskill Business in Indian universities</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s3">
+    <div class="qhead"><div class="eyebrow">Stage 3 · Top-ranking service providers</div><h2>Who appears for "employability English certificate", and how are their pages built?</h2></div>
+    <h3>Scope &amp; method</h3>
+    <div class="card"><ul><li>Searches reused from stage 2 (primary, "English certificate for students employability university partner", "English exit test…").</li><li><b>Read in full:</b> LanguageCert, EnglishScore, Pearson English tests (the Versant certificate URL redirects there), Cambridge Linguaskill (read for admissions; it names "admission, progression or graduation"), Linguaskill Business (read for client-facing readiness). ETS TOEIC higher education failed to load (header overflow).</li><li><b>Excluded:</b> blogs and case-study PDFs (Cambridge, EnglishScore, LanguageCert blog), research papers, AACSB article, vocational qualification documents (QQI, NZQA), FutureLearn certificates, Reed course listing.</li><li>Shared with <code>use-cases.admissions-screening</code>: the Linguaskill read.</li></ul></div>
+    <h3>Findings: 5 provider pages</h3>
+    <div class="card tbl"><table><thead><tr><th>Provider page</th><th>H1</th><th>Length · H2s</th><th>Proof shown</th><th>CTA</th><th>FAQ</th></tr></thead><tbody><tr><td><b>EnglishScore</b> (British Council)</td><td>The British Council's mobile English test and certificate</td><td>~1,100 · 9</td><td>15M+ tests, 150+ countries, 6 partner testimonials, co-branded certificates</td><td>Take the test · Contact sales</td><td>None</td></tr><tr><td><b>LanguageCert</b></td><td>Study abroad with LanguageCert</td><td>~500 · 9</td><td>UKVI SELT approval, "thousands of universities"</td><td>Book now · Learn more</td><td>None</td></tr><tr><td><b>Pearson</b> English tests (PEIC)</td><td>English tests for everyone</td><td>~1,100 · 3</td><td>Visa acceptance, "3,500 universities", testimonials</td><td>Explore PTE / PEIC</td><td>None</td></tr><tr><td><b>Cambridge Linguaskill</b> (shared)</td><td>The fast and online certificated English exam</td><td>~250 · 4</td><td>ALTE, BSI</td><td>Contact us</td><td>None</td></tr><tr><td><b>Linguaskill Business</b> (shared)</td><td>The fast and online certificated Business English exam</td><td>~320 · 3</td><td>1,400 institutions, logos</td><td>Register your interest</td><td>None</td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>What they share</h4><ul><li>Recognition is the main proof (visa approval, institution counts)</li><li>Certificate verification is linked but not explained</li><li>No page shows the college's own workflow: prepare classes, check readiness, then certify</li></ul></div><div class="card"><h4>Gaps Spica can fill with real facts</h4><ul><li><b>Prepare → check readiness → certify</b> workflow for placement offices</li><li><b>Verification explained</b>: code, QR, valid / expired / withdrawn, no account</li><li><b>Honest status</b>: Spica's own certificate, not accredited, not a visa test</li><li><b>Retake rules</b> and validity (12 months, extend or lifetime)</li></ul></div></div>
+    <div class="note"><b>Business decision:</b> EnglishScore offers co-branded certificates to partner institutions. Spica's codebase documents logo and color in the app for training providers only, so the page doesn't promise college-branded certificates.</div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Content direction:</b> 800–1,000 words on the Q5 template, plus a certificate-check section. No recognition claims.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+    <h3>Sources (stage 3)</h3>
+    <div class="card"><ul style="font-size:.88rem"><li><a href="https://www.englishscore.com/?p=2100">EnglishScore</a> · <a href="https://www.languagecert.org/en/about-us/employability">LanguageCert</a> · <a href="https://www.pearson.com/languages/test-takers/versant-by-pearson/versant-by-pearson-english-certificate.html">Pearson English tests</a></li><li><a href="https://www.cambridgeenglish.org/exams-and-tests/linguaskill/">Linguaskill</a> · <a href="https://www.cambridgeenglish.org/in/exams-and-tests/linguaskill/information-about-the-exam/linguaskill-business/">Linguaskill Business</a></li></ul></div>
+  </section>
+
+  <section class="q" id="s4">
+    <div class="qhead"><div class="eyebrow">Stage 4 · Section keyword map</div><h2>Which keyword goes in which section?</h2></div>
+    <h3>Head of page</h3>
+    <div class="card tbl"><table><thead><tr><th>Element</th><th>Draft</th><th>Keywords</th></tr></thead><tbody><tr><td>Title (54)</td><td>Employability English Certificate for Students | Spica</td><td>Primary (start)</td></tr><tr><td>Meta (152)</td><td>Give graduates an employability English certificate. Prepare classes to a CEFR target, certify with a proctored test, and let employers check it online.</td><td>Primary</td></tr><tr><td>URL</td><td><code>/use-cases/employability-certification</code></td><td>Partial primary</td></tr><tr><td>Schema</td><td>Organization · BreadcrumbList · Service · HowTo · FAQPage</td><td>Primary as Service name</td></tr></tbody></table></div>
+    <h3>Section map</h3>
+    <div class="card tbl"><table><thead><tr><th>#</th><th>Section · purpose</th><th>Heading</th><th>Keywords · where used</th></tr></thead><tbody><tr><td>1</td><td>Hero + 50-word answer block</td><td><b>H1: An employability English certificate for every graduate</b></td><td><b>Primary</b>: H1, first 100 words</td></tr><tr><td>2</td><td>Problem</td><td>H2: Why do students need proof of their English?</td><td>graduate employability (lead)</td></tr><tr><td>3</td><td>How it works (3 steps, HowTo)</td><td>H2: How does an employability English certificate work in Spica?</td><td><b>Primary in H2</b></td></tr><tr><td>4</td><td>Which test (table)</td><td>H2: Which test should students take?</td><td>English exit test (lead)</td></tr><tr><td>5</td><td>Sample report: placement office view</td><td>H2: What does the placement office see?</td><td>—</td></tr><tr><td>6</td><td>Certificate check (gap)</td><td>H2: What can employers check?</td><td>English certificate for students (lead)</td></tr><tr><td>7</td><td>Results / case study (example + placeholders) + links</td><td>H2: What does employability certification look like in practice?</td><td>Link text: admissions screening, measure training impact</td></tr><tr><td>8</td><td>FAQ (6, FAQPage)</td><td>H2: Questions colleges ask</td><td>—</td></tr><tr><td>9</td><td>Final CTA</td><td>H2: Give your graduates proof of their English</td><td>—</td></tr></tbody></table></div>
+    <h3>Decision</h3>
+    <div class="note good">9 sections; primary in title, meta, H1, first 100 words and one H2. "English certificate online" (owned by /certificate) is not used.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s5">
+    <div class="qhead"><div class="eyebrow">Stage 5 · Final content &amp; checks</div><h2>The copy, checked for readability, keywords, AEO and GEO</h2></div>
+    <h3>Findings: check results</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Target</th><th>Result</th></tr></thead><tbody><tr><td>Flesch Reading Ease</td><td>≥ 60; no section &lt; 50</td><td><b>72.7</b> · lowest section 59.9 ((before first H2))</td></tr><tr><td>Average sentence</td><td>≤ 18 words</td><td><b>9.9</b> · none over 25 words</td></tr><tr><td>Primary density</td><td>0.5–1.5 %</td><td><b>1.02 %</b> (3 uses in 879 words)</td></tr><tr><td>Primary placement</td><td>title, meta, H1, first 100, H2</td><td><b>All OK</b></td></tr><tr><td>Secondary</td><td>1–3 each</td><td>English certificate for students 1 · graduate employability 1 · English exit test 1</td></tr><tr><td>Title / meta</td><td>≤ 60 / ≤ 155</td><td><b>54 / 152</b></td></tr></tbody></table></div>
+    <h3>Analysis</h3>
+    <div class="grid2"><div class="card"><h4>Fixes after the first run</h4><ul><li>Meta cut from 157 to 152 characters</li><li>One 27-word sentence in step 1 split in two</li><li>Hero Flesch raised from 55.0 to 59.9 by shorter answer sentences (the 5-syllable keyword keeps it below 60)</li></ul></div><div class="card"><h4>AEO / GEO: done</h4><ul><li>50-word answer block; question H2s</li><li>Citable facts: 18+, validity, retake rules, pass rule, verification states</li><li>Table + lists; FAQPage, Service, HowTo, BreadcrumbList, Organization</li><li>Entity clarity: not accredited, not a visa test</li></ul></div></div>
+    <h3>Decision</h3>
+    <div class="note good">Copy final: <code>content.md</code>. All facts from the codebase; examples are labeled "Example"; the case study is a placeholder.<br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+
+  <section class="q" id="s6">
+    <div class="qhead"><div class="eyebrow">Stage 6 · HTML page</div><h2>The built page</h2></div>
+    <h3>What was built</h3>
+    <div class="card"><ul>
+      <li><b>File:</b> <code>content/use-cases.employability-certification/use-cases.employability-certification.html</code>, standalone</li>
+      <li>Shell copied from <code>content/home/home.html</code> (tokens, utility bar, mega menu, mobile menu, footer, sticky CTA, theme switch). Sign in → <code>https://spica.edstellar.com/app/login</code>. Draft banner removed.</li>
+      <li>Breadcrumbs below the header (Home › Use cases › Employability certification) with BreadcrumbList JSON-LD</li>
+      <li>Dark hero (home streak background and pause button) with a decorative example report; report card, steps, table, FAQ and CTA band from <code>spica-components.html</code></li>
+    </ul></div>
+    <h3>Checks on the final file</h3>
+    <div class="card tbl"><table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>content_check.py</td><td>Flesch 72.7 · density 1.02% · placement All OK · 54 / 152</td></tr><tr><td>HTML parse</td><td>No unclosed or mismatched tags · one H1 · no duplicate IDs</td></tr><tr><td>JSON-LD</td><td>5 blocks (Organization, BreadcrumbList, Service, HowTo, FAQPage), all valid JSON</td></tr><tr><td>Links</td><td>Only site URLs from the Q5 hierarchy</td></tr><tr><td>Browser</td><td>Not run: the local server on port 8805 was blocked by the permission system (see batch log). Static checks only: wide tables scroll inside their own container.</td></tr></tbody></table></div>
+    <h3>Before it goes live</h3>
+    <div class="note"><ul><li>[Case study — needs client approval] and [Institution quote — needs approval]</li><li>Decide on co-branded certificates for colleges</li><li>Header mega menu (copied from home) doesn't list Employability certification yet</li></ul></div>
+    <h3>Decision</h3>
+    <div class="note good"><b>Page built and checked.</b><br><i>Approved: pre-approved by the user in chat on 2 December 2026 (hands-free run).</i></div>
+  </section>
+</div>
+</body>
+</html>

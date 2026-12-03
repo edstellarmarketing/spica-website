@@ -1,0 +1,32 @@
+Page: content/tests.professional-english/tests.professional-english.html
+Title (47 chars): Business English Test for the Workplace | Spica
+Meta  (143 chars): Professional English is a business English test for client-facing roles: emails, meetings and calls. 59 questions in 45–70 minutes, CEFR A1–C2.
+H1 x1: ['Professional English: a business English test for real work']
+
+Words 1293 (main content) · prose 912 words in 97 sentences · avg 9.4 words/sentence
+Flesch Reading Ease (prose): 76.1 (fairly easy)
+
+By section:
+    65.1  plain English       79 w  (before first H2)
+    71.6  fairly easy         56 w  Who should take this business English test?
+    65.6  plain English       76 w  What does a workplace English test check?
+    82.1  easy               129 w  What is in the test?
+    77.9  fairly easy         56 w  Try a real practice question
+    81.1  easy                53 w  Professional English or 4 Skills Essentials?
+    75.8  fairly easy        107 w  How is the test scored?
+    81.7  easy                81 w  What is test day like?
+    79.1  fairly easy        115 w  How can I take the test?
+    72.9  fairly easy        143 w  Questions people ask
+    88.7  easy                17 w  Show the English your work needs
+
+Primary: "business English test"  count 5  density 1.16%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    2x   0.46%  workplace English test
+    1x   0.23%  professional English assessment
+    1x   0.31%  English test for professionals

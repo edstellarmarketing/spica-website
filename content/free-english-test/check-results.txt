@@ -1,0 +1,30 @@
+Page: content/free-english-test/free-english-test.html
+Title (44 chars): Free English Level Test (CEFR A1–C2) | Spica
+Meta  (131 chars): Take Spica's free English level test online. Get a CEFR level from A1 to C2 for each skill and a study plan. No credit card needed.
+H1 x1: ['Free English level test']
+
+Words 1055 (main content) · prose 731 words in 76 sentences · avg 9.6 words/sentence
+Flesch Reading Ease (prose): 83.2 (easy)
+
+By section:
+    88.3  easy               102 w  (before first H2)
+    82.6  easy                90 w  What do you get from the free English level test?
+    87.3  easy                84 w  How does the free test work?
+    69.4  plain English       57 w  What do the CEFR levels mean?
+    94.7  very easy           85 w  Free level test or certified test?
+    79.8  fairly easy         94 w  How is my level worked out?
+    78.2  fairly easy         60 w  What can I do after the free test?
+    78.5  fairly easy        138 w  Questions people ask
+    83.4  easy                21 w  Find your English level today
+
+Primary: "free English level test"  count 3  density 1.14%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.28%  free CEFR test
+    1x   0.38%  free online English test
+    1x   0.47%  free English test with results

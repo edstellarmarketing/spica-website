@@ -1,0 +1,2069 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spica Research Pipeline</title>
+<meta name="description" content="Research questions audited before designing the Spica website architecture. Q1: similar players around the globe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --clay: #a95f43; --clay-deep: #8f4d34; --on-clay: #fdfbf6;
+  --paper: #f3ebd8; --paper-warm: #efe4cc; --paper-cream: #eadfc4; --surface: #ffffff;
+  --ink: #2e2419; --muted: #6b5f4f;
+  --moss: #4a6d3f; --moss-soft: #e3ead9;
+  --warning: #8a5a12; --warning-soft: #f3e3c3; --error: #b4523f; --error-soft: #f6e1dc;
+  --reading: #e0aa52;
+  --rule: rgba(46,36,25,0.08); --rule-strong: rgba(46,36,25,0.16);
+  --shadow: 0 30px 60px -30px rgba(60,35,15,0.35);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --clay: #7fcb6b; --clay-deep: #9ddb8c; --on-clay: #18140d;
+    --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+    --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c;
+    --warning: #ffcb66; --warning-soft: #3a2e14; --error: #d9634a; --error-soft: #3a1f18;
+    --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+    --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --clay: #7fcb6b; --clay-deep: #9ddb8c; --on-clay: #18140d;
+  --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+  --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c;
+  --warning: #ffcb66; --warning-soft: #3a2e14; --error: #d9634a; --error-soft: #3a1f18;
+  --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+  --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; }
+h1, h2, h3, h4 { font-family: Outfit, system-ui, sans-serif; line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); line-height: 1.05; letter-spacing: -0.035em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+h3 { font-size: 1.2rem; }
+h4 { font-size: 1rem; margin-bottom: .3em; }
+p { margin: 0 0 1em; }
+a { color: var(--clay-deep); }
+.mono, code { font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+.logo { font-family: "Playfair Display", serif; font-weight: 700; font-size: 1.35rem; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.logo span { font-weight: 400; font-style: italic; font-size: .8rem; color: var(--muted); margin-left: 6px; }
+.toptitle { flex: 1; font: 500 .9rem Outfit, sans-serif; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.theme-btn { border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink); border-radius: 100px; width: 36px; height: 36px; cursor: pointer; flex: none; }
+
+.hero { padding: 52px 0 28px; }
+.eyebrow { font: 600 .82rem Outfit, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--clay-deep); margin-bottom: 10px; }
+.lead { font-size: 1.12rem; line-height: 1.65; color: var(--muted); max-width: 760px; }
+
+/* pipeline overview */
+.pipeline { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 24px 0 8px; }
+.pq { position: relative; background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; padding: 16px 18px; text-decoration: none; color: var(--ink); }
+.pq.done { border: 2px solid var(--moss); }
+.pq.next { border-style: dashed; color: var(--muted); }
+.pq .qn { font: 700 .8rem "IBM Plex Mono", monospace; color: var(--muted); }
+.pq h4 { margin: 4px 0 8px; font-size: 1rem; }
+.status { display: inline-block; font: 600 .74rem Outfit, sans-serif; border-radius: 100px; padding: 2px 10px; }
+.status.ok { background: var(--moss-soft); color: var(--moss); }
+.status.wait { background: var(--paper-warm); color: var(--muted); }
+
+/* stage rail */
+.stages { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 22px; }
+.stages a { font: 500 .82rem Outfit, sans-serif; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 100px; padding: 5px 12px; display: inline-flex; align-items: center; gap: 6px; }
+.stages a b { background: var(--clay); color: var(--on-clay); border-radius: 100px; width: 20px; height: 20px; display: inline-grid; place-items: center; font-size: .72rem; }
+.stages .sep { color: var(--muted); align-self: center; }
+
+section.q { padding: 36px 0; border-top: 1px solid var(--rule); scroll-margin-top: 70px; }
+.qhead { background: var(--clay); color: var(--on-clay); border-radius: 20px; padding: 22px 24px; margin-bottom: 18px; }
+.qhead .eyebrow { color: var(--on-clay); opacity: .85; }
+.qhead h2 { margin: 0; }
+.stage { display: grid; grid-template-columns: 44px 1fr; gap: 14px; margin-bottom: 22px; scroll-margin-top: 70px; }
+.stage-num { width: 44px; height: 44px; border-radius: 12px; background: var(--surface); border: 2px solid var(--clay); color: var(--clay-deep); display: grid; place-items: center; font: 700 1rem Outfit, sans-serif; position: relative; }
+.stage-body { min-width: 0; }
+.stage-body > h3 { margin-top: 10px; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 20px; padding: 20px; box-shadow: var(--shadow); margin-bottom: 14px; }
+.grid2 { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 860px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+.grid2 > .card { margin-bottom: 0; }
+.grid3 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+.tbl { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 640px; }
+th { text-align: left; font: 600 .76rem Outfit, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--rule-strong); background: var(--paper-warm); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+tr.spica td { background: var(--moss-soft); }
+.group td { font: 600 .85rem Outfit, sans-serif; color: var(--clay-deep); background: var(--paper); }
+td.c { text-align: center; font-weight: 600; }
+.y { color: var(--moss); } .n { color: var(--error); } .u { color: var(--muted); }
+
+.tag { display: inline-block; font: 500 .74rem Outfit, sans-serif; border-radius: 100px; padding: 1px 9px; background: var(--paper-warm); color: var(--muted); border: 1px solid var(--rule); white-space: nowrap; }
+.tag.hot { background: var(--clay); color: var(--on-clay); border-color: transparent; }
+.tag.warn { background: var(--warning-soft); color: var(--warning); border-color: transparent; }
+
+.player { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 16px; }
+.player.closest { border: 2px solid var(--clay); }
+.player h4 { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.player .by { font-size: .82rem; color: var(--muted); margin-bottom: 6px; }
+.player ul { margin: 0; padding-left: 18px; font-size: .88rem; }
+.player li { margin-bottom: 3px; }
+
+.note { border-left: 4px solid var(--warning); background: var(--warning-soft); border-radius: 0 12px 12px 0; padding: 12px 16px; margin: 14px 0; font-size: .93rem; }
+.note.good { border-color: var(--moss); background: var(--moss-soft); }
+.note b { font-family: Outfit, sans-serif; }
+
+/* map */
+.map { position: relative; height: 340px; border-radius: 16px; background: var(--paper-warm); border: 1px solid var(--rule); margin-top: 8px; }
+.map .ax { position: absolute; font: 600 .74rem Outfit, sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.map .xl { bottom: 8px; left: 12px; } .map .xr { bottom: 8px; right: 12px; }
+.map .yt { top: 10px; left: 12px; } .map .yb { bottom: 28px; left: 12px; }
+.map .mid-h { position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed var(--rule-strong); }
+.map .mid-v { position: absolute; top: 0; bottom: 0; left: 50%; border-left: 1px dashed var(--rule-strong); }
+.dot { position: absolute; transform: translate(-50%, -50%); font: 500 .76rem Outfit, sans-serif; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 100px; padding: 2px 9px; white-space: nowrap; }
+.dot.sp { background: var(--clay); color: var(--on-clay); border-color: transparent; font-weight: 700; padding: 4px 12px; }
+@media (max-width: 640px) { .map { height: 420px; } .dot { font-size: .68rem; padding: 1px 6px; } }
+
+ol.impl { padding-left: 0; list-style: none; counter-reset: i; margin: 0; }
+ol.impl li { counter-increment: i; display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+ol.impl li:last-child { border-bottom: 0; }
+ol.impl li::before { content: counter(i); width: 30px; height: 30px; border-radius: 9px; background: var(--moss-soft); color: var(--moss); display: grid; place-items: center; font: 700 .9rem Outfit, sans-serif; }
+ol.impl b { font-family: Outfit, sans-serif; }
+.src { font-size: .85rem; columns: 2 320px; column-gap: 28px; padding-left: 18px; }
+.src li { margin-bottom: 4px; break-inside: avoid; overflow-wrap: anywhere; }
+/* profile tree */
+.tree-root { display: inline-block; background: var(--clay); color: var(--on-clay); font: 700 1rem Outfit, sans-serif; border-radius: 12px; padding: 8px 16px; }
+ul.tree, ul.tree ul { list-style: none; margin: 0; padding-left: 26px; position: relative; }
+ul.tree { padding-left: 14px; margin-top: 6px; }
+ul.tree li { position: relative; padding: 6px 0 6px 18px; }
+ul.tree li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 2px solid var(--rule-strong); }
+ul.tree li:last-child::before { bottom: auto; height: 22px; }
+ul.tree li::after { content: ""; position: absolute; left: 0; top: 22px; width: 14px; border-top: 2px solid var(--rule-strong); }
+.tn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 10px; padding: 5px 11px; font-size: .9rem; }
+.tn.l1 { font: 600 .98rem Outfit, sans-serif; border: 2px solid var(--clay); }
+.tn.l2 { font-weight: 600; }
+.tn small { color: var(--muted); font-weight: 400; font-size: .8rem; }
+.role { font: 600 .68rem Outfit, sans-serif; text-transform: uppercase; letter-spacing: .05em; border-radius: 100px; padding: 1px 7px; }
+.role.buy { background: var(--clay); color: var(--on-clay); }
+.role.use { background: var(--moss-soft); color: var(--moss); }
+.role.adm { background: var(--warning-soft); color: var(--warning); }
+.role.inf { background: var(--paper-warm); color: var(--muted); border: 1px solid var(--rule); }
+details.persona { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; margin-bottom: 10px; }
+details.persona[open] { box-shadow: var(--shadow); }
+details.persona summary { cursor: pointer; padding: 14px 18px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 600 1rem Outfit, sans-serif; list-style: none; }
+details.persona summary::-webkit-details-marker { display: none; }
+details.persona summary::before { content: "+"; width: 24px; height: 24px; border-radius: 8px; background: var(--paper-warm); display: grid; place-items: center; flex: none; }
+details.persona[open] summary::before { content: "−"; }
+.pbody { padding: 0 18px 16px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); font-size: .9rem; }
+.pbody h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 4px; }
+.pbody ul { margin: 0; padding-left: 16px; }
+.pbody p { margin: 0; }
+footer { padding: 28px 0 44px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--rule); }
+@media print { .top, .theme-btn { display: none; } .card, .player { box-shadow: none; break-inside: avoid; } body { background: #fff; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Spica<span>by Edstellar</span></a>
+    <div class="toptitle">Research pipeline · before website architecture</div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Research report · 1 December 2026</div>
+    <h1>Research before the Spica website architecture</h1>
+    <p class="lead">Each question goes through the same pipeline: <b>Question → Scope → Sources → Findings → Analysis → Implications</b>. Answers feed the website architecture decisions. Questions are added one at a time.</p>
+
+    <div class="pipeline">
+      <a class="pq done" href="#q1"><div class="qn">Q1</div><h4>Who are the similar players around the globe offering the same services as Spica?</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q2"><div class="qn">Q2</div><h4>Which keywords should the home page and other important pages target?</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q3"><div class="qn">Q3</div><h4>Who is the target audience? Their profile tree</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q4"><div class="qn">Q4</div><h4>Outcome: the recommended website hierarchy</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q5"><div class="qn">Q5</div><h4>Use cases + hierarchy based on competitor strategies (final)</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q6"><div class="qn">Q6</div><h4>What should Spica's business models be?</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q7"><div class="qn">Q7</div><h4>Which colors and fonts should Spica use, and why?</h4><span class="status ok">Complete</span></a>
+      <a class="pq done" href="#q8"><div class="qn">Q8</div><h4>Which fonts are good for SaaS platforms? Final font decision</h4><span class="status ok">Final</span></a>
+      <div class="pq next"><div class="qn">Q9</div><h4>Next question</h4><span class="status wait">Awaiting question</span></div>
+    </div>
+  </section>
+
+  <!-- ================= Q1 ================= -->
+  <section class="q" id="q1">
+    <div class="qhead">
+      <div class="eyebrow">Question 1 · Competitive landscape</div>
+      <h2>Who are the similar players around the globe offering the same services as Spica?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q1 stages">
+      <a href="#q1-scope"><b>1</b>Scope</a><span class="sep">→</span>
+      <a href="#q1-sources"><b>2</b>Sources</a><span class="sep">→</span>
+      <a href="#q1-findings"><b>3</b>Findings</a><span class="sep">→</span>
+      <a href="#q1-analysis"><b>4</b>Analysis</a><span class="sep">→</span>
+      <a href="#q1-impl"><b>5</b>Implications</a>
+    </nav>
+
+    <!-- Stage 1 -->
+    <div class="stage" id="q1-scope">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>Scope: what counts as "the same services"</h3>
+        <div class="card">
+          <p>Spica's offer, taken from the codebase (<code>website/lib/tests.ts</code>, <code>prices.ts</code>, <code>solutions.ts</code>), was used as the benchmark:</p>
+          <div class="grid3">
+            <div><h4>Product</h4><p style="font-size:.92rem;margin:0">Online English tests, CEFR A1–C2. Six tests: 4 Skills Essentials, Placement, Professional, Speaking &amp; Listening, Writing, Level tests. 20–75 minutes.</p></div>
+            <div><h4>Technology</h4><p style="font-size:.92rem;margin:0">AI-scored speaking and writing, a pronunciation signal, remote proctoring with face and ID checks, verifiable certificates, API, SSO.</p></div>
+            <div><h4>Customers &amp; price</h4><p style="font-size:.92rem;margin:0">Individuals, companies, recruiters, universities, training providers. Individual tests $6–$49 (hidden on site); organisation credits $3–$5 per test.</p></div>
+          </div>
+        </div>
+        <p style="color:var(--muted);font-size:.93rem">A player is included if it sells <b>CEFR-aligned English proficiency testing delivered online</b> to at least one of Spica's five audiences. Pure learning apps (no certificate) and test-centre-only exams are listed only as adjacent players.</p>
+      </div>
+    </div>
+
+    <!-- Stage 2 -->
+    <div class="stage" id="q1-sources">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Sources &amp; method</h3>
+        <div class="card">
+          <ul style="margin:0;padding-left:18px">
+            <li>Official provider pages (Pearson, ETS, British Council, EF, LanguageCert, OUP, Duolingo), plus press releases</li>
+            <li>2026 industry roundups of hiring language tests (Testlify, Preply, Papora, Evalingo, PrepareBuddy)</li>
+            <li>India / Philippines BPO hiring guides (TalkDrill, SpeakShark, Xobin)</li>
+            <li>Searches run on 1 December 2026. The full source list is at the end of this question.</li>
+          </ul>
+        </div>
+        <div class="note"><b>Confidence:</b> product facts come from official pages and are reliable. <b>Prices are often not published</b>; figures marked "third-party" come from comparison sites and need confirming with each provider before use in pricing decisions.</div>
+      </div>
+    </div>
+
+    <!-- Stage 3 -->
+    <div class="stage" id="q1-findings">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Findings: the players, in 4 groups</h3>
+
+        <h4 style="margin-top:14px">A. Online workplace &amp; mid-stakes certificates <span class="tag hot">Direct competitors</span></h4>
+        <div class="grid3">
+          <div class="player closest"><h4>Versant by Pearson <span class="tag hot">Closest match</span></h4><div class="by">Pearson · UK / global</div><ul>
+            <li>English Certificate: 4 skills, ~60 min online; score in 15 min, certificate + Credly badge in 48 h</li>
+            <li>Versant English Test (~17 min, spoken) is the default BPO screen in India and the Philippines</li>
+            <li>Task types (read aloud, repeats, sentence builds, passage reconstruction) closely match Spica's</li>
+            <li>Employers pay nothing to receive candidates' certificates</li></ul></div>
+          <div class="player"><h4>Linguaskill</h4><div class="by">Cambridge University Press &amp; Assessment · UK</div><ul>
+            <li>Modular, online, any time; results in 48 h</li>
+            <li>AI rates responses; covers all CEFR levels</li>
+            <li>General and Business versions; used for hiring and university entry</li>
+            <li>~€220 per test (third-party)</li></ul></div>
+          <div class="player"><h4>TOEIC</h4><div class="by">ETS · USA</div><ul>
+            <li>Listening &amp; Reading, Speaking &amp; Writing, and TOEIC Bridge for beginner to intermediate</li>
+            <li>The best-known workplace English score in Japan, Korea, France and elsewhere</li>
+            <li>~€132 per test (third-party)</li></ul></div>
+          <div class="player"><h4>Aptis</h4><div class="by">British Council · UK</div><ul>
+            <li>Sold directly to employers; flexible on-site or scheduled delivery</li>
+            <li>Aptis ESOL is a high-stakes certificate for in-country recruitment</li>
+            <li>Price on quote</li></ul></div>
+          <div class="player"><h4>LanguageCert Test of English (LTE)</h4><div class="by">LanguageCert (PeopleCert) · UK</div><ul>
+            <li>CEFR A1–C2; separate modules or a combined 4-skill test</li>
+            <li>Online-proctored options</li></ul></div>
+          <div class="player"><h4>Oxford Test of English</h4><div class="by">Oxford University Press · UK</div><ul>
+            <li>Modular 4-skill test, mostly through test centres</li>
+            <li>OUP store: £35 per module, £100 for all modules (+VAT); centre prices around €100</li></ul></div>
+        </div>
+
+        <h4 style="margin-top:20px">B. Low-cost / free online tests <span class="tag hot">Compete for individuals</span></h4>
+        <div class="grid3">
+          <div class="player"><h4>Duolingo English Test</h4><div class="by">Duolingo · USA</div><ul>
+            <li>$70 per test, same price worldwide; unlimited score sending</li>
+            <li>Accepted by 6,000+ institutions, mainly for university admission; rarely accepted for visas</li>
+            <li>AI-scored, proctored at home; corporate version reported at $59 per attempt</li></ul></div>
+          <div class="player"><h4>EF SET</h4><div class="by">EF Education First · Switzerland</div><ul>
+            <li>Free: 15-min check, 50-min certificate (reading + listening), 90-min 4-skill test</li>
+            <li>0–100 score mapped to CEFR; free portal for companies and schools</li>
+            <li><b>Not proctored, no ID check</b>, so employers give it little weight</li></ul></div>
+          <div class="player"><h4>Practice / prep stores</h4><div class="by">Pearson, ETS, Cambridge</div><ul>
+            <li>Big brands sell practice tests separately, e.g. a Versant practice test at $15 or ₹1,100</li>
+            <li>Spica's "prep" products ($19–$39) compete here</li></ul></div>
+        </div>
+
+        <h4 style="margin-top:20px">C. HR hiring &amp; screening tools <span class="tag hot">Compete for recruiters</span></h4>
+        <div class="grid3">
+          <div class="player"><h4>SVAR</h4><div class="by">SHL · UK / India</div><ul>
+            <li>12–15 min automated spoken-English test</li>
+            <li>One of the main BPO screens in India and the Philippines</li></ul></div>
+          <div class="player"><h4>Emmersion (TrueNorth)</h4><div class="by">Owned by IXL Learning since 2022 · USA</div><ul>
+            <li>AI-scored speaking and writing in about 15 minutes; CEFR and ACTFL mapping</li>
+            <li>Pre-employment screening; limited proctoring</li></ul></div>
+          <div class="player"><h4>Harver · Berlitz</h4><div class="by">USA / global</div><ul>
+            <li>Harver's spoken-language assessment is used by large BPOs (e.g. Concentrix, as reported)</li>
+            <li>Berlitz runs conversation-style assessments</li></ul></div>
+          <div class="player"><h4>goFLUENT</h4><div class="by">Switzerland</div><ul>
+            <li>Corporate language training with adaptive AI + human-scored CEFR assessments</li></ul></div>
+          <div class="player"><h4>Multi-skill test platforms</h4><div class="by">Testlify, Xobin, Mercer | Mettl, TestGorilla-type</div><ul>
+            <li>English tests are one module among hundreds of job tests</li>
+            <li>Cheap and bundled, but less depth on speaking</li></ul></div>
+          <div class="player"><h4>AI start-ups</h4><div class="by">SmallTalk2Me, Evalingo, Hallo, SpeakShark</div><ul>
+            <li>New AI speaking tests aimed at BPO and call-centre hiring</li>
+            <li><span class="tag warn">Pipplet (ETS)</span> reportedly closed 20 Dec 2025; its customers are looking for alternatives</li></ul></div>
+        </div>
+
+        <h4 style="margin-top:20px">D. Adjacent: high-stakes exams <span class="tag">Not direct, but set expectations</span></h4>
+        <div class="card" style="margin-top:8px">
+          <p style="margin:0;font-size:.93rem"><b>IELTS</b> (British Council / IDP / Cambridge), <b>TOEFL</b> (ETS), <b>PTE Academic &amp; PTE Core</b> (Pearson), and <b>Cambridge English</b> (B2 First, C1 Advanced). They are used for visas and migration and cost roughly $200–$300. Spica doesn't compete for visa use, but learners compare scores against them. EF SET and Linguaskill both show an "IELTS equivalent" on results.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 4 -->
+    <div class="stage" id="q1-analysis">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Analysis: where Spica fits</h3>
+
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Player</th><th>4 skills</th><th>AI scored</th><th>Proctored / ID</th><th>Verifiable certificate</th><th>Org dashboard</th><th>Individual price</th></tr></thead>
+            <tbody>
+              <tr class="spica"><td><b>Spica</b></td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td>$6–$49 (hidden)</td></tr>
+              <tr><td>Versant by Pearson</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓ Credly</td><td class="c y">✓</td><td>Not published</td></tr>
+              <tr><td>Linguaskill</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td>~€220 (3rd-party)</td></tr>
+              <tr><td>Duolingo English Test</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td class="c u">Partial</td><td>$70</td></tr>
+              <tr><td>TOEIC</td><td class="c y">✓</td><td class="c u">Partial</td><td class="c y">✓</td><td class="c y">✓</td><td class="c y">✓</td><td>~€132 (3rd-party)</td></tr>
+              <tr><td>EF SET</td><td class="c y">✓ (90-min)</td><td class="c y">✓</td><td class="c n">✗</td><td class="c u">Weak</td><td class="c y">✓ free</td><td>Free</td></tr>
+              <tr><td>SVAR (SHL)</td><td class="c n">Speaking only</td><td class="c y">✓</td><td class="c u">?</td><td class="c n">✗</td><td class="c y">✓</td><td>B2B only</td></tr>
+              <tr><td>Emmersion</td><td class="c u">S + W + grammar</td><td class="c y">✓</td><td class="c n">Limited</td><td class="c u">?</td><td class="c y">✓</td><td>B2B only</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0">? = not confirmed in sources. Partial / Weak = available with limits. Check before quoting externally.</p>
+        </div>
+
+        <h4 style="margin-top:18px">Positioning map</h4>
+        <div class="card">
+          <div class="map" role="img" aria-label="Positioning map: price on the horizontal axis from low to high, trust and stakes on the vertical axis. Spica sits in the low-price, mid-to-high trust quadrant, which is mostly empty.">
+            <div class="mid-h"></div><div class="mid-v"></div>
+            <span class="ax yt">↑ Higher trust (proctored, recognised)</span>
+            <span class="ax yb">Lower trust</span>
+            <span class="ax xl">← Low price</span>
+            <span class="ax xr">High price →</span>
+            <span class="dot" style="left:84%;top:14%">IELTS / TOEFL</span>
+            <span class="dot" style="left:76%;top:28%">Linguaskill</span>
+            <span class="dot" style="left:64%;top:34%">TOEIC</span>
+            <span class="dot" style="left:58%;top:22%">Versant</span>
+            <span class="dot" style="left:56%;top:44%">Duolingo</span>
+            <span class="dot" style="left:70%;top:46%">Oxford / LTE</span>
+            <span class="dot sp" style="left:28%;top:32%">Spica</span>
+            <span class="dot" style="left:40%;top:62%">SVAR / Emmersion</span>
+            <span class="dot" style="left:26%;top:72%">AI start-ups</span>
+            <span class="dot" style="left:10%;top:84%">EF SET (free)</span>
+          </div>
+          <p style="font-size:.85rem;color:var(--muted);margin:10px 0 0">Indicative positions based on the findings above, not measured data.</p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 style="color:var(--moss)">Spica's openings</h3>
+            <ul style="margin:0;padding-left:18px;font-size:.94rem">
+              <li><b>Price gap:</b> nothing sits between free-but-unproctored (EF SET) and $70+ proctored tests. Spica's 4-skill test at $15 is proctored, AI-scored and certified.</li>
+              <li><b>One platform for all five audiences:</b> most rivals focus on one, e.g. Duolingo on admissions or SVAR on BPO hiring.</li>
+              <li><b>BPO and hiring in India / SE Asia:</b> a large market led by Versant and SVAR. Pipplet's closure frees up customers.</li>
+              <li><b>17-language website</b> and modern features (SSO, SCIM, API) that older brands sell only to enterprise.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--error)">Spica's risks</h3>
+            <ul style="margin:0;padding-left:18px;font-size:.94rem">
+              <li><b>Recognition:</b> rivals have Pearson, Cambridge, ETS or 6,000+ institutions behind them. Spica has no "accepted by" list yet.</li>
+              <li><b>Proof of validity:</b> big players publish research on reliability and CEFR mapping. Buyers will ask for it.</li>
+              <li><b>Trust in AI scoring:</b> buyers need clear answers on how AI scores and when people check results.</li>
+              <li><b>Hidden prices:</b> Duolingo and EF show prices openly. "Price after sign-up" may lose individual buyers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 5 -->
+    <div class="stage" id="q1-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Implications for the website architecture</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Split the site by audience from the home page.</b> Pearson, ETS and the British Council all separate "Test takers" from "Organisations / HR". Spica already has both. Make it the first choice in the main menu and hero.</div></li>
+            <li><div><b>Make certificate verification and sharing a top-level feature.</b> Versant uses Credly badges. Keep <code>/certificate-check</code> in the header, and consider adding LinkedIn "Add to profile" and Open Badges.</div></li>
+            <li><div><b>Add a "Recognition &amp; validity" hub.</b> Include the CEFR mapping, research and reliability, how AI is used, an IELTS / TOEFL comparison table, and an "Organisations using Spica" list as it grows. This answers the biggest risk.</div></li>
+            <li><div><b>Put the free level test at the centre of the funnel.</b> EF SET shows free tests attract traffic. Spica's free test, leading to paid certificates, should be the main call to action for individuals.</div></li>
+            <li><div><b>Decide on price transparency.</b> At least show "from $6" for individuals. It's Spica's strongest advantage over $70+ competitors, and hiding it gives that advantage away. This needs an owner decision; currently <code>SHOW_PRICES = false</code>.</div></li>
+            <li><div><b>Add industry pages for BPO / contact centres and hiring.</b> This is where Versant and SVAR win. Include a sample report and a "how fast you get results" message.</div></li>
+            <li><div><b>Plan comparison and alternative pages for SEO</b>, such as "Spica vs Versant", "Duolingo alternative for employers" and "Pipplet alternative". Keep them factual and legally reviewed.</div></li>
+            <li><div><b>Keep a separate prep / practice area.</b> Rivals sell practice tests apart from certificates, and Spica's prep products fit that pattern.</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q1 summary:</b> Spica's closest rival is <b>Versant by Pearson</b>, followed by <b>Linguaskill</b>, <b>Duolingo English Test</b> and <b>TOEIC</b>. In hiring, it competes with <b>SVAR</b> and <b>Emmersion</b>. Spica's clearest opening is a <b>low-price, proctored, AI-scored 4-skill certificate</b> for all five audiences. Its biggest gap is <b>recognition and published validity evidence</b>. The website architecture should be built to close that gap.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q1)</h3>
+    <ol class="src">
+      <li><a href="https://www.pearson.com/languages/test-takers/versant-by-pearson/versant-by-pearson-english-certificate.html">Pearson: Versant by Pearson English Certificate</a></li>
+      <li><a href="https://pearson.com/languages/hr-professionals/versant.html">Pearson: Versant for HR professionals</a></li>
+      <li><a href="https://www.credly.com/org/pearson-english-language-learning/badge/versant-by-pearson-english-certificate-gse-49">Credly: Versant certificate badge</a></li>
+      <li><a href="https://www.talkdrill.com/blog/exams/bpo-english-tests/">TalkDrill: BPO English tests 2026</a></li>
+      <li><a href="https://www.talkdrill.com/blog/exams/bpo-english-tests/fees-booking-and-results/">TalkDrill: fees, booking and results</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Linguaskill">Wikipedia: Linguaskill</a></li>
+      <li><a href="https://www.ets.org/toeic/about/">ETS: About TOEIC</a></li>
+      <li><a href="https://www.ets.org/toeic/about/toeic-4-skills-test.html">ETS: TOEIC 4-skills</a></li>
+      <li><a href="https://www.britishcouncil.org/exam/english/aptis/aptis-test/for-employers/business">British Council: Aptis for business</a></li>
+      <li><a href="https://www.languagecert.org/fr/language-exams/english/languagecert-test-of-english-lte">LanguageCert: Test of English (LTE)</a></li>
+      <li><a href="https://turkiye.oup.com/products/oxford-test-of-english-reading">OUP store: Oxford Test of English</a></li>
+      <li><a href="https://thepienews.com/news/oup-unveils-new-mid-stakes-online-english-proficiency-test/">The PIE News: OUP online test</a></li>
+      <li><a href="https://www.coursera.org/articles/duolingo-english-test?isNewUser=true">Coursera: Duolingo English Test guide</a></li>
+      <li><a href="https://www.cialfo.co/blog/?p=1503">Cialfo: Complete guide to the DET (2026)</a></li>
+      <li><a href="https://wtop.com/news/2026/03/duolingo-english-test-for-u-s-college-admissions">WTOP: DET for US admissions</a></li>
+      <li><a href="https://efset.org/">EF SET</a> · <a href="https://efset.org/4-skill">EF SET 4-skill</a> · <a href="https://efset.org/faq">EF SET FAQ</a></li>
+      <li><a href="https://www.ef.com/cl/corporatelp/efset/">EF: English testing for companies</a></li>
+      <li><a href="https://eu.ixl.com/materials/us/press/Press_release__IXL_acquires_Emmersion_.pdf">IXL: IXL acquires Emmersion</a></li>
+      <li><a href="https://www.hireaiscore.com/vendors/emmersion">HireAIScore: Emmersion review</a></li>
+      <li><a href="https://hallo.ai/pipplet-discontinued-what-it-means-and-the-best-alternatives/">Hallo: Pipplet discontinued</a></li>
+      <li><a href="https://evalingo.ai/blog/best-language-assessment-tools-for-hiring">Evalingo: Language assessment tools 2026</a></li>
+      <li><a href="https://www.pipplet.com/languages/english">Pipplet: English tests</a></li>
+      <li><a href="https://pipplet.com/best-software/best-english-proficiency-tests-for-business">Pipplet: Top 17 English tests (pricing, third-party)</a></li>
+      <li><a href="https://testlify.com/talent-assessment-tools-for-testing-language-skills/">Testlify: Language assessment tools 2026</a></li>
+      <li><a href="https://preply.com/en/blog/b2b-english-language-proficiency-tests-for-companies/">Preply: English tests for companies 2026</a></li>
+      <li><a href="https://www.papora.com/business/blog/language-tests-for-hiring/">Papora: Language tests for hiring 2026</a></li>
+      <li><a href="https://www.preparebuddy.com/compare/best-language-proficiency-testing/">PrepareBuddy: AI language testing platforms</a></li>
+      <li><a href="https://xobin.com/blog/top-versant-alternatives-for-english-test/">Xobin: Versant alternatives 2026</a></li>
+      <li><a href="https://smalltalk2.me/blog/tpost/versant-test-alternative">SmallTalk2Me: Versant alternative</a></li>
+      <li><a href="https://speakshark.com/blog/versant-vs-speechx-vs-harver-bpo">SpeakShark: Versant vs Harver (BPO)</a></li>
+    </ol>
+  </section>
+
+  <!-- ================= Q2 ================= -->
+  <section class="q" id="q2">
+    <div class="qhead">
+      <div class="eyebrow">Question 2 · SEO keyword strategy</div>
+      <h2>Which keywords should the home page and the other important pages target?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q2 stages">
+      <a href="#q2-scope"><b>1</b>Scope</a><span class="sep">→</span>
+      <a href="#q2-sources"><b>2</b>Sources</a><span class="sep">→</span>
+      <a href="#q2-findings"><b>3</b>Findings</a><span class="sep">→</span>
+      <a href="#q2-analysis"><b>4</b>Keyword map</a><span class="sep">→</span>
+      <a href="#q2-impl"><b>5</b>Implications</a>
+    </nav>
+
+    <!-- Stage 1 -->
+    <div class="stage" id="q2-scope">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>Scope</h3>
+        <div class="card">
+          <div class="grid3">
+            <div><h4>Pages</h4><p style="font-size:.92rem;margin:0">Home, the 6 test pages, the Levels pages, the 5 solution pages, Pricing, Certificate check, and the resource pages. Also the new pages proposed in Q1.</p></div>
+            <div><h4>Markets</h4><p style="font-size:.92rem;margin:0">USA &amp; Global English-language search first (Tier 1, see Q3), then India and SE Asia, then the site's 16 other languages.</p></div>
+            <div><h4>Rule</h4><p style="font-size:.92rem;margin:0"><b>One primary keyword per page</b>, so pages don't compete with each other, plus 3–6 secondary keywords and close variants.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 2 -->
+    <div class="stage" id="q2-sources">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Sources &amp; method</h3>
+        <div class="card">
+          <ul style="margin:0;padding-left:18px">
+            <li><b>Site audit</b> of the current page titles, H1s and language handling in <code>website/app</code></li>
+            <li><b>Search results check</b> for the main topics, to see which sites rank and what searchers want: individuals, employers, schools, BPO</li>
+            <li><b>Competitor wording</b> from Q1: how Pearson, Cambridge, EF, Duolingo and TestGorilla name their pages</li>
+            <li>Keywords grouped by <b>search intent</b> and matched to one page each</li>
+          </ul>
+        </div>
+        <div class="note"><b>Limit:</b> no paid SEO tool (Semrush, Ahrefs) was available, so <b>search volumes are not measured</b>. The one confirmed figure: "duolingo english test" gets about 33,100 US searches a month (seodata.dev, June 2026). That shows how much search traffic goes to brand names. Difficulty below is <b>estimated</b> from who ranks today. Check the final list in Google Keyword Planner or Semrush before copywriting starts. It takes about half a day.</div>
+      </div>
+    </div>
+
+    <!-- Stage 3 -->
+    <div class="stage" id="q2-findings">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Findings</h3>
+
+        <h4>A. Current website: SEO problems to fix</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Issue</th><th>Where</th><th>Impact</th></tr></thead>
+            <tbody>
+              <tr><td><b>Translations can't be found by Google.</b> The language is chosen by a cookie on the same URL, so Google only ever sees the English version.</td><td><code>components/LanguageSwitcher.tsx</code></td><td><span class="tag hot">Critical</span></td></tr>
+              <tr><td>The home page title and H1 contain no search terms: "Measure, build and certify English" / "Measure English. Build it. Certify it."</td><td><code>app/(site)/page.tsx</code></td><td><span class="tag hot">High</span></td></tr>
+              <tr><td>Page titles are one generic word, e.g. "About", "FAQ", "Demo", "Developers", "Check a certificate"</td><td>All <code>page.tsx</code> metadata</td><td><span class="tag hot">High</span></td></tr>
+              <tr><td>The free level test has no landing page. It goes straight to the app's sign-up.</td><td><code>lib/site.ts</code></td><td><span class="tag warn">Medium</span></td></tr>
+              <tr><td>There are no pages for BPO / hiring, comparisons, or a blog, where winnable keywords are</td><td>—</td><td><span class="tag warn">Medium</span></td></tr>
+              <tr><td>Indexing is switched off (expected before launch)</td><td><code>NEXT_PUBLIC_ALLOW_INDEXING</code></td><td><span class="tag">Launch task</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-top:18px">B. Who ranks today, by topic</h4>
+        <div class="grid3">
+          <div class="player"><h4>Free level test <span class="tag hot">Hard</span></h4><div class="by">EF SET, British Council, Tracktest, Sprachcaffe</div><ul><li>Big brands with free tests. Win with long-tail terms: "4 skills", "speaking", "with certificate".</li></ul></div>
+          <div class="player"><h4>Employer / hiring <span class="tag warn">Medium</span></h4><div class="by">Cambridge Linguaskill, TestGorilla, Tracktest, Criteria, Bryq</div><ul><li>Pages are mostly vendor landing pages and blogs. A focused page can compete.</li></ul></div>
+          <div class="player"><h4>Placement for schools <span class="tag warn">Medium–Hard</span></h4><div class="by">Oxford, Cambridge, Pearson, telc, Tracktest</div><ul><li>Established publishers. Target "online" and "for language schools" variants.</li></ul></div>
+          <div class="player"><h4>BPO / Versant alternative <span class="tag" style="background:var(--moss-soft);color:var(--moss)">Winnable</span></h4><div class="by">TalkDrill, Xobin, SmallTalk2Me, SpeakShark</div><ul><li>Mostly small blogs and start-ups. This is the best near-term opportunity.</li></ul></div>
+          <div class="player"><h4>CEFR levels (A1–C2) <span class="tag warn">Medium</span></h4><div class="by">Cambridge, EF, British Council, Council of Europe</div><ul><li>High-volume informational terms. Spica's level pages can rank for long-tail "what can a B2 speaker do at work".</li></ul></div>
+          <div class="player"><h4>Brand terms <span class="tag hot">Don't target directly</span></h4><div class="by">Duolingo, IELTS, TOEFL, Versant</div><ul><li>Large volumes, but only reachable through comparison and score-conversion pages.</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 4 -->
+    <div class="stage" id="q2-analysis">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Keyword map</h3>
+
+        <div class="card" style="border:2px solid var(--clay)">
+          <div class="note" style="margin-top:0"><b>Updated decision (1 Dec 2026):</b> the home page now targets the lower-competition platform keyword <b>"AI English assessment platform"</b>. Big brands rank for "test" keywords; "platform" searches are ranked mostly by mid-size vendors (SmallTalk2Me, iMocha, Tracktest, Voxy). "Online English proficiency test" moves to secondary in the first paragraph, and "free English level test" stays on <code>/free-english-test</code>. The original analysis is kept below for reference.</div>
+          <div class="eyebrow">Home page · spica.edstellar.com (original analysis)</div>
+          <div class="grid2" style="margin-top:6px">
+            <div>
+              <h4>Primary keyword</h4>
+              <p style="font:600 1.25rem Outfit,sans-serif;color:var(--clay-deep);margin:0 0 12px">online English proficiency test</p>
+              <h4>Secondary keywords</h4>
+              <p style="font-size:.93rem">English test with certificate · CEFR English test · AI English test · English level test online · English speaking test online · English assessment for companies</p>
+              <h4>Brand</h4>
+              <p style="font-size:.93rem;margin:0">Spica English test · Spica by Edstellar · Spica certificate</p>
+            </div>
+            <div>
+              <h4>Why this primary</h4>
+              <p style="font-size:.93rem">It's the one phrase that fits <b>all five audiences</b> and has buying intent. "Free English test" is too crowded for a new site and should go on its own page. Brand searches will grow over time.</p>
+              <h4>Suggested title tag (55 chars)</h4>
+              <p class="mono" style="background:var(--paper-warm);padding:8px 10px;border-radius:10px">Online English Proficiency Test with Certificate | Spica</p>
+              <h4>Suggested meta description</h4>
+              <p style="font-size:.9rem;background:var(--paper-warm);padding:8px 10px;border-radius:10px;margin:0">Test all four English skills online. Get your CEFR level (A1–C2) and a proctored certificate anyone can verify. For individuals, companies, recruiters and universities.</p>
+            </div>
+          </div>
+          <div class="note good" style="margin-bottom:0"><b>H1:</b> keep the slogan, but put the keyword inside the H1, e.g. <i>"Online English proficiency test. Measure it. Build it. Certify it."</i> Or keep the slogan visually and add a small eyebrow above it: <i>"Online English test · CEFR A1–C2 · Certified"</i>.</div>
+        </div>
+
+        <h4 style="margin-top:18px">All important pages</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Page</th><th>Primary keyword</th><th>Secondary keywords</th><th>Intent</th><th>Difficulty (est.)</th><th>Priority</th></tr></thead>
+            <tbody>
+              <tr class="group"><td colspan="6">Tests</td></tr>
+              <tr><td class="mono">/tests</td><td><b>online English tests</b></td><td>types of English tests · English test for work and study · compare English tests</td><td>Compare</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/tests/english-4-skills-essentials</td><td><b>4 skills English test</b></td><td>speaking listening reading writing test · full English proficiency test online · English test with certificate</td><td>Buy</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/tests/english-placement</td><td><b>English placement test online</b></td><td>English placement test for language schools · CEFR placement test · placement test for universities</td><td>Buy (B2B)</td><td>Med–Hard</td><td>P1</td></tr>
+              <tr><td class="mono">/tests/professional-english</td><td><b>business English test</b></td><td>workplace English test · professional English assessment · English test for professionals · email writing test</td><td>Buy</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/tests/speaking-and-listening</td><td><b>English speaking test online</b></td><td>spoken English test · English listening test · AI speaking test · English fluency test</td><td>Buy</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/tests/writing</td><td><b>English writing test online</b></td><td>English writing assessment · business email writing test · typing and grammar test</td><td>Buy</td><td>Low–Med</td><td>P2</td></tr>
+              <tr><td class="mono">/tests/level-tests</td><td><b>CEFR level test</b></td><td>A1 / A2 / B1 / B2 / C1 / C2 English test · B2 English test online · English level certificate</td><td>Buy</td><td>Medium</td><td>P1</td></tr>
+
+              <tr class="group"><td colspan="6">Levels (informational, bring in learners)</td></tr>
+              <tr><td class="mono">/levels</td><td><b>CEFR English levels</b></td><td>English levels A1 to C2 · CEFR levels explained · what is my English level</td><td>Learn</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/levels/b2 (and each level)</td><td><b>B2 English level</b> <span class="u">(A1…C2)</span></td><td>what is B2 level English · B2 level test · B2 vs C1 · B2 English for jobs</td><td>Learn</td><td>Medium</td><td>P1</td></tr>
+
+              <tr class="group"><td colspan="6">Solutions</td></tr>
+              <tr><td class="mono">/solutions/companies</td><td><b>English assessment for employees</b></td><td>corporate English test · English test for companies · employee language assessment · English training needs analysis</td><td>Buy (B2B)</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/solutions/recruiters</td><td><b>pre-employment English test</b></td><td>English test for hiring · English assessment for recruitment · candidate English screening · English test for job applicants</td><td>Buy (B2B)</td><td>Medium</td><td>P1</td></tr>
+              <tr><td class="mono">/solutions/universities</td><td><b>English test for universities</b></td><td>English placement test for universities · English exit test · English assessment for international students</td><td>Buy (B2B)</td><td>Med–Hard</td><td>P2</td></tr>
+              <tr><td class="mono">/solutions/training-providers</td><td><b>English test for language schools</b></td><td>CEFR assessment for training providers · branded English test · English progress test</td><td>Buy (B2B)</td><td>Medium</td><td>P2</td></tr>
+              <tr><td class="mono">/solutions/individuals</td><td><b>English certificate online</b></td><td>English test for job application · prove my English level · test my English level · English certificate for CV</td><td>Buy</td><td>Medium</td><td>P1</td></tr>
+
+              <tr class="group"><td colspan="6">Trust, results &amp; support</td></tr>
+              <tr><td class="mono">/certificate-check</td><td><b>verify English certificate</b></td><td>English certificate verification · Spica certificate check · check English test result</td><td>Do</td><td>Low</td><td>P1</td></tr>
+              <tr><td class="mono">/understanding-your-score</td><td><b>English test score meaning</b></td><td>CEFR score conversion · CEFR to IELTS · 10–90 English score · GSE to CEFR</td><td>Learn</td><td>Medium</td><td>P2</td></tr>
+              <tr><td class="mono">/test-quality</td><td><b>English test validity and reliability</b></td><td>is an online English test accurate · CEFR alignment · fair English test</td><td>Trust</td><td>Low</td><td>P2</td></tr>
+              <tr><td class="mono">/how-ai-is-used</td><td><b>AI English test</b></td><td>AI scoring English speaking · is AI English scoring accurate · AI English assessment</td><td>Trust</td><td>Low–Med</td><td>P2</td></tr>
+              <tr><td class="mono">/security</td><td><b>proctored English test online</b></td><td>secure online English test · remote proctoring English test · ID-verified English test</td><td>Trust</td><td>Low</td><td>P2</td></tr>
+              <tr><td class="mono">/how-to-take-a-test</td><td><b>how to take an online English test</b></td><td>online English test requirements · microphone and camera check · English test tips</td><td>Learn</td><td>Low</td><td>P3</td></tr>
+              <tr><td class="mono">/pricing</td><td><b>English test price</b></td><td>English certificate cost · English test for companies pricing · cheapest English certificate</td><td>Buy</td><td>Low</td><td>P2</td></tr>
+              <tr><td class="mono">/developers</td><td><b>English test API</b></td><td>language assessment API · English proficiency API · SCIM SSO assessment</td><td>Buy (tech)</td><td>Low</td><td>P3</td></tr>
+              <tr><td class="mono">/demo</td><td><b>English assessment demo</b></td><td>English test free trial for companies · sample English test report</td><td>Buy (B2B)</td><td>Low</td><td>P2</td></tr>
+              <tr><td class="mono">/faq · /help</td><td><b>Spica English test FAQ</b></td><td>brand + question terms, e.g. "how long is the Spica test"</td><td>Support</td><td>Low</td><td>P3</td></tr>
+
+              <tr class="group"><td colspan="6">New pages recommended (from Q1 + Q2)</td></tr>
+              <tr><td class="mono">/free-english-test</td><td><b>free English level test</b></td><td>free English test with result · free CEFR test · test my English free · free 4 skills English test</td><td>Do</td><td>Hard</td><td>P1</td></tr>
+              <tr><td class="mono">/solutions/bpo-contact-centres</td><td><b>BPO English test</b></td><td>call centre English assessment · voice test for BPO · spoken English test for BPO hiring · Versant test alternative</td><td>Buy (B2B)</td><td>Low–Med</td><td>P1</td></tr>
+              <tr><td class="mono">/recognition</td><td><b>Spica English test recognition</b></td><td>who accepts Spica · Spica certificate accepted by · CEFR certificate for employers</td><td>Trust</td><td>Low</td><td>P1</td></tr>
+              <tr><td class="mono">/compare/spica-vs-versant</td><td><b>Versant alternative</b></td><td>Versant vs Spica · Versant test online alternative</td><td>Compare</td><td>Low–Med</td><td>P2</td></tr>
+              <tr><td class="mono">/compare/duolingo-english-test-alternative</td><td><b>Duolingo English Test alternative for employers</b></td><td>Duolingo English Test vs Spica · cheaper English certificate</td><td>Compare</td><td>Medium</td><td>P2</td></tr>
+              <tr><td class="mono">/compare/pipplet-alternative</td><td><b>Pipplet alternative</b></td><td>Pipplet replacement · Pipplet discontinued</td><td>Compare</td><td>Low</td><td>P2</td></tr>
+              <tr><td class="mono">/compare/english-tests</td><td><b>IELTS vs TOEFL vs Duolingo vs Spica</b></td><td>English test comparison · which English test should I take</td><td>Compare</td><td>Hard</td><td>P3</td></tr>
+              <tr><td class="mono">/blog</td><td><b>Topic clusters</b></td><td>CEFR to IELTS conversion · B2 vs C1 · English level for jobs · how to improve English speaking · English level needed for BPO</td><td>Learn</td><td>Mixed</td><td>P2</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0">Priority: P1 = before or at launch · P2 = first 3 months · P3 = later. Difficulty is estimated from who ranks today. Validate volumes before final copy.</p>
+        </div>
+
+        <h4 style="margin-top:18px">Suggested title tags for the P1 pages</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Page</th><th>Title tag (≤ 60 characters)</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">/</td><td>Online English Proficiency Test with Certificate | Spica</td></tr>
+              <tr><td class="mono">/free-english-test</td><td>Free English Level Test (CEFR A1–C2) | Spica</td></tr>
+              <tr><td class="mono">/tests</td><td>Online English Tests for Work and Study | Spica</td></tr>
+              <tr><td class="mono">/tests/english-4-skills-essentials</td><td>4 Skills English Test: Speaking, Listening, Reading, Writing</td></tr>
+              <tr><td class="mono">/tests/english-placement</td><td>Online English Placement Test for Schools | Spica</td></tr>
+              <tr><td class="mono">/tests/professional-english</td><td>Business English Test for the Workplace | Spica</td></tr>
+              <tr><td class="mono">/tests/speaking-and-listening</td><td>English Speaking Test Online, AI-Scored | Spica</td></tr>
+              <tr><td class="mono">/tests/level-tests</td><td>CEFR Level Tests A1 to C2 with Certificate | Spica</td></tr>
+              <tr><td class="mono">/levels</td><td>CEFR English Levels A1 to C2 Explained | Spica</td></tr>
+              <tr><td class="mono">/solutions/companies</td><td>English Assessment for Employees | Spica for Companies</td></tr>
+              <tr><td class="mono">/solutions/recruiters</td><td>Pre-Employment English Test for Hiring | Spica</td></tr>
+              <tr><td class="mono">/solutions/bpo-contact-centres</td><td>BPO English Test for Call Centre Hiring | Spica</td></tr>
+              <tr><td class="mono">/solutions/individuals</td><td>Online English Certificate to Prove Your Level | Spica</td></tr>
+              <tr><td class="mono">/certificate-check</td><td>Verify a Spica English Certificate</td></tr>
+              <tr><td class="mono">/recognition</td><td>Spica English Test Recognition and Validity</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-top:18px">Other languages: starting keywords for the home page</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Language</th><th>Primary (home)</th><th>Secondary</th></tr></thead>
+            <tbody>
+              <tr><td>Spanish</td><td>test de nivel de inglés online</td><td>certificado de inglés online · examen de inglés con certificado</td></tr>
+              <tr><td>Portuguese</td><td>teste de nível de inglês online</td><td>certificado de inglês online · teste de inglês para empresas</td></tr>
+              <tr><td>French</td><td>test d'anglais en ligne</td><td>test de niveau d'anglais · certificat d'anglais en ligne</td></tr>
+              <tr><td>German</td><td>Englischtest online mit Zertifikat</td><td>Englisch Einstufungstest · Englischtest für Unternehmen</td></tr>
+              <tr><td>Italian</td><td>test di inglese online con certificato</td><td>test livello inglese · certificazione inglese online</td></tr>
+              <tr><td>Polish</td><td>test z angielskiego online</td><td>test poziomu angielskiego · certyfikat z angielskiego online</td></tr>
+              <tr><td>Dutch</td><td>Engelse test online</td><td>Engels niveau test · Engels certificaat online</td></tr>
+              <tr><td>Japanese</td><td>英語力テスト オンライン</td><td>英語 レベルチェック · 英語 スピーキングテスト</td></tr>
+              <tr><td>Chinese</td><td>英语水平测试 在线</td><td>英语等级证书 · 英语口语测试</td></tr>
+              <tr><td>Arabic</td><td>اختبار مستوى اللغة الإنجليزية</td><td>شهادة لغة إنجليزية أونلاين</td></tr>
+              <tr><td>Vietnamese</td><td>kiểm tra trình độ tiếng Anh online</td><td>chứng chỉ tiếng Anh online</td></tr>
+              <tr><td>Hindi / Telugu</td><td colspan="2">Indian users mostly search in English. Use the English keywords and add India terms: "online English test India", "English speaking test for jobs".</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0">Starting points only. A native speaker and a keyword tool check are needed per language. The Nordic languages (da, sv, nb, fi) follow the same pattern: "engelsk niveautest", "engelska nivåtest", "englannin tasotesti".</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 5 -->
+    <div class="stage" id="q2-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Implications for the website architecture</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Give each language its own URL</b> (<code>/es/</code>, <code>/fr/</code>, <code>/de/</code>…) with <code>hreflang</code> tags and per-language sitemaps. Without this, 16 of the 17 translations bring <b>zero</b> search traffic. This is the most important change before launch.</div></li>
+            <li><div><b>Add the new P1 pages:</b> <code>/free-english-test</code>, <code>/solutions/bpo-contact-centres</code> and <code>/recognition</code>. Plan <code>/compare/*</code> and <code>/blog</code> for the first 3 months; these belong in the CMS.</div></li>
+            <li><div><b>Change the title template</b> from "About | Spica by Edstellar" to "<i>Primary keyword</i> | Spica", and give every page its own meta description.</div></li>
+            <li><div><b>Make the Levels pages SEO pillars.</b> Each level page links to the matching Level test, and each test links back to its levels. Solution pages link to their recommended tests.</div></li>
+            <li><div><b>Use keyword-friendly URLs</b>, which are already mostly good. Keep them short and in English on all language versions, or translate the slugs. Decide once and never change them after launch.</div></li>
+            <li><div><b>Add structured data:</b> Organization, BreadcrumbList, FAQPage (FAQ and test pages), Product/Offer (if prices are shown), and EducationalOccupationalCredential for the certificate.</div></li>
+            <li><div><b>Measure from day one:</b> Google Search Console per language, rank tracking for the P1 keywords, and a review after 90 days to adjust the map with real data.</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q2 summary:</b> The home page should target <b>"online English proficiency test"</b>, supported by "English test with certificate" and "CEFR English test". Each important page gets one primary keyword: <b>4 skills English test</b>, <b>English placement test online</b>, <b>business English test</b>, <b>English speaking test online</b>, <b>pre-employment English test</b>, <b>English assessment for employees</b>, <b>free English level test</b>, and so on. The quickest wins are <b>BPO / Versant-alternative</b> terms and <b>certificate verification</b>. The biggest technical fix is <b>separate URLs for each language</b>.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q2)</h3>
+    <ol class="src">
+      <li><a href="https://www.seodata.dev/keyword/english-proficiency-test-duolingo">seodata.dev: "english proficiency test duolingo" volume data</a></li>
+      <li><a href="https://efset.org/">EF SET</a> · <a href="https://www.ef.com/wwen/blog/language/english-self-assessment-tools/">EF: self-assessment tools</a></li>
+      <li><a href="https://englishonline.britishcouncil.org/free-english-level-test-cefr/">British Council: free English level test</a></li>
+      <li><a href="https://www.britishcouncil.in/exam/englishscore">British Council India: EnglishScore</a></li>
+      <li><a href="https://tracktest.eu/">Tracktest: English test with certificate</a> · <a href="https://tracktest.eu/english-for-companies/">for companies</a> · <a href="https://tracktest.eu/english-for-schools/">for schools</a></li>
+      <li><a href="https://www.englishradar.com/english-test/">EnglishRadar: free online English test</a></li>
+      <li><a href="https://www.sprachcaffe.com/english/language-test/english-test.htm">Sprachcaffe: English level test</a></li>
+      <li><a href="https://testgorilla.com/blog/english-test-for-employment">TestGorilla: English test for employment</a></li>
+      <li><a href="https://cambridgeenglish.org/exams-and-tests/linguaskill/information-for-employers">Cambridge: Linguaskill for employers</a></li>
+      <li><a href="https://criteriacorp.com/assess/skills/english-language-proficiency-test-clpt">Criteria: CLPT</a></li>
+      <li><a href="https://www.bryq.com/test-library/english">Bryq: English test</a></li>
+      <li><a href="https://preply.com/en/blog/b2b-english-language-proficiency-tests-for-companies">Preply: English tests for companies</a></li>
+      <li><a href="https://www.pearson.com/english/assessment/level-test.html">Pearson: Level Test</a></li>
+      <li><a href="https://www.cambridgeenglish.org/find-a-centre/exam-centres/support-for-centres/placing-students-in-the-right-exam/">Cambridge: placing students in the right exam</a></li>
+      <li><a href="https://www.talkdrill.com/blog/exams/bpo-english-tests/">TalkDrill: BPO English tests 2026</a></li>
+      <li><a href="https://xobin.com/blog/top-versant-alternatives-for-english-test/">Xobin: Versant alternatives</a></li>
+      <li><a href="https://smalltalk2.me/blog/tpost/versant-test-alternative">SmallTalk2Me: Versant alternative</a></li>
+      <li><a href="https://hallo.ai/pipplet-discontinued-what-it-means-and-the-best-alternatives/">Hallo: Pipplet discontinued</a></li>
+    </ol>
+  </section>
+
+  <!-- ================= Q3 ================= -->
+  <section class="q" id="q3">
+    <div class="qhead">
+      <div class="eyebrow">Question 3 · Target audience</div>
+      <h2>Who is Spica's target audience? Their profile tree</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q3 stages">
+      <a href="#q3-scope"><b>1</b>Scope</a><span class="sep">→</span>
+      <a href="#q3-sources"><b>2</b>Sources</a><span class="sep">→</span>
+      <a href="#q3-findings"><b>3</b>Profile tree</a><span class="sep">→</span>
+      <a href="#q3-analysis"><b>4</b>Profiles &amp; priority</a><span class="sep">→</span>
+      <a href="#q3-impl"><b>5</b>Implications</a>
+    </nav>
+
+    <div class="stage" id="q3-scope">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>Scope</h3>
+        <div class="card">
+          <p style="margin:0">Map <b>everyone who visits, buys, uses or checks</b> Spica: who pays, who runs it day to day, who takes the test, and who reads the result. In B2B these are usually <b>different people</b>, and the website has to persuade each of them.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+            <span class="role buy">Buyer</span><span style="font-size:.85rem;color:var(--muted)">decides and pays</span>
+            <span class="role adm">Admin</span><span style="font-size:.85rem;color:var(--muted)">runs it day to day</span>
+            <span class="role use">Test taker</span><span style="font-size:.85rem;color:var(--muted)">takes the test</span>
+            <span class="role inf">Influencer / checker</span><span style="font-size:.85rem;color:var(--muted)">approves, reads or verifies</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q3-sources">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Sources &amp; method</h3>
+        <div class="card">
+          <ul style="margin:0;padding-left:18px">
+            <li><b>Spica itself:</b> the five solution pages (<code>website/lib/solutions.ts</code>), the user roles in the app (learner, candidate, manager, recruiter, org admin, staff), the 30-day pilot of 10 licences, and the 15% education discount</li>
+            <li><b>Markets</b> from the price list currencies: INR, USD, EUR, GBP, AED, SGD (India, USA, Europe, UK, UAE / Middle East, Singapore / SE Asia)</li>
+            <li><b>Q1 and Q2:</b> where competitors win (BPO hiring in India and the Philippines, admissions) and what people search for</li>
+            <li><b>Edstellar:</b> corporate training in 100+ countries, which gives Spica an existing client base and sales channel</li>
+          </ul>
+        </div>
+        <div class="note"><b>Status:</b> these profiles are <b>working hypotheses</b> built from the product and the market. Confirm them with 5–8 short interviews per Tier 1 group, and with analytics after launch.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q3-findings">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Profile tree</h3>
+        <div class="card" style="overflow-x:auto">
+          <span class="tree-root">Spica audience</span>
+          <ul class="tree">
+            <li><span class="tn l1">A. Individuals (B2C) <small>pay for themselves · Tier 1</small></span>
+              <ul>
+                <li><span class="tn l2">A1 · Job seekers &amp; graduates <span class="role use">Test taker</span><span class="role buy">Buyer</span></span></li>
+                <li><span class="tn l2">A2 · Working professionals <small>promotion, international roles</small><span class="role use">Test taker</span><span class="role buy">Buyer</span></span></li>
+                <li><span class="tn l2">A3 · BPO / contact-centre applicants <small>preparing for voice screens</small><span class="role use">Test taker</span></span></li>
+                <li><span class="tn l2">A4 · Students 18+ <small>internships, placements, CV</small><span class="role use">Test taker</span></span></li>
+                <li><span class="tn l2">A5 · Self-learners <small>"what's my level?", free test</small><span class="role use">Test taker</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">B. Organisations (B2B) <small>buyer ≠ test taker</small></span>
+              <ul>
+                <li><span class="tn l2">B1 · Companies: training &amp; development <small>Tier 1</small></span>
+                  <ul>
+                    <li><span class="tn">Head of L&amp;D / HR / CHRO <span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">L&amp;D coordinator / org admin <span class="role adm">Admin</span></span></li>
+                    <li><span class="tn">Team manager <small>sees own batch</small><span class="role inf">Influencer</span></span></li>
+                    <li><span class="tn">Employee learner <span class="role use">Test taker</span></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">B2 · Recruiters &amp; hiring teams <small>Tier 1</small></span>
+                  <ul>
+                    <li><span class="tn">Talent acquisition lead <span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">Recruiter / staffing agency / RPO <span class="role adm">Admin</span><span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">Hiring manager <small>gets shared report</small><span class="role inf">Influencer</span></span></li>
+                    <li><span class="tn">Candidate <small>no account needed</small><span class="role use">Test taker</span></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">B3 · BPO &amp; contact centres <small>high-volume hiring · Tier 1</small></span>
+                  <ul>
+                    <li><span class="tn">Head of workforce / TA <span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">Recruitment ops, training &amp; QA leads <span class="role adm">Admin</span></span></li>
+                    <li><span class="tn">Voice-agent candidates &amp; new hires <span class="role use">Test taker</span></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">B4 · Training providers &amp; language schools <small>Tier 2</small></span>
+                  <ul>
+                    <li><span class="tn">Owner / academic director <span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">Trainers <span class="role adm">Admin</span></span></li>
+                    <li><span class="tn">Their corporate clients <small>want proof of results</small><span class="role inf">Influencer</span></span></li>
+                    <li><span class="tn">Course learners <span class="role use">Test taker</span></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">B5 · Universities &amp; colleges <small>Tier 2</small></span>
+                  <ul>
+                    <li><span class="tn">Director of admissions / language centre <span class="role buy">Buyer</span></span></li>
+                    <li><span class="tn">Placement office, faculty <span class="role adm">Admin</span></span></li>
+                    <li><span class="tn">Applicants &amp; students <span class="role use">Test taker</span></span></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><span class="tn l1">C. Gatekeepers <small>approve the purchase, never use the product</small></span>
+              <ul>
+                <li><span class="tn">IT &amp; security <small>SSO, SCIM, data location</small><span class="role inf">Influencer</span></span></li>
+                <li><span class="tn">Data protection / legal <small>DPA, biometric consent, DPDP / GDPR</small><span class="role inf">Influencer</span></span></li>
+                <li><span class="tn">Procurement &amp; finance <small>invoices, GST, licences</small><span class="role inf">Influencer</span></span></li>
+                <li><span class="tn">Developers <small>API, webhooks, HR system links</small><span class="role inf">Influencer</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">D. Verifiers <small>read results, don't pay</small></span>
+              <ul>
+                <li><span class="tn">Employers checking a candidate's certificate <span class="role inf">Checker</span></span></li>
+                <li><span class="tn">Universities checking an applicant's level <span class="role inf">Checker</span></span></li>
+                <li><span class="tn">LinkedIn viewers of a shared certificate <span class="role inf">Checker</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">E. Channel partners <small>bring customers · Tier 2</small></span>
+              <ul>
+                <li><span class="tn">Edstellar sales team &amp; existing training clients <small>cross-sell</small></span></li>
+                <li><span class="tn">Resellers &amp; affiliates <small>demo licences via spica.partners@</small></span></li>
+                <li><span class="tn">HR-tech / ATS platforms <small>integrations</small></span></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <h4 style="margin-top:18px">Target markets</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Market</th><th>Why</th><th>Main groups</th><th>Priority</th></tr></thead>
+            <tbody>
+              <tr><td><b>USA &amp; Global</b> <span class="tag hot">Primary</span></td><td>Edstellar Inc. is registered in Texas, USA; everyone pays in USD by card (owner decision, 20 Nov 2026); Edstellar's corporate clients are in 100+ countries; the English website serves every country</td><td>B1, B2, A2, A1, B4, B5, E</td><td><span class="tag hot">Tier 1</span></td></tr>
+              <tr><td><b>India</b></td><td>GST invoices built in; largest BPO and graduate job market; Versant / SVAR market (Q1)</td><td>A1, A3, B2, B3, B1</td><td><span class="tag">Tier 2</span></td></tr>
+              <tr><td><b>Philippines &amp; SE Asia (incl. Singapore)</b></td><td>Large contact-centre industry; SGD in price list</td><td>A3, B3, B2</td><td><span class="tag">Tier 2</span></td></tr>
+              <tr><td><b>Middle East (UAE)</b></td><td>AED pricing; multinational workforce; Arabic website</td><td>B1, B2, A2</td><td><span class="tag">Tier 3</span></td></tr>
+              <tr><td><b>Europe &amp; UK</b></td><td>EUR / GBP pricing; 10 European website languages; corporate L&amp;D</td><td>B1, B4, B5</td><td><span class="tag">Tier 3</span></td></tr>
+              <tr><td><b>Japan, China, Vietnam, LatAm</b></td><td>Website languages exist; strong English-testing culture (TOEIC)</td><td>A2, B1, B4</td><td><span class="tag">Tier 4</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q3-analysis">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Profiles &amp; priority</h3>
+        <p style="color:var(--muted);font-size:.93rem">Click a profile to open it. Each one links to the keywords (Q2) and the website pages it needs.</p>
+
+        <details class="persona" open>
+          <summary>A1 · The job seeker / graduate <span class="tag hot">Tier 1</span><span class="role use">Test taker</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>21–30, non-native English speakers worldwide: in the USA and global job markets first, then India, the Philippines, the Middle East and LatAm. Graduate or early-career, applying for client-facing, IT or BPO jobs. Browses on a phone.</p></div>
+            <div><h4>Goal</h4><p>Show employers a trusted English level quickly and cheaply, on their CV and LinkedIn.</p></div>
+            <div><h4>Pains</h4><ul><li>IELTS / TOEFL cost $200+ and are built for visas</li><li>Free tests (EF SET) aren't trusted by employers</li><li>Nervous about speaking tests</li></ul></div>
+            <div><h4>Searches (Q2)</h4><p>English certificate online · free English level test · English speaking test for jobs · B2 English level</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Free test page, a visible price ("from $6")</li><li>Sample certificate, LinkedIn sharing</li><li>"How to take a test", practice</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Start free</b>, then upgrade to the certified test. Very price sensitive.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>A2 · The working professional <span class="tag">Tier 2</span><span class="role use">Test taker</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>28–45, mid-career, aiming for promotion, an international team or a move abroad (not a visa).</p></div>
+            <div><h4>Goal</h4><p>Prove workplace English (emails, meetings) and improve weak skills.</p></div>
+            <div><h4>Pains</h4><p>Little time; wants a test about work, not academic essays.</p></div>
+            <div><h4>Searches</h4><p>business English test · professional English certificate · improve English speaking for work</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Professional English test page</li><li>Prep plans, level pages ("what a B2 can do at work")</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Start free</b> → monthly prep access → certificate. Less price sensitive.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>A3 · The BPO / voice-role applicant <span class="tag hot">Tier 1</span><span class="role use">Test taker</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>19–28, India and the Philippines. Applying to contact centres; often already sent a Versant / SVAR-style test.</p></div>
+            <div><h4>Goal</h4><p>Pass the employer's spoken-English screen first time.</p></div>
+            <div><h4>Pains</h4><p>Doesn't know the test format; accent and fluency worries; little money.</p></div>
+            <div><h4>Searches</h4><p>Versant test practice · BPO English test · spoken English test online</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Speaking &amp; Listening test page, free practice</li><li>"Invited to a Spica test?" help page</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Practise free</b>. Often arrives through an employer invitation (B3).</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B1 · Head of L&amp;D / HR at a company <span class="tag hot">Tier 1</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>Mid-size to large employers with global clients or teams; IT services, consulting, shared services. Many are already Edstellar training clients.</p></div>
+            <div><h4>Goal</h4><p>Find who needs English training, run it, and <b>prove it worked</b> to leadership.</p></div>
+            <div><h4>Pains</h4><ul><li>Courses show attendance, not improvement</li><li>Many tools: one to test, one to train, one to report</li></ul></div>
+            <div><h4>Searches</h4><p>English assessment for employees · corporate English test · English training needs analysis</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Companies page, sample team report, case study</li><li>Licence pricing / quote, <b>30-day pilot (10 licences)</b></li><li>Security &amp; data pack for IT and legal (C)</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Book a demo</b> or <b>start a pilot</b>. Decides together with IT, legal and procurement.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B1 · L&amp;D coordinator / org admin, and team managers <span class="tag">Tier 1</span><span class="role adm">Admin</span><span class="role inf">Influencer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>The people who run Spica daily after the purchase: inviting staff, assigning licences, chasing reminders, reading team reports.</p></div>
+            <div><h4>Goal</h4><p>Little admin work; clear progress by team.</p></div>
+            <div><h4>Pains</h4><p>Manual spreadsheets, people who never start, reports that take hours.</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Help centre guides for organisations</li><li>Bulk upload, SSO / SCIM, reminders explained</li></ul></div>
+            <div><h4>Influence</h4><p>Often asked to "find a tool"; writes the shortlist for the buyer.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B2 · Talent acquisition lead / recruiter <span class="tag hot">Tier 1</span><span class="role buy">Buyer</span><span class="role adm">Admin</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>In-house TA teams, staffing agencies and RPOs hiring for English-facing roles.</p></div>
+            <div><h4>Goal</h4><p>Only interview candidates whose English fits the role; fill roles faster.</p></div>
+            <div><h4>Pains</h4><ul><li>Wasted interviews</li><li>Candidates cheating on unproctored tests</li><li>Slow results</li></ul></div>
+            <div><h4>Searches</h4><p>pre-employment English test · English test for hiring · candidate English screening</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Recruiters page, sample candidate report</li><li>Integrity review explained, public job link</li><li>Credit pricing ($3–$5 per test), API / ATS links</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Book a demo</b> or <b>buy credits</b>. Pay-as-you-go suits agencies.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B3 · Head of workforce / TA at a BPO <span class="tag hot">Tier 1</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>Contact centres in India and the Philippines hiring hundreds of voice agents a month. Usually use Versant or SVAR today.</p></div>
+            <div><h4>Goal</h4><p>Screen high volumes of candidates for spoken English, fast and cheaply, with consistent results across sites.</p></div>
+            <div><h4>Pains</h4><ul><li>Cost per test at volume</li><li>Speed: results needed the same day</li><li>Candidate fraud</li></ul></div>
+            <div><h4>Searches</h4><p>BPO English test · call centre English assessment · Versant alternative</p></div>
+            <div><h4>Needs on the website</h4><ul><li><b>New BPO page</b>, Spica vs Versant comparison</li><li>Volume pricing, speed of results, bulk invites (up to 200)</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Free pilot batch</b> to compare against their current test.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B4 · Training provider / language school owner <span class="tag">Tier 2</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>English and business-skills training companies; language schools. They could also become resellers (E).</p></div>
+            <div><h4>Goal</h4><p>Show clients that courses work, with before-and-after scores.</p></div>
+            <div><h4>Pains</h4><p>No independent proof of results; clients ask for numbers.</p></div>
+            <div><h4>Searches</h4><p>English test for language schools · English placement test online · CEFR progress test</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Training providers page, their logo and colour in the app</li><li>Partner / reseller programme</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Talk to us</b> / <b>become a partner</b>.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>B5 · University admissions / language centre <span class="tag">Tier 2</span><span class="role buy">Buyer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>Private universities, business schools and colleges, mainly India, the Middle East and Europe. Students 18+.</p></div>
+            <div><h4>Goal</h4><p>Place and prepare students, and give them proof of English for placements and jobs.</p></div>
+            <div><h4>Pains</h4><p>Staff time on placement testing; need validity evidence before trusting a new test.</p></div>
+            <div><h4>Searches</h4><p>English placement test for universities · English exit test · English assessment for students</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Universities page, <b>Recognition &amp; validity</b> page</li><li>15% education discount, class reports</li></ul></div>
+            <div><h4>Call to action</h4><p><b>Talk to us</b>. Slow academic buying cycle, often by semester.</p></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>C · Gatekeepers: IT, data protection, procurement, developers <span class="role inf">Influencer</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>Not users, but each can block a B2B deal.</p></div>
+            <div><h4>They check</h4><ul><li>IT: SSO (SAML / OpenID Connect), SCIM, data hosting region</li><li>Legal / DPO: DPA, biometric consent, DPDP / GDPR</li><li>Procurement: invoices, GST, contract</li><li>Developers: API docs, webhooks</li></ul></div>
+            <div><h4>Needs on the website</h4><ul><li>A <b>Trust centre</b>: Security, Privacy, Biometric data, DPA download, subprocessors</li><li>Developers page</li></ul></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>D · Verifiers: employers and universities checking a certificate <span class="role inf">Checker</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>HR staff, hiring managers and admissions officers who were sent a Spica certificate. <b>They are also future B2B buyers.</b></p></div>
+            <div><h4>Goal</h4><p>Confirm the certificate is real and understand what the level means.</p></div>
+            <div><h4>Needs on the website</h4><ul><li>Certificate check in the header</li><li>"What this level means" next to the result</li><li>A soft link: "Test your own candidates with Spica"</li></ul></div>
+          </div>
+        </details>
+
+        <details class="persona">
+          <summary>E · Channel partners: Edstellar sales, resellers, HR-tech platforms <span class="tag">Tier 2</span></summary>
+          <div class="pbody">
+            <div><h4>Who</h4><p>Edstellar's own sales team and training clients; resellers and affiliates; ATS / HR platforms.</p></div>
+            <div><h4>Goal</h4><p>Add English assessment to what they already sell or run.</p></div>
+            <div><h4>Needs on the website</h4><ul><li>A <b>Partners</b> page (missing today), demo licences</li><li>Links from edstellar.com training pages to Spica</li></ul></div>
+          </div>
+        </details>
+
+        <h4 style="margin-top:18px">Priority for launch</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Tier</th><th>Groups</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td><span class="tag hot">Tier 1</span></td><td>A1 Job seekers · A3 BPO applicants · B1 Companies · B2 Recruiters · B3 BPOs</td><td>Biggest volume; winnable search terms (Q2); a clear gap against Versant / SVAR on price (Q1); Edstellar's existing corporate clients</td></tr>
+              <tr><td><span class="tag">Tier 2</span></td><td>A2 Professionals · B4 Training providers · B5 Universities · E Partners</td><td>Good fit, but longer sales cycles or a need for recognition evidence first</td></tr>
+              <tr><td><span class="tag">Always served</span></td><td>C Gatekeepers · D Verifiers</td><td>They don't bring revenue directly, but they can block or create B2B deals</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q3-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Implications for the website architecture</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Two front doors on the home page:</b> "For individuals" (Start free) and "For organisations" (Book a demo / Start a pilot). Every visitor should know within 5 seconds which path is theirs.</div></li>
+            <li><div><b>Organise the "Solutions" menu by buyer:</b> Companies, Recruiters &amp; staffing, <b>BPO &amp; contact centres (new)</b>, Training providers, Universities. Each page speaks to the <b>buyer</b> (outcomes, price, pilot) and links to deeper pages for <b>admins</b> (help guides) and <b>gatekeepers</b> (trust centre).</div></li>
+            <li><div><b>Add a Trust centre</b> (<code>/trust</code>) that brings together Security, Privacy, Biometric data, the DPA, subprocessors, SSO / SCIM and accessibility, so IT, legal and procurement can approve faster.</div></li>
+            <li><div><b>Add a page for invited test takers</b> ("Invited to a Spica test?"): what to expect, the device check, and how to get help. Candidates and employees arrive with a link, not from search, and this page cuts support emails.</div></li>
+            <li><div><b>Make certificate checking a top-level task</b>, and turn verifiers into leads with a gentle "Use Spica for your hiring" link next to the result.</div></li>
+            <li><div><b>Add a Partners page</b> (<code>/partners</code>) for resellers, affiliates and HR-tech integrations, and link to Spica from Edstellar's training pages.</div></li>
+            <li><div><b>Design mobile-first for individuals</b> (A1, A3 browse on phones), and keep B2B pages ready for desktop evaluation. Show proof (sample reports, a pilot) high on B2B pages.</div></li>
+            <li><div><b>Lead with the Tier 1 market, USA &amp; Global:</b> the English site comes first, written in <b>US English</b> ("organization", "center", "program") and optimised for US Google, with USD prices. Then come India / SE Asia pages (BPO, India search terms), then Arabic and the main European languages, using the language URLs from Q2.</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q3 summary:</b> Spica serves <b>5 main groups</b>: individuals, companies, recruiters, BPOs and education. Behind them are <b>gatekeepers</b> who approve B2B deals, <b>verifiers</b> who check certificates, and <b>partners</b> who bring customers. The primary market is <b>USA &amp; Global</b> (Tier 1), followed by <b>India and SE Asia</b> (Tier 2), then the Middle East, Europe and the UK (Tier 3). Launch focus: <b>companies (via Edstellar's clients), recruiters, job seekers, BPOs and BPO applicants</b>. The website needs two clear front doors, a new BPO page, a Trust centre, an invited-test-taker page and a Partners page.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q3)</h3>
+    <ol class="src">
+      <li>Spica website code: <code>website/lib/solutions.ts</code>, <code>website/lib/prices.ts</code> (currencies, pilot, education discount), <code>website/lib/site.ts</code></li>
+      <li>Spica backend user roles: <code>backend/src</code> (learner, candidate, manager, recruiter, staff)</li>
+      <li>Spica email accounts request (partners, recruitment, certificates mailboxes)</li>
+      <li>Edstellar Brand &amp; Publishing Style Guide (Edstellar's reach: 100+ countries)</li>
+      <li>Q1 and Q2 of this report, and their sources</li>
+    </ol>
+  </section>
+
+  <!-- ================= Q4 ================= -->
+  <section class="q" id="q4">
+    <div class="qhead">
+      <div class="eyebrow">Question 4 · Outcome of Q1–Q3</div>
+      <h2>What should the Spica website hierarchy be?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q4 stages">
+      <a href="#q4-scope"><b>1</b>Principles</a><span class="sep">→</span>
+      <a href="#q4-tree"><b>2</b>Hierarchy</a><span class="sep">→</span>
+      <a href="#q4-nav"><b>3</b>Navigation</a><span class="sep">→</span>
+      <a href="#q4-map"><b>4</b>Page map</a><span class="sep">→</span>
+      <a href="#q4-impl"><b>5</b>Journeys &amp; phases</a>
+    </nav>
+
+    <div class="stage" id="q4-scope">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>Principles taken from the research</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Principle</th><th>From</th></tr></thead>
+            <tbody>
+              <tr><td><b>Two front doors:</b> "For Individuals" and "For Organizations", both reachable from the header and the hero</td><td>Q1 (how Pearson, ETS and the British Council split their sites) · Q3</td></tr>
+              <tr><td><b>One primary keyword per page;</b> every important keyword has its own page</td><td>Q2</td></tr>
+              <tr><td><b>Trust is a section, not a footnote:</b> Recognition, validity, AI, security and data in one Trust Center</td><td>Q1 (Spica's biggest risk) · Q3 (gatekeepers)</td></tr>
+              <tr><td><b>US English and USD first</b>; every other language gets its own URL (<code>/es/</code>, <code>/fr/</code>…)</td><td>Q2 · Q3 (USA &amp; Global = Tier 1)</td></tr>
+              <tr><td><b>Keep existing URLs</b> where they're already good. The site isn't indexed yet, so any rename is free <b>now</b> and costly after launch.</td><td>Site audit</td></tr>
+              <tr><td><b>Maximum 3 levels deep</b>: every page within 3 clicks of the home page</td><td>SEO / usability practice</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q4-tree">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>The hierarchy</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:.85rem">
+          <span class="role use">Exists</span><span style="color:var(--muted)">keep</span>
+          <span class="role buy">New</span><span style="color:var(--muted)">add</span>
+          <span class="role adm">Change</span><span style="color:var(--muted)">rename / rework</span>
+          <span class="role inf">App</span><span style="color:var(--muted)">on app.spica.edstellar.com</span>
+        </div>
+        <div class="card" style="overflow-x:auto">
+          <span class="tree-root">spica.edstellar.com <small style="font-weight:400;opacity:.85">· Home /</small></span>
+          <ul class="tree">
+            <li><span class="tn l1">1 · Tests <small>/tests</small> <span class="role use">Exists</span></span>
+              <ul>
+                <li><span class="tn"><b>Free English Level Test</b> <small>/free-english-test</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">English 4 Skills Essentials <small>/tests/english-4-skills-essentials</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Professional English <small>/tests/professional-english</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Speaking &amp; Listening <small>/tests/speaking-and-listening</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">English Writing <small>/tests/writing</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">English Placement <small>/tests/english-placement</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Level Tests A1–C2 <small>/tests/level-tests</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Practice &amp; Prep <small>/tests/prep</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Compare tests <small>/tests#compare</small> <span class="role use">Exists</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">2 · For Individuals <small>/solutions/individuals</small> <span class="role adm">Change</span></span>
+              <ul>
+                <li><span class="tn">Becomes a top-level menu item, the B2C "front door" (Start free → certify → share)</span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">3 · For Organizations <small>/solutions</small> <span class="role adm">Change</span></span>
+              <ul>
+                <li><span class="tn">Companies (L&amp;D) <small>/solutions/companies</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Recruiters &amp; Staffing <small>/solutions/recruiters</small> <span class="role adm">Change</span></span></li>
+                <li><span class="tn"><b>BPO &amp; Contact Centers</b> <small>/solutions/bpo-contact-centers</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Training Providers <small>/solutions/training-providers</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Universities &amp; Colleges <small>/solutions/universities</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Book a Demo / Start a Pilot <small>/demo</small> <span class="role adm">Change</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">4 · English Levels <small>/levels</small> <span class="role use">Exists</span></span>
+              <ul>
+                <li><span class="tn">A1 · A2 · B1 · B2 · C1 · C2 <small>/levels/[level]</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Understanding Your Score <small>/understanding-your-score</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">CEFR vs IELTS / TOEFL / Duolingo score chart <small>/levels/score-comparison</small> <span class="role buy">New</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">5 · Pricing <small>/pricing</small> <span class="role adm">Change</span></span>
+              <ul>
+                <li><span class="tn">Individuals: "from $6" · Organizations: licenses, credits, 30-day pilot <small>(owner decision on showing prices)</small></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">6 · Resources <small>/resources</small> <span class="role buy">New hub</span></span>
+              <ul>
+                <li><span class="tn">Blog <small>/blog</small> <span class="role buy">New · CMS</span></span></li>
+                <li><span class="tn">Help Center <small>/help</small> <span class="role use">Exists · CMS</span></span></li>
+                <li><span class="tn">FAQ <small>/faq</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">How to Take a Test <small>/how-to-take-a-test</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn"><b>Invited to a Spica Test?</b> <small>/invited</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Sample Reports &amp; Certificate <small>/samples</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Compare <small>/compare</small> <span class="role buy">New</span></span>
+                  <ul>
+                    <li><span class="tn">Spica vs Versant <small>/compare/spica-vs-versant</small></span></li>
+                    <li><span class="tn">Duolingo English Test alternative <small>/compare/duolingo-english-test-alternative</small></span></li>
+                    <li><span class="tn">Pipplet alternative <small>/compare/pipplet-alternative</small></span></li>
+                    <li><span class="tn">English tests compared <small>/compare/english-tests</small></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn">Developers (API) <small>/developers</small> <span class="role use">Exists</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">7 · Trust Center <small>/trust</small> <span class="role buy">New hub</span></span>
+              <ul>
+                <li><span class="tn"><b>Recognition &amp; Validity</b> <small>/recognition</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Test Quality &amp; Fairness <small>/test-quality</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">How AI Is Used <small>/how-ai-is-used</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Security <small>/security</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn">Privacy &amp; Data (DPA, subprocessors, biometric data) <small>/trust/data</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Accessibility <small>/legal/accessibility</small> <span class="role use">Exists</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">8 · Verify a Certificate <small>/certificate-check</small> <span class="role use">Exists · header</span></span></li>
+            <li><span class="tn l1">9 · Company</span>
+              <ul>
+                <li><span class="tn">About <small>/about</small> <span class="role use">Exists</span></span></li>
+                <li><span class="tn"><b>Partners</b> <small>/partners</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Contact <small>/contact</small> <span class="role use">Exists</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">10 · Legal <small>/legal</small> <span class="role use">Exists · footer</span></span>
+              <ul>
+                <li><span class="tn">Terms · Privacy · Cookies · Refunds · Biometric Data · Certificates · Grievance · Test Rules · Accessibility</span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">Utility <small>footer / system</small></span>
+              <ul>
+                <li><span class="tn">Site map <small>/site-map</small> · sitemap.xml · robots.txt · 404 <span class="role use">Exists</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">App links <small>app.spica.edstellar.com</small> <span class="role inf">App</span></span>
+              <ul>
+                <li><span class="tn">Start free <small>/signup</small> · Sign in: Learner <small>/learner/login</small> · Organization admin &amp; recruiter <small>/orgadmin/login</small> · Manager <small>/manager/login</small></span></li>
+                <li><span class="tn">Certificate page <small>/certificate/[code]</small> · Sample report <small>/sample-report</small> · Plans <small>/spica-plans</small></span></li>
+              </ul>
+            </li>
+          </ul>
+          <p style="font-size:.85rem;color:var(--muted);margin:14px 0 0"><b>Language layer:</b> US English at the root (<code>/tests</code>). Each other language mirrors the whole tree under its own prefix (<code>/es/tests</code>, <code>/fr/tests</code> …) with <code>hreflang</code> tags. Blog and compare pages can start in English only.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q4-nav">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Navigation</h3>
+        <div class="card">
+          <h4>Header (desktop)</h4>
+<pre class="tree" style="margin-bottom:14px">[Spica by Edstellar]   Tests ▾   For Individuals   For Organizations ▾   English Levels ▾   Pricing   Resources ▾
+                                                     Verify a certificate · Sign in ▾ · [Book a demo] · [Start free]</pre>
+          <div class="grid2">
+            <div>
+              <h4>Mega-menu: For Organizations</h4>
+              <ul style="margin:0;padding-left:18px;font-size:.92rem">
+                <li>By need: Companies · Recruiters &amp; Staffing · BPO &amp; Contact Centers · Training Providers · Universities</li>
+                <li>Featured: Start a 30-day pilot · Sample candidate report · Trust Center</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Mobile</h4>
+              <ul style="margin:0;padding-left:18px;font-size:.92rem">
+                <li>Sticky bottom bar: <b>Start free</b> (individuals) · <b>Book a demo</b></li>
+                <li>Menu order: Tests, For Individuals, For Organizations, Levels, Pricing, Resources, Verify, Sign in</li>
+              </ul>
+            </div>
+          </div>
+          <h4 style="margin-top:16px">Footer columns</h4>
+          <div class="tbl">
+            <table>
+              <thead><tr><th>Tests</th><th>For Individuals</th><th>For Organizations</th><th>Resources</th><th>Trust</th><th>Company</th></tr></thead>
+              <tbody><tr>
+                <td>Free level test · All 6 tests · Practice &amp; prep · Compare tests</td>
+                <td>Start free · English levels · How to take a test · Score guide · Verify a certificate</td>
+                <td>Companies · Recruiters · BPO · Training providers · Universities · Book a demo · Pricing</td>
+                <td>Blog · Help Center · FAQ · Invited to a test? · Samples · Compare · Developers</td>
+                <td>Recognition · Test quality · AI use · Security · Privacy &amp; data · Accessibility</td>
+                <td>About · Partners · Contact · Edstellar.com</td>
+              </tr></tbody>
+            </table>
+          </div>
+          <p style="font-size:.85rem;color:var(--muted);margin:12px 0 0">Bottom bar: Terms · Privacy · Cookies · Refunds · Biometric data · Certificates · Grievance · Test rules · Language switcher · Edstellar Inc., Lewisville, Texas</p>
+        </div>
+
+        <h4 style="margin-top:18px">Home page section order</h4>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Hero</b>: H1 with "online English proficiency test" (Q2) and two front-door buttons: <b>Start free</b> and <b>For organizations</b></div></li>
+            <li><div><b>Proof bar</b>: Edstellar's client logos, the number of countries, and "CEFR A1–C2"</div></li>
+            <li><div><b>The tests</b>: 6 tests as cards, linking to each test page and the free test</div></li>
+            <li><div><b>How it works</b>: Measure → Build → Certify</div></li>
+            <li><div><b>Who it's for</b>: 5 organization tiles plus Individuals, linking to the solution pages</div></li>
+            <li><div><b>Sample report &amp; certificate</b>: links to Samples and Verify</div></li>
+            <li><div><b>Why trust Spica</b>: recognition, AI with human review, proctoring, linking to the Trust Center</div></li>
+            <li><div><b>Pricing teaser</b>: "Certificates from $6 · Organizations: 30-day pilot"</div></li>
+            <li><div><b>FAQ</b> (5 questions, FAQPage schema) and a <b>final call to action</b></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q4-map">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Page map: audience, keyword, call to action</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Page</th><th>Main audience (Q3)</th><th>Primary keyword (Q2)</th><th>Main CTA</th><th>Phase</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">/</td><td>All</td><td>online English proficiency test</td><td>Start free · For organizations</td><td>Launch</td></tr>
+              <tr><td class="mono">/free-english-test</td><td>A1, A3, A5</td><td>free English level test</td><td>Start free</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests</td><td>A, B</td><td>online English tests</td><td>Compare · Start free</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests/english-4-skills-essentials</td><td>A1, B1, B2</td><td>4 skills English test</td><td>Start free · Demo</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests/professional-english</td><td>A2, B1</td><td>business English test</td><td>Start free · Demo</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests/speaking-and-listening</td><td>A3, B2, B3</td><td>English speaking test online</td><td>Start free · Demo</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests/english-placement</td><td>B4, B5</td><td>English placement test online</td><td>Demo</td><td>Launch</td></tr>
+              <tr><td class="mono">/tests/level-tests</td><td>A1, A2</td><td>CEFR level test</td><td>Start free</td><td>Launch</td></tr>
+              <tr><td class="mono">/solutions/individuals</td><td>A1–A5</td><td>English certificate online</td><td>Start free</td><td>Launch</td></tr>
+              <tr><td class="mono">/solutions/companies</td><td>B1</td><td>English assessment for employees</td><td>Book a demo · Pilot</td><td>Launch</td></tr>
+              <tr><td class="mono">/solutions/recruiters</td><td>B2</td><td>pre-employment English test</td><td>Book a demo · Credits</td><td>Launch</td></tr>
+              <tr><td class="mono">/solutions/bpo-contact-centers</td><td>B3</td><td>BPO English test</td><td>Free pilot batch</td><td>Launch</td></tr>
+              <tr><td class="mono">/levels · /levels/[level]</td><td>A1, A2, A5</td><td>CEFR English levels · B2 English level</td><td>Take the level test</td><td>Launch</td></tr>
+              <tr><td class="mono">/pricing</td><td>A, B</td><td>English test price</td><td>Start free · Get a quote</td><td>Launch</td></tr>
+              <tr><td class="mono">/certificate-check</td><td>D</td><td>verify English certificate</td><td>Verify · "Use Spica for hiring"</td><td>Launch</td></tr>
+              <tr><td class="mono">/trust · /recognition</td><td>C, B5, B1</td><td>Spica English test recognition</td><td>Download the trust pack</td><td>Launch</td></tr>
+              <tr><td class="mono">/invited</td><td>Candidates, employees</td><td>— (arrive by link)</td><td>Check your device</td><td>Launch</td></tr>
+              <tr><td class="mono">/demo</td><td>B1–B5</td><td>English assessment demo</td><td>Book · Start a pilot</td><td>Launch</td></tr>
+              <tr><td class="mono">/samples</td><td>B, D</td><td>sample English test report</td><td>Book a demo</td><td>90 days</td></tr>
+              <tr><td class="mono">/compare/*</td><td>B2, B3, A1</td><td>Versant alternative · Duolingo alternative</td><td>Free pilot · Start free</td><td>90 days</td></tr>
+              <tr><td class="mono">/blog</td><td>A, B</td><td>topic clusters</td><td>Start free</td><td>90 days</td></tr>
+              <tr><td class="mono">/partners</td><td>E</td><td>English test reseller / partner</td><td>Apply</td><td>90 days</td></tr>
+              <tr><td class="mono">/tests/prep · /levels/score-comparison</td><td>A1, A2</td><td>English test practice · CEFR to IELTS</td><td>Start free</td><td>90 days</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0">US spelling applies: this replaces the "contact-centres" URL suggested in Q2 with <code>/solutions/bpo-contact-centers</code>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q4-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Key journeys &amp; build phases</h3>
+        <div class="grid2">
+          <div class="card">
+            <h4>Main journeys</h4>
+            <ul style="margin:0;padding-left:18px;font-size:.92rem">
+              <li><b>Job seeker (A1):</b> Google "free English level test" → <code>/free-english-test</code> → app sign-up → certificate → LinkedIn</li>
+              <li><b>L&amp;D head (B1):</b> edstellar.com / Google → <code>/solutions/companies</code> → <code>/trust</code> → <code>/demo</code> → pilot</li>
+              <li><b>Recruiter (B2):</b> "pre-employment English test" → <code>/solutions/recruiters</code> → sample report → demo / credits</li>
+              <li><b>BPO (B3):</b> "Versant alternative" → <code>/compare/spica-vs-versant</code> → <code>/solutions/bpo-contact-centers</code> → free pilot batch</li>
+              <li><b>Verifier (D):</b> <code>/certificate-check</code> → result → "Use Spica for your hiring" → <code>/solutions/recruiters</code></li>
+              <li><b>Candidate:</b> email invite → <code>/invited</code> → device check → test in the app</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Build phases</h4>
+            <ul style="margin:0;padding-left:18px;font-size:.92rem">
+              <li><b>Launch:</b> all existing pages with new titles; <code>/free-english-test</code>, <code>/solutions/bpo-contact-centers</code>, <code>/trust</code>, <code>/trust/data</code>, <code>/recognition</code>, <code>/invited</code>; new header and footer; language URLs</li>
+              <li><b>First 90 days:</b> <code>/blog</code>, <code>/compare/*</code>, <code>/samples</code>, <code>/partners</code>, <code>/tests/prep</code>, <code>/levels/score-comparison</code>, <code>/resources</code> hub</li>
+              <li><b>Later:</b> translated blog and compare pages; industry pages (IT services, healthcare, hospitality); customer case studies</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note"><b>Decisions needed before build:</b> (1) Show prices ("from $6"), yes or no? (2) Keep English URL slugs on all languages, or translate them? (3) CMS choice for Blog, Help and Compare. (4) Has legal approved naming competitors on the compare pages?</div>
+        <div class="note good"><b>Q4 summary:</b> <b>7 main menu sections</b> (Tests, For Individuals, For Organizations, English Levels, Pricing, Resources, plus Verify / Sign in), with a <b>Trust Center</b> and <b>Company</b> in the footer. The site keeps all current pages and adds <b>6 new pages at launch</b> and about <b>8 more in the first 90 days</b>. Every page maps to one audience, one keyword and one call to action.</div>
+        <div class="note"><b>Updated in Q5:</b> the navigation and hierarchy were revised after studying competitor websites and adding use cases. <a href="#q5">Q5</a> is the final recommendation.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Q5 ================= -->
+  <section class="q" id="q5">
+    <div class="qhead">
+      <div class="eyebrow">Question 5 · Final hierarchy</div>
+      <h2>What are Spica's use cases, and how should the hierarchy follow competitors' strategies?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q5 stages">
+      <a href="#q5-comp"><b>1</b>Competitor sites</a><span class="sep">→</span>
+      <a href="#q5-patterns"><b>2</b>Patterns</a><span class="sep">→</span>
+      <a href="#q5-usecases"><b>3</b>Use cases</a><span class="sep">→</span>
+      <a href="#q5-tree"><b>4</b>Final hierarchy</a><span class="sep">→</span>
+      <a href="#q5-impl"><b>5</b>Implications</a>
+    </nav>
+
+    <div class="stage" id="q5-comp">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>How competitors structure their websites</h3>
+        <p style="color:var(--muted);font-size:.93rem">Read on 1 December 2026: Pearson (Versant), Cambridge (Linguaskill), EF SET and TestGorilla. <b>Duolingo</b> (page loads by JavaScript), <b>ETS TOEIC</b> and <b>British Council Aptis</b> (sites refused or timed out) could not be read and are not included.</p>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Site</th><th>Menu strategy</th><th>Main menu</th><th>Header CTAs</th><th>Trust section</th></tr></thead>
+            <tbody>
+              <tr><td><b>Pearson</b> (Versant)</td><td><span class="tag hot">Audience-first</span></td><td>Learners · Test takers · Educators · HR professionals · Community · <b>Why Pearson?</b></td><td>Contact us · "Speak to an expert"</td><td>"Why Pearson?": Who accepts our tests, How and why we use AI, Trusted and secure technology, GSE scale, research, success stories</td></tr>
+              <tr><td><b>Cambridge</b> (Linguaskill)</td><td><span class="tag hot">Audience-first</span></td><td>Educators &amp; organisations · Learners · Products · Community · <b>Research</b> · Support</td><td>Test your English · Find a centre</td><td>Accept and verify our exams · Who accepts our exams · Research · partner logos (ALTE, BSI)</td></tr>
+              <tr><td><b>EF SET</b></td><td><span class="tag">Product-first</span></td><td>Our tests · For companies · <b>Certification</b> · <b>CEFR</b> (A1–C2 pages) · About us</td><td>"Take the test" on each test card</td><td>Our research · English score scale · "6,000+ companies, 30M+ tests"</td></tr>
+              <tr><td><b>TestGorilla</b></td><td><span class="tag">Product-first (hiring)</span></td><td>Sourcing · Assessments · Pricing · Resources · utility bar: <b>"Looking for a job?"</b> · Log in</td><td><b>Try for free</b> · <b>Get a free demo</b></td><td>Client logos, G2 badges, SOC 2, "science-backed"</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid2">
+          <div class="card"><h4>How they show use cases</h4><ul style="margin:0;padding-left:18px;font-size:.92rem">
+            <li><b>Cambridge:</b> three audience cards on each product page: Institutions (admission, progression, graduation), Employers (workforce skills), Test takers (study, employment)</li>
+            <li><b>Pearson:</b> one page per audience; the Versant page names "recruitment" and "learning and development"; test-taker tests grouped by "work, study and migration"</li>
+            <li><b>EF SET:</b> "Test your employees" / "Test your students" for companies and schools</li>
+            <li><b>TestGorilla:</b> hiring is the whole frame; use cases appear in the test library, not the menu</li></ul></div>
+          <div class="card"><h4>What none of them do</h4><ul style="margin:0;padding-left:18px;font-size:.92rem">
+            <li>No industry menu. Pearson only shows industry through client logos (banks, airlines, hotels, telecoms).</li>
+            <li>No use-case menu. Use cases sit inside audience pages or product pages.</li>
+            <li>No dedicated BPO / high-volume hiring page, a gap Spica can fill (Q1, Q2).</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q5-patterns">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Patterns worth adopting, and Spica's twist</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>#</th><th>Pattern</th><th>Seen at</th><th>Spica adopts as</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Audience split in the main menu</td><td>Pearson, Cambridge</td><td><b>For Individuals</b> and <b>For Organizations</b> menus</td></tr>
+              <tr><td>2</td><td>Products (tests) as their own menu</td><td>EF SET, Pearson, TestGorilla</td><td><b>Tests</b> menu, with the free test first</td></tr>
+              <tr><td>3</td><td>A CEFR menu with one page per level</td><td>EF SET</td><td><b>English Levels</b> menu (A1–C2), already built</td></tr>
+              <tr><td>4</td><td>A Certification menu: certificate, add to LinkedIn, find a certificate</td><td>EF SET</td><td>Inside <b>For Individuals</b>, plus <b>Verify</b> in the utility bar</td></tr>
+              <tr><td>5</td><td>A "Why us?" trust menu: acceptance, AI use, security, research</td><td>Pearson, Cambridge</td><td><b>Why Spica</b> menu (the Trust Center from Q4)</td></tr>
+              <tr><td>6</td><td>Two CTAs: free trial + demo</td><td>TestGorilla</td><td><b>Start free</b> + <b>Book a demo</b></td></tr>
+              <tr><td>7</td><td>A small test-taker link in the utility bar</td><td>TestGorilla ("Looking for a job?"), Pearson ("Versant for test takers")</td><td><b>"Taking a test?"</b> → <code>/invited</code></td></tr>
+              <tr><td>8</td><td>Use cases shown as cards on product and audience pages</td><td>Cambridge</td><td>Use-case cards on every test and organization page, <b>plus</b> dedicated use-case pages (Spica's twist, for SEO)</td></tr>
+              <tr><td>9</td><td>Proof in numbers and logos</td><td>All</td><td>Edstellar client logos, tests delivered, countries</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note good"><b>Spica's twist:</b> competitors hide use cases inside audience pages. Spica gives the main ones <b>their own pages</b> (e.g. "Pre-employment English screening"). Each page then ranks for its own keyword (Q2) and answers a buyer's exact job to be done. No competitor read here has a menu like this.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q5-usecases">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Spica's use cases</h3>
+        <p style="color:var(--muted);font-size:.93rem">Each use case is something Spica supports today (from <code>website/lib/solutions.ts</code>), matched to the best test, the audience (Q3) and a keyword (Q2).</p>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Use case</th><th>Job to be done</th><th>Best test</th><th>Spica features</th><th>Who</th><th>Page / keyword</th></tr></thead>
+            <tbody>
+              <tr class="group"><td colspan="6">Hiring</td></tr>
+              <tr><td><b>Pre-employment English screening</b></td><td>Only interview candidates with the right level</td><td>4 Skills · Speaking &amp; Listening</td><td>Job openings with a minimum level, invites, public job link, integrity review</td><td>B2</td><td><code>/use-cases/pre-employment-screening</code><br>pre-employment English test</td></tr>
+              <tr><td><b>High-volume hiring</b></td><td>Screen hundreds of applicants a week for spoken English</td><td>Speaking &amp; Listening</td><td>Spreadsheet invites (up to 200), credits, fast AI scoring</td><td>B3, B2</td><td><code>/use-cases/high-volume-hiring</code><br>high volume English screening</td></tr>
+              <tr><td><b>Campus &amp; graduate hiring</b></td><td>Test graduate batches before offers</td><td>4 Skills Essentials</td><td>Public link, candidate comparison, shared reports</td><td>B2, B5</td><td><code>/use-cases/campus-hiring</code><br>English test for campus recruitment</td></tr>
+              <tr class="group"><td colspan="6">Workforce development</td></tr>
+              <tr><td><b>Training needs analysis</b></td><td>Find out who needs English training, and in which skill</td><td>English Placement</td><td>Bulk or HR-system invites, reports by person, batch and skill</td><td>B1</td><td><code>/use-cases/training-needs-analysis</code><br>English training needs analysis</td></tr>
+              <tr><td><b>English programs to a target level</b></td><td>Raise teams to B2 by a date and prove it</td><td>Placement → Level tests → final assessment</td><td>Programs, study plans, mock tests, manager views, reminders</td><td>B1</td><td><code>/use-cases/english-training-programs</code><br>corporate English training program</td></tr>
+              <tr><td><b>Client-facing readiness</b></td><td>Certify staff before they face international clients or projects</td><td>Professional English</td><td>Proctored final assessment, verifiable certificate</td><td>B1</td><td><code>/use-cases/client-facing-readiness</code><br>business English certification for employees</td></tr>
+              <tr class="group"><td colspan="6">Education &amp; training</td></tr>
+              <tr><td><b>Admissions screening</b></td><td>Test applicants' English as part of admission</td><td>4 Skills Essentials</td><td>Intakes, invites, public links, admit / waitlist / decline</td><td>B5</td><td><code>/use-cases/admissions-screening</code><br>English admission test for colleges</td></tr>
+              <tr><td><b>Course placement</b></td><td>Put each learner in the right class</td><td>English Placement</td><td>Placement test, CEFR level per skill, class reports</td><td>B4, B5</td><td>Covered by <code>/tests/english-placement</code><br>(avoids competing with the test page)</td></tr>
+              <tr><td><b>Measuring course impact</b></td><td>Show clients the before-and-after gain</td><td>Placement + Level tests</td><td>Same scale before and after, gain by learner and group, own logo</td><td>B4</td><td><code>/use-cases/measure-training-impact</code><br>measure English training ROI</td></tr>
+              <tr><td><b>Employability certification</b></td><td>Give students proof of English for placements and jobs</td><td>4 Skills Essentials</td><td>Proctored test, LinkedIn-ready certificate, education discount</td><td>B5</td><td><code>/use-cases/employability-certification</code><br>English certificate for students</td></tr>
+              <tr class="group"><td colspan="6">Individuals</td></tr>
+              <tr><td><b>Find my level</b></td><td>Know my real English level per skill, free</td><td>Free placement test</td><td>Level per skill, study plan</td><td>A5, A1</td><td><code>/free-english-test</code></td></tr>
+              <tr><td><b>Prove my English for jobs</b></td><td>A trusted certificate for CV and LinkedIn</td><td>4 Skills · Professional</td><td>Proctored test, certificate with check code, LinkedIn</td><td>A1, A2</td><td><code>/certificate</code><br>English certificate online</td></tr>
+              <tr><td><b>Prepare for an employer's test</b></td><td>Pass a company's spoken-English screen</td><td>Speaking &amp; Listening prep</td><td>Practice modules, mock tests, feedback after every answer</td><td>A3</td><td><code>/tests/prep</code><br>spoken English test practice</td></tr>
+              <tr><td><b>Improve and track progress</b></td><td>Get better and see it on one scale</td><td>Prep + Level tests</td><td>Study plan, weekly practice, progress reports</td><td>A2, A5</td><td>Section on <code>/individuals</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note"><b>Keyword change from Q2, to avoid two pages competing:</b> "pre-employment English test" moves from the Recruiters page to the new use-case page. The Recruiters page now targets <b>"English test for recruiters and staffing agencies"</b>. The Companies page keeps "English assessment for employees". Training needs analysis gets its own page.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q5-tree">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Final hierarchy: hybrid of audience-first and product-first</h3>
+        <div class="card">
+          <h4>Header</h4>
+<pre class="tree" style="margin-bottom:6px">Utility bar:  Taking a test? · Verify a certificate · Sign in ▾ · 🌐 Language
+Main menu:    [Spica by Edstellar]  Tests ▾  For Individuals ▾  For Organizations ▾  English Levels ▾  Pricing  Why Spica ▾  Resources ▾
+                                                                                     [Book a demo]  [Start free]</pre>
+          <p style="font-size:.85rem;color:var(--muted);margin:0">Pearson and Cambridge use audience-first menus; EF SET and TestGorilla use product-first ones. Spica uses <b>both</b>: Tests (product) next to For Individuals / For Organizations (audience), and adds Pearson's <b>"Why us?"</b> menu and TestGorilla's two CTAs.</p>
+        </div>
+
+        <div class="card" style="overflow-x:auto">
+          <span class="tree-root">spica.edstellar.com · Home</span>
+          <ul class="tree">
+            <li><span class="tn l1">Tests ▾ <small>/tests</small></span>
+              <ul>
+                <li><span class="tn"><b>Free English Level Test</b> <small>/free-english-test</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">For work: 4 Skills Essentials · Professional English · Speaking &amp; Listening · Writing</span></li>
+                <li><span class="tn">For schools: English Placement · Level Tests A1–C2</span></li>
+                <li><span class="tn">Practice &amp; Prep <small>/tests/prep</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Compare our tests <small>/tests#compare</small></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">For Individuals ▾ <small>/individuals</small> <span class="role adm">Change</span></span>
+              <ul>
+                <li><span class="tn">Find your level (free) <small>→ /free-english-test</small></span></li>
+                <li><span class="tn"><b>Get certified</b> <small>/certificate</small> <span class="role buy">New</span> · Add to LinkedIn · Sample certificate</span></li>
+                <li><span class="tn">Prepare for an employer's test <small>→ /tests/prep</small></span></li>
+                <li><span class="tn">How to take a test <small>/how-to-take-a-test</small></span></li>
+                <li><span class="tn">Understanding your score <small>/understanding-your-score</small></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">For Organizations ▾ <small>/organizations</small> <span class="role adm">Change</span></span>
+              <ul>
+                <li><span class="tn l2">By organization</span>
+                  <ul>
+                    <li><span class="tn">Companies <small>/organizations/companies</small></span></li>
+                    <li><span class="tn">Recruiters &amp; Staffing <small>/organizations/recruiters</small></span></li>
+                    <li><span class="tn"><b>BPO &amp; Contact Centers</b> <small>/organizations/bpo-contact-centers</small> <span class="role buy">New</span></span></li>
+                    <li><span class="tn">Training Providers <small>/organizations/training-providers</small></span></li>
+                    <li><span class="tn">Universities &amp; Colleges <small>/organizations/universities</small></span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">By use case <small>/use-cases</small> <span class="role buy">New</span></span>
+                  <ul>
+                    <li><span class="tn">Hiring: Pre-employment screening · High-volume hiring · Campus hiring</span></li>
+                    <li><span class="tn">Workforce: Training needs analysis · English training programs · Client-facing readiness</span></li>
+                    <li><span class="tn">Education: Admissions screening · Measuring training impact · Employability certification</span></li>
+                  </ul>
+                </li>
+                <li><span class="tn l2">Featured</span>
+                  <ul>
+                    <li><span class="tn">Book a demo · Start a 30-day pilot <small>/demo</small> · Sample reports <small>/samples</small> <span class="role buy">New</span> · Developers (API) <small>/developers</small></span></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li><span class="tn l1">English Levels ▾ <small>/levels</small></span>
+              <ul>
+                <li><span class="tn">A1 · A2 · B1 · B2 · C1 · C2 <small>/levels/[level]</small></span></li>
+                <li><span class="tn">CEFR vs IELTS / TOEFL / Duolingo <small>/levels/score-comparison</small> <span class="role buy">New</span></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">Pricing <small>/pricing</small></span></li>
+            <li><span class="tn l1">Why Spica ▾ <small>/why-spica</small> <span class="role buy">New hub</span></span>
+              <ul>
+                <li><span class="tn"><b>Recognition: who uses Spica</b> <small>/recognition</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Research &amp; test quality <small>/test-quality</small></span></li>
+                <li><span class="tn">How AI is used <small>/how-ai-is-used</small></span></li>
+                <li><span class="tn">Security &amp; privacy (DPA, subprocessors) <small>/security</small> <span class="role adm">Change</span></span></li>
+                <li><span class="tn">Customer stories <small>/customers</small> <span class="role buy">New · later</span></span></li>
+                <li><span class="tn">About Spica &amp; Edstellar <small>/about</small></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">Resources ▾ <small>/resources</small> <span class="role buy">New hub</span></span>
+              <ul>
+                <li><span class="tn">Blog <small>/blog</small> · Help Center <small>/help</small> · FAQ <small>/faq</small></span></li>
+                <li><span class="tn">Compare: vs Versant · Duolingo alternative · Pipplet alternative <small>/compare/*</small> <span class="role buy">New</span></span></li>
+                <li><span class="tn">Webinars &amp; guides <small>later</small></span></li>
+              </ul>
+            </li>
+            <li><span class="tn l1">Utility &amp; footer</span>
+              <ul>
+                <li><span class="tn">Taking a test? <small>/invited</small> <span class="role buy">New</span> · Verify a certificate <small>/certificate-check</small> · Sign in <small>(app)</small></span></li>
+                <li><span class="tn">Partners <small>/partners</small> <span class="role buy">New</span> · Contact · Site map · Legal (9 pages)</span></li>
+              </ul>
+            </li>
+          </ul>
+          <p style="font-size:.85rem;color:var(--muted);margin:14px 0 0"><b>URL change:</b> <code>/solutions/*</code> becomes <code>/organizations/*</code> and <code>/solutions/individuals</code> becomes <code>/individuals</code>, matching the menu labels. This is free to do now because the site isn't indexed yet. If the team prefers fewer code changes, keep <code>/solutions/*</code>; the hierarchy works either way.</p>
+        </div>
+
+        <h4 style="margin-top:18px">How use cases appear across the site (Cambridge's card pattern + Spica's own pages)</h4>
+        <div class="card">
+          <ul style="margin:0;padding-left:18px;font-size:.93rem">
+            <li><b>Test pages:</b> a "Used for" card row, e.g. Speaking &amp; Listening: <i>Pre-employment screening · High-volume hiring · Prepare for an employer's test</i></li>
+            <li><b>Organization pages:</b> "What you can do with Spica" shows 3–4 use-case cards, e.g. Companies: <i>Training needs analysis · English programs · Client-facing readiness</i></li>
+            <li><b>Use-case pages</b> follow one template: the problem → how it works in 3 steps → which test → sample report → results / case study → FAQ → CTA</li>
+            <li><b>Home page:</b> the "Who it's for" section gets tabs: <i>Hire · Train · Teach · Prove my English</i></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q5-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Implications &amp; build order</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Launch:</b> the new header and footer; Tests, For Individuals and For Organizations hubs; the 5 organization pages, including <b>BPO</b>; <code>/free-english-test</code>, <code>/certificate</code>, <code>/invited</code>; Why Spica with <code>/recognition</code>; <b>3 use-case pages</b> (pre-employment screening, high-volume hiring, training needs analysis), the ones that fit the Tier 1 audiences</div></li>
+            <li><div><b>First 90 days:</b> the other 6 use-case pages; <code>/samples</code>, <code>/compare/*</code>, <code>/blog</code>, <code>/partners</code>, <code>/tests/prep</code>, <code>/levels/score-comparison</code></div></li>
+            <li><div><b>Later:</b> <code>/customers</code> (case studies), webinars and guides. Industry stories (IT services, healthcare, hospitality, banking) go in case studies, like Pearson's client logos, not in the menu.</div></li>
+            <li><div><b>Build use-case pages in the CMS</b> from one template, so marketing can add new ones without developers.</div></li>
+            <li><div><b>Analytics:</b> track which menu (audience, use case or test) brings the most demo requests. After 90 days, simplify whichever menu is used least.</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q5 summary:</b> Competitors use either <b>audience-first</b> menus (Pearson, Cambridge) or <b>product-first</b> menus (EF SET, TestGorilla). Spica combines both: <b>Tests · For Individuals · For Organizations · English Levels · Pricing · Why Spica · Resources</b>. It borrows Pearson's "Why us?" trust menu, EF SET's levels and certification pages, Cambridge's use-case cards and TestGorilla's "Start free + Book a demo". Its own edge is <b>9 dedicated use-case pages</b> (hiring, workforce, education) plus <b>a BPO page</b>, both of which no competitor read here has. This replaces the Q4 navigation.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q5)</h3>
+    <ol class="src">
+      <li><a href="https://www.pearson.com/languages/hr-professionals/versant.html">Pearson: Versant for HR professionals (menu and footer)</a></li>
+      <li><a href="https://www.cambridgeenglish.org/exams-and-tests/linguaskill/">Cambridge English: Linguaskill (menu, audience cards)</a></li>
+      <li><a href="https://www.efset.org/">EF SET (menu, CEFR and Certification sections)</a></li>
+      <li><a href="https://www.testgorilla.com/">TestGorilla (menu, CTAs, utility bar)</a></li>
+      <li>Not readable on 1 Dec 2026: <a href="https://englishtest.duolingo.com/">Duolingo English Test</a> (JavaScript-only page), <a href="https://www.ets.org/toeic.html">ETS TOEIC</a> (fetch error), <a href="https://www.britishcouncil.org/exam/english/aptis">British Council Aptis</a> (timed out)</li>
+      <li>Spica use cases: <code>website/lib/solutions.ts</code>, <code>website/lib/tests.ts</code></li>
+    </ol>
+  </section>
+
+  <!-- ================= Q6 ================= -->
+  <section class="q" id="q6">
+    <div class="qhead">
+      <div class="eyebrow">Question 6 · Business models</div>
+      <h2>What should Spica's business models be?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q6 stages">
+      <a href="#q6-now"><b>1</b>What exists</a><span class="sep">→</span>
+      <a href="#q6-comp"><b>2</b>Competitor models</a><span class="sep">→</span>
+      <a href="#q6-models"><b>3</b>Recommended models</a><span class="sep">→</span>
+      <a href="#q6-econ"><b>4</b>Economics &amp; risks</a><span class="sep">→</span>
+      <a href="#q6-impl"><b>5</b>Implications</a>
+    </nav>
+
+    <div class="stage" id="q6-now">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>What Spica already has built</h3>
+        <p style="color:var(--muted);font-size:.93rem">From <code>website/lib/prices.ts</code> (price list of 16 Nov 2026, USD; prices are currently hidden on the website).</p>
+        <div class="grid3">
+          <div class="player"><h4>Individuals</h4><ul>
+            <li>Free placement test + weekly practice</li>
+            <li>Single tests: <b>$7–$19</b>; level test <b>$6</b></li>
+            <li>Prep courses: <b>$19–$39</b>; practice pack <b>$12</b></li>
+            <li>Full access: <b>$49 a month</b>, cancel any time</li>
+            <li>Certificate: 12 months; extend <b>$5</b>, lifetime <b>$15</b></li></ul></div>
+          <div class="player"><h4>Organizations: licenses</h4><ul>
+            <li>Per learner per month, from a shared pool</li>
+            <li>Starter <b>$25</b> (1+) · Business <b>$20</b> (50+) · Enterprise <b>$15</b> (250+)</li>
+            <li>30-day pilot with 10 licenses</li>
+            <li>15% education discount</li></ul></div>
+          <div class="player"><h4>Organizations: credits</h4><ul>
+            <li>Pay per test, for hiring</li>
+            <li><b>$5</b> (1+) · <b>$4</b> (100+) · <b>$3</b> (500+)</li>
+            <li>Credits returned for invitations that expire unused</li></ul></div>
+        </div>
+        <div class="note good" style="margin-top:14px"><b>Good starting point:</b> Spica already has the three core models: <b>freemium for individuals</b>, <b>subscriptions for training</b> and <b>pay-per-use for hiring</b>. The work now is to sharpen them per audience, add channel and enterprise models, and protect margins.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q6-comp">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>How competitors make money</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Player</th><th>Main model</th><th>Price point</th><th>Lesson for Spica</th></tr></thead>
+            <tbody>
+              <tr><td>Duolingo English Test</td><td>Test taker pays per test; free score sending; institutions free</td><td>$70 (corporate ~$59, reported)</td><td>A single, simple, worldwide price builds trust</td></tr>
+              <tr><td>EF SET</td><td>Free test as marketing for paid EF courses and travel</td><td>Free</td><td>The test can be the funnel, with learning as the revenue</td></tr>
+              <tr><td>Versant by Pearson</td><td>Employers buy tests; candidate certificates free for employers to receive; practice tests sold</td><td>Practice $15; certificate price not published</td><td>Sell to both sides: employers <b>and</b> candidates</td></tr>
+              <tr><td>Linguaskill / TOEIC / Aptis</td><td>Per test through centers, agents and institutions</td><td>~€130–€220 (third-party)</td><td>Partners and resellers carry distribution</td></tr>
+              <tr><td>TestGorilla</td><td>SaaS subscription for hiring teams; free plan + demo</td><td>Tiered plans</td><td>A free plan + "book a demo" drives B2B sign-ups</td></tr>
+              <tr><td>SVAR / Emmersion</td><td>B2B contracts, volume pricing</td><td>Not published</td><td>BPO buyers expect committed-volume deals</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q6-models">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Recommended business models</h3>
+
+        <h4>Core models (launch)</h4>
+        <div class="grid2">
+          <div class="card">
+            <h3><span class="tag hot">1</span> Freemium → certificate (B2C)</h3>
+            <p style="font-size:.92rem"><b>Who:</b> A1–A5 individuals. <b>How:</b> free placement test → paid prep (monthly or courses) → paid proctored certificate → paid add-ons.</p>
+            <ul style="font-size:.9rem;margin:0;padding-left:18px">
+              <li>Lead with <b>"Certificates from $15"</b> (4-skill test): about ⅕ of Duolingo's $70</li>
+              <li>Bundle: <b>prep + certificate</b> (e.g. "Get certified" pack) to raise order value</li>
+              <li>Offer <b>retakes</b> at a discount within 30 days</li>
+              <li>Keep the $5 extension / $15 lifetime certificate add-ons</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3><span class="tag hot">2</span> Workforce subscription (B2B)</h3>
+            <p style="font-size:.92rem"><b>Who:</b> B1 companies, B4 training providers. <b>How:</b> per-learner licenses from a pool, billed monthly or <b>annually</b>.</p>
+            <ul style="font-size:.9rem;margin:0;padding-left:18px">
+              <li>Keep $25 / $20 / $15 tiers; add <b>~15% off for annual prepay</b></li>
+              <li>Pilot (10 licenses, 30 days) → annual contract</li>
+              <li>Enterprise: SSO, SCIM, API, custom reports on a <b>platform fee</b> + licenses</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3><span class="tag hot">3</span> Pay-per-test credits (B2B hiring)</h3>
+            <p style="font-size:.92rem"><b>Who:</b> B2 recruiters, staffing agencies. <b>How:</b> buy credits, use per candidate, unused invites refunded.</p>
+            <ul style="font-size:.9rem;margin:0;padding-left:18px">
+              <li>Keep $5 / $4 / $3; let credits be bought <b>by card online</b> (self-serve, no sales call)</li>
+              <li>Credits valid 12 months; auto top-up option</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3><span class="tag hot">4</span> Committed-volume contracts (BPO)</h3>
+            <p style="font-size:.92rem"><b>Who:</b> B3 BPOs and contact centers. <b>How:</b> annual contract for a minimum number of tests, invoiced monthly.</p>
+            <ul style="font-size:.9rem;margin:0;padding-left:18px">
+              <li>Tiers above 500, e.g. 5,000+ and 25,000+ tests a year, priced below $3</li>
+              <li>Free <b>pilot batch</b> compared against their current test (Versant / SVAR)</li>
+              <li>Add-ons: dedicated support, site-level reports, ATS integration</li>
+            </ul>
+          </div>
+        </div>
+
+        <h4 style="margin-top:18px">Growth models (first 6–12 months)</h4>
+        <div class="grid3">
+          <div class="player"><h4>5 · Edstellar bundle</h4><ul>
+            <li>Spica included in Edstellar training programs as the pre- and post-training assessment</li>
+            <li>Turns Edstellar's existing clients in 100+ countries into Spica accounts</li>
+            <li>Price inside the training contract, or as an add-on per learner</li></ul></div>
+          <div class="player"><h4>6 · Partners &amp; resellers</h4><ul>
+            <li><b>Resellers</b> buy licenses / credits at a wholesale discount and resell</li>
+            <li><b>Referral partners</b> earn a commission on first-year revenue</li>
+            <li><b>Affiliates</b> (teachers, career coaches) earn per certificate sold</li></ul></div>
+          <div class="player"><h4>7 · Co-branded for training providers</h4><ul>
+            <li>Their logo and color in the app (already built)</li>
+            <li>A premium tier on top of licenses</li>
+            <li>Lets schools sell "their own" CEFR test</li></ul></div>
+          <div class="player"><h4>8 · Education: institution or student pays</h4><ul>
+            <li><b>Institution pays:</b> per-student licenses with the 15% education discount, per semester or year</li>
+            <li><b>Student pays:</b> the college requires Spica; students buy the certificate at a campus price</li></ul></div>
+          <div class="player"><h4>9 · API &amp; integrations</h4><ul>
+            <li>ATS and HR platforms embed Spica tests; billed per test through the API</li>
+            <li>Platform fee for high-volume integrations</li></ul></div>
+          <div class="player"><h4>10 · Certificate network (later)</h4><ul>
+            <li>As more employers accept Spica, candidates pay for certificates they reuse across applications</li>
+            <li><b>Verification stays free</b>: it's the growth loop that brings in employers (Q3, group D)</li></ul></div>
+        </div>
+
+        <h4 style="margin-top:18px">Which model for which audience</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Audience (Q3)</th><th>Primary model</th><th>Secondary</th><th>Who pays</th><th>Sales motion</th></tr></thead>
+            <tbody>
+              <tr><td>A1–A5 Individuals</td><td>Freemium → certificate</td><td>Monthly prep subscription</td><td>Test taker</td><td>Self-serve online</td></tr>
+              <tr><td>B1 Companies</td><td>Workforce subscription (annual)</td><td>Edstellar bundle</td><td>Employer</td><td>Pilot → sales-led</td></tr>
+              <tr><td>B2 Recruiters &amp; staffing</td><td>Pay-per-test credits</td><td>Annual hiring plan</td><td>Employer / agency</td><td>Self-serve + demo</td></tr>
+              <tr><td>B3 BPOs</td><td>Committed-volume contract</td><td>API / ATS add-on</td><td>Employer</td><td>Pilot batch → sales-led</td></tr>
+              <tr><td>B4 Training providers</td><td>Licenses + co-branding</td><td>Reseller margin</td><td>Provider (passes cost to clients)</td><td>Partner program</td></tr>
+              <tr><td>B5 Universities</td><td>Institution licenses (edu discount)</td><td>Student-pays certificates</td><td>Institution or student</td><td>Sales-led, by semester</td></tr>
+              <tr><td>E Partners</td><td>Wholesale / commission</td><td>—</td><td>Partner's customer</td><td>Partner program</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note"><b>Models to avoid:</b> selling or sharing test-taker data (biometric data is sensitive under DPDP, GDPR and BIPA); advertising on test pages; promising visa or immigration acceptance; lifetime unlimited plans for organizations.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q6-econ">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Economics &amp; risks to check</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Item</th><th>Why it matters</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><b>Cost per test</b></td><td>Each test uses AI grading (Claude, Gemini), speech processing, proctoring recordings and storage. At $3 per credit, margins are thin if costs aren't watched.</td><td>Measure the real cost per test type in the first month; set a <b>floor price</b> so every price is at least 3–4× the cost</td></tr>
+              <tr><td><b>Card fees on small prices</b></td><td>Card fees are roughly 3% + $0.30 per payment. On a $6 level test that's about 8% of revenue; on $15, about 5%.</td><td>Bundle small items (level packs); set a minimum order; encourage subscriptions</td></tr>
+              <tr><td><b>Unused licenses</b></td><td>Annual prepaid licenses that sit unused lead to churn at renewal</td><td>Track usage per account; customer success check-ins at day 30 and 90</td></tr>
+              <tr><td><b>Fraud &amp; retakes</b></td><td>Cheating hurts certificate value, which every model depends on</td><td>Keep the integrity review; limit retakes; flag patterns</td></tr>
+              <tr><td><b>Taxes</b></td><td>US sales tax on digital services varies by state; GST in India; VAT in Europe and the UK</td><td>Use Stripe Tax or similar; confirm with finance before launch</td></tr>
+              <tr><td><b>Hidden prices</b></td><td>Self-serve models (credits, individual certificates) don't work without visible prices</td><td>Show B2C and credit prices; keep enterprise and BPO "on quote"</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-top:18px">Metrics to track per model</h4>
+        <div class="card">
+          <div class="grid3" style="font-size:.9rem">
+            <div><b>B2C</b><br>Free → paid conversion · average order value · certificates per month · retake rate</div>
+            <div><b>Workforce</b><br>Pilot → contract rate · license usage % · net revenue retention · annual share</div>
+            <div><b>Hiring / BPO</b><br>Tests per account per month · credit reorder rate · cost per test vs price · time to result</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q6-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Implications for the website</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Pricing page with tabs:</b> <i>Individuals</i> (free, single tests, monthly, bundles) · <i>Teams &amp; training</i> (license tiers, annual discount, pilot) · <i>Hiring</i> (credit tiers, buy online, volume quote) · <i>Education</i> (edu discount) · <i>Enterprise</i> (contact sales).</div></li>
+            <li><div><b>Show prices</b> for individuals and credits. This is the main decision from Q1, Q2 and now Q6. Self-serve models need it. Keep BPO and enterprise "on quote".</div></li>
+            <li><div><b>Add a credit calculator</b> on the Hiring tab: number of candidates per month → price.</div></li>
+            <li><div><b>Partners page</b> with three programs: Reseller, Referral, Affiliate. It's also the home for co-branding for training providers.</div></li>
+            <li><div><b>A "Spica for Edstellar clients" page</b> or a section on Companies, linked from edstellar.com training programs.</div></li>
+            <li><div><b>Pilot CTAs everywhere B2B:</b> "Start a 30-day pilot" (companies) and "Run a free pilot batch" (BPO).</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q6 summary:</b> Spica should run <b>four core models at launch</b>: freemium → certificate for individuals, an annual workforce subscription for companies, pay-per-test credits for recruiters, and committed-volume contracts for BPOs. Then add <b>growth models</b>: the Edstellar bundle, partners and resellers, co-branding, education, the API and, later, a certificate network. Spica's price advantage only works if prices are <b>visible</b> and the <b>cost per test</b> is measured and protected.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q6)</h3>
+    <ol class="src">
+      <li>Spica price list and plans: <code>website/lib/prices.ts</code>, <code>website/app/(site)/pricing/page.tsx</code>, <code>website/lib/solutions.ts</code></li>
+      <li>Competitor prices and models: Q1 sources (Duolingo, EF SET, Pearson, Cambridge, ETS, TalkDrill, Pipplet comparison)</li>
+      <li><a href="https://www.testgorilla.com/">TestGorilla</a> (free plan + demo model, Q5)</li>
+      <li>Card-fee estimate based on typical online card pricing (about 3% + $0.30); confirm with Stripe's rates for your account</li>
+    </ol>
+  </section>
+
+  <!-- ================= Q7 ================= -->
+  <section class="q" id="q7">
+    <div class="qhead">
+      <div class="eyebrow">Question 7 · Brand colors &amp; fonts</div>
+      <h2>Which colors and fonts should Spica use on the website, and why?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q7 stages">
+      <a href="#q7-criteria"><b>1</b>Criteria</a><span class="sep">→</span>
+      <a href="#q7-colors"><b>2</b>Colors</a><span class="sep">→</span>
+      <a href="#q7-fonts"><b>3</b>Fonts</a><span class="sep">→</span>
+      <a href="#q7-risks"><b>4</b>Risks</a><span class="sep">→</span>
+      <a href="#q7-impl"><b>5</b>Website actions</a>
+    </nav>
+
+    <div class="stage" id="q7-criteria">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>What the brand has to do, based on Q1–Q6</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Requirement</th><th>From</th><th>What it means for color and type</th></tr></thead>
+            <tbody>
+              <tr><td><b>Stand out</b> from big testing brands</td><td>Q1</td><td>Most testing and corporate brands lean on blue / navy (Cambridge, British Council, ETS, and Edstellar itself). Spica should not look like "another blue exam board".</td></tr>
+              <tr><td><b>Calm nervous test takers</b></td><td>Q3 (A1, A3)</td><td>Warm, soft backgrounds; no harsh white or alarm-red; generous spacing</td></tr>
+              <tr><td><b>Earn B2B trust</b> (US &amp; Global, Tier 1)</td><td>Q1 risk · Q3 gatekeepers</td><td>Serious dark text, clean layout, restrained accent use, strong contrast</td></tr>
+              <tr><td><b>Show progress and achievement</b></td><td>Q5 use cases</td><td>A clear "success" color reserved for levels reached and certificates</td></tr>
+              <tr><td><b>Work in 17 languages</b>, incl. Arabic (right to left), Hindi, Telugu, Japanese, Chinese, Vietnamese</td><td>Q2 · Q3</td><td>Fonts with wide language support, plus planned fallbacks</td></tr>
+              <tr><td><b>Match the app</b> exactly</td><td>Brand guide</td><td>The website uses the app's tokens. One brand, two surfaces.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q7-colors">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Recommended colors: keep "Sage &amp; Clay"</h3>
+        <p style="color:var(--muted);font-size:.93rem"><b>Spica</b> is the brightest star in Virgo, and its name is Latin for <b>"ear of wheat"</b>: a guiding light and a harvest, growth that is earned and recognized. The current app palette already tells that story, and it meets every requirement above.</p>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Color</th><th>Hex</th><th>Website role</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#a95f43;vertical-align:middle"></span> <b>Clay</b></td><td class="mono">#A95F43</td><td>Primary buttons, "Start free", active menu, brand bands</td><td>Warm and human, so it calms test takers. It's distinct from every blue competitor, and the earth tone connects to the "harvest" meaning. White text on it passes WCAG AA (4.8:1).</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#8f4d34;vertical-align:middle"></span> <b>Clay Deep</b></td><td class="mono">#8F4D34</td><td>Links, eyebrow labels, hover, small clay text</td><td>Plain clay is too light for small text on paper (4.0:1). Clay Deep passes (5.4:1).</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#4a6d3f;vertical-align:middle"></span> <b>Moss</b></td><td class="mono">#4A6D3F</td><td>Success messages, level-reached badges, "passed" states</td><td>Green means growth and passing. Keeping it for achievement teaches visitors that green = good result.</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#f3ebd8;border:1px solid var(--rule-strong);vertical-align:middle"></span> <b>Paper</b></td><td class="mono">#F3EBD8</td><td>Page background</td><td>The wheat field and the test paper. Softer than white during long reading, and it makes white cards stand out.</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#efe4cc;border:1px solid var(--rule-strong);vertical-align:middle"></span> <b>Paper Warm / Cream</b></td><td class="mono">#EFE4CC · #EADFC4</td><td>Alternating sections, footer</td><td>Section rhythm without lines or heavy color</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#fff;border:1px solid var(--rule-strong);vertical-align:middle"></span> <b>White</b></td><td class="mono">#FFFFFF</td><td>Cards, forms, pricing tables</td><td>Clean surfaces for B2B content and forms</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#2e2419;vertical-align:middle"></span> <b>Ink</b></td><td class="mono">#2E2419</td><td>All headings and body text</td><td>A warm near-black: serious enough for B2B buyers (12.8:1 on paper), softer than pure black</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#6b5f4f;vertical-align:middle"></span> <b>Muted</b></td><td class="mono">#6B5F4F</td><td>Captions, helper text</td><td>Passes AA (5.2:1) while staying in the warm family</td></tr>
+              <tr><td><span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:#e0aa52;vertical-align:middle"></span> <b>Skill colors</b></td><td class="mono">#6E9660 · #D9713D · #E0AA52 · #D98F72</td><td>Charts and icons for Listening, Speaking, Reading, Writing</td><td>Same as the app's reports, so sample reports on the website look exactly like the product. Graphics only, never text.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-top:16px">How much of each color on a page</h4>
+        <div class="card">
+          <div style="display:flex;height:34px;border-radius:10px;overflow:hidden;border:1px solid var(--rule)">
+            <div style="flex:60;background:#f3ebd8"></div>
+            <div style="flex:25;background:#ffffff"></div>
+            <div style="flex:8;background:#2e2419"></div>
+            <div style="flex:5;background:#a95f43"></div>
+            <div style="flex:2;background:#4a6d3f"></div>
+          </div>
+          <p style="font-size:.88rem;color:var(--muted);margin:10px 0 0"><b>~60%</b> paper backgrounds · <b>~25%</b> white cards · <b>~8%</b> ink text · <b>~5%</b> clay (buttons, highlights) · <b>~2%</b> moss (success only). Keeping clay rare makes every clay button an obvious next step.</p>
+        </div>
+
+        <div class="grid2" style="margin-top:14px">
+          <div class="card">
+            <h4>Alternatives considered</h4>
+            <ul style="margin:0;padding-left:18px;font-size:.9rem">
+              <li><b>Navy + bright accent</b> (Edstellar style): trusted, but looks like every exam board and blurs Spica with the parent brand</li>
+              <li><b>Bright single color</b> (Duolingo style): playful, but too casual for B2B hiring and certification</li>
+              <li><b>Purple / tech gradient</b> (HR-tech style): modern, but generic and cold for nervous test takers</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Dark mode ("Kiln Dusk")</h4>
+            <p style="font-size:.9rem;margin:0">Optional for the website at launch (the app already has it). If added, use the app's dark tokens: page <code>#18140D</code>, cards <code>#241E15</code>, text <code>#F4E9D6</code>, primary bright moss <code>#7FCB6B</code>, accent clay <code>#C97C5C</code>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q7-fonts">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Recommended fonts: keep the app's set</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Font</th><th>Use</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td><span style="font:600 1.15rem Outfit,sans-serif">Outfit</span></td><td>Headings, menu, buttons, eyebrow labels</td><td>Rounded geometric shapes feel friendly and modern but stay clean for B2B. Strong at large sizes for hero headlines. Free (Google Fonts).</td></tr>
+              <tr><td><span style="font:400 1.1rem Inter,sans-serif">Inter</span></td><td>Body text, forms, tables</td><td>Built for screens and very readable at 16px, which matters for B1-level readers. Wide language support (Latin Extended, Vietnamese, Cyrillic, Greek). Free.</td></tr>
+              <tr><td><span style="font:700 1.15rem 'Playfair Display',serif">Spica</span> <small>Playfair Display</small></td><td>The "Spica by Edstellar" wordmark only</td><td>A classic serif gives the name the feel of a certificate seal: credibility and heritage. Used only in the logo, so it stays special.</td></tr>
+              <tr><td><span style="font:500 1rem 'IBM Plex Mono',monospace">SPC-4821</span> <small>IBM Plex Mono</small></td><td>Certificate codes, API examples, score numbers</td><td>Clear difference between 0/O and 1/l, which matters for certificate check codes. Already used in the app; not yet on the website.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 style="margin-top:16px">Fonts for the other languages</h4>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Language</th><th>Headings</th><th>Body</th><th>Status on the website today</th></tr></thead>
+            <tbody>
+              <tr><td>English, Spanish, French, German, Italian, Portuguese, Dutch, Nordic</td><td>Outfit</td><td>Inter</td><td><span class="tag" style="background:var(--moss-soft);color:var(--moss)">Covered</span> by the "latin" subset</td></tr>
+              <tr><td>Polish</td><td>Outfit</td><td>Inter</td><td><span class="tag warn">Gap</span> needs the <code>latin-ext</code> subset (ł, ą, ę, ś…); only <code>latin</code> is loaded</td></tr>
+              <tr><td>Vietnamese</td><td>Inter <small>(Outfit lists no Vietnamese subset)</small></td><td>Inter</td><td><span class="tag warn">Gap</span> needs Inter's <code>vietnamese</code> subset</td></tr>
+              <tr><td>Arabic (right to left)</td><td>Noto Sans Arabic</td><td>Noto Sans Arabic</td><td><span class="tag warn">Gap</span> RTL layout exists; the font falls back to the device font</td></tr>
+              <tr><td>Hindi</td><td>Noto Sans Devanagari</td><td>Noto Sans Devanagari</td><td><span class="tag warn">Gap</span> device font</td></tr>
+              <tr><td>Telugu</td><td>Noto Sans Telugu</td><td>Noto Sans Telugu</td><td><span class="tag warn">Gap</span> device font</td></tr>
+              <tr><td>Japanese / Chinese</td><td>Noto Sans JP / SC</td><td>Noto Sans JP / SC</td><td><span class="tag warn">Gap</span> the app loads these; the website doesn't</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:.8rem;color:var(--muted);margin:10px 0 0">The Noto family is designed to match visually across scripts and is free. Load each script <b>only on its own language pages</b>, so English pages stay fast.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q7-risks">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Risks &amp; how to handle them</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Risk</th><th>Mitigation</th></tr></thead>
+            <tbody>
+              <tr><td>Warm earth tones may feel less "corporate" to US enterprise buyers</td><td>Use ink-heavy, well-spaced B2B pages; put proof up front (client logos, sample reports, Trust Center); keep clay for buttons only</td></tr>
+              <tr><td>Clay text fails contrast at small sizes</td><td>Always use Clay Deep <code>#8F4D34</code> for small text and links</td></tr>
+              <tr><td>The website and app drift apart (they already have: website paper <code>#FCFAF6</code>, clay <code>#B4623E</code>)</td><td>Align the website to the app's tokens (appendix of <code>brand-style-guide-spica.md</code>); treat the app's <code>index.css</code> as the single source of truth</td></tr>
+              <tr><td>Too many fonts slow the page</td><td>Max 3 weights per font; load script fonts per language only; keep fonts self-hosted (already done, so no calls to Google)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q7-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Website actions</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div><b>Align colors:</b> update <code>website/app/globals.css</code> to the app values (paper <code>#F3EBD8</code>, clay <code>#A95F43</code>, clay deep <code>#8F4D34</code>, ink <code>#2E2419</code>, muted <code>#6B5F4F</code>, moss <code>#4A6D3F</code>).</div></li>
+            <li><div><b>Add font subsets:</b> <code>latin-ext</code> for Outfit and Inter; <code>vietnamese</code> for Inter (and use Inter for Vietnamese headings).</div></li>
+            <li><div><b>Add Noto fonts</b> for Arabic, Devanagari, Telugu, Japanese and Chinese, loaded only on those language pages.</div></li>
+            <li><div><b>Add IBM Plex Mono</b> for certificate codes on <code>/certificate-check</code> and the Developers page.</div></li>
+            <li><div><b>Use moss only for success</b>: "Book a demo" can be an outlined clay button instead, so green keeps one meaning.</div></li>
+            <li><div><b>Keep the brand guide current:</b> <code>brand-style-guide-spica.md</code> already documents these tokens, contrast ratios and rules for the design and content teams.</div></li>
+          </ol>
+        </div>
+        <div class="note good"><b>Q7 summary:</b> Keep the <b>Sage &amp; Clay</b> palette: <b>Clay</b> (primary), <b>Moss</b> (success), <b>Paper</b> (background), <b>Ink</b> (text). It's warm, distinct from blue-heavy competitors, calming for test takers and meaningful ("ear of wheat"), and it matches the app. Keep <b>Outfit</b> (headings), <b>Inter</b> (body), <b>Playfair Display</b> (wordmark only) and <b>IBM Plex Mono</b> (codes). Before launch, fix the website's color drift and add font support for Polish, Vietnamese, Arabic, Hindi, Telugu, Japanese and Chinese.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:8px">Sources (Q7)</h3>
+    <ol class="src">
+      <li>Spica app tokens: <code>frontend/src/index.css</code>, <code>frontend/src/fonts.ts</code></li>
+      <li>Spica website fonts and colors: <code>website/app/layout.tsx</code>, <code>website/app/globals.css</code></li>
+      <li>Spica brand guide: <code>brand-style-guide-spica.md</code> (contrast ratios measured with the WCAG formula)</li>
+      <li><a href="https://fontsource.org/fonts/outfit/about">Fontsource: Outfit (subsets latin, latin-ext)</a></li>
+      <li><a href="https://googlefonts.github.io/gf-dashboard/fontbakery-reports/outfit-report.html">Google Fonts: Outfit Fontbakery report</a></li>
+      <li><a href="https://fonts.google.com/knowledge/using_type/language_support_in_fonts">Google Fonts: language support in fonts</a></li>
+    </ol>
+  </section>
+
+  <!-- ================= Q8 ================= -->
+  <section class="q" id="q8">
+    <div class="qhead">
+      <div class="eyebrow">Question 8 · Final font decision</div>
+      <h2>Which fonts are good for SaaS platforms, and which should Spica use?</h2>
+    </div>
+
+    <nav class="stages" aria-label="Q8 stages">
+      <a href="#q8-criteria"><b>1</b>Criteria</a><span class="sep">→</span>
+      <a href="#q8-shortlist"><b>2</b>Shortlist</a><span class="sep">→</span>
+      <a href="#q8-pairings"><b>3</b>Pairings</a><span class="sep">→</span>
+      <a href="#q8-final"><b>4</b>Final decision</a><span class="sep">→</span>
+      <a href="#q8-impl"><b>5</b>Actions</a>
+    </nav>
+
+    <div class="stage" id="q8-criteria">
+      <div class="stage-num">1</div>
+      <div class="stage-body">
+        <h3>What makes a font good for SaaS</h3>
+        <div class="card">
+          <div class="grid3" style="font-size:.92rem">
+            <div><h4>Readable when small</h4><p style="margin:0">Clear at 12–14px in tables, forms, menus and dashboards</p></div>
+            <div><h4>Tabular numbers</h4><p style="margin:0">Prices, scores and report columns line up</p></div>
+            <div><h4>Weights &amp; variable</h4><p style="margin:0">400–700 available, ideally one variable file for speed</p></div>
+            <div><h4>Language support</h4><p style="margin:0">Covers the scripts you sell in. For Spica, that's 17 languages.</p></div>
+            <div><h4>Clear licence</h4><p style="margin:0">Free (OFL) or clearly licensed for web and app use</p></div>
+            <div><h4>Personality</h4><p style="margin:0">Headings carry the brand feel; body text stays neutral</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q8-shortlist">
+      <div class="stage-num">2</div>
+      <div class="stage-body">
+        <h3>Shortlist of SaaS fonts</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Font</th><th>Role</th><th>Strengths</th><th>Known users</th><th>Cost</th></tr></thead>
+            <tbody>
+              <tr class="group"><td colspan="5">Body / UI</td></tr>
+              <tr><td><b>Inter</b></td><td>Body, UI</td><td>The SaaS standard; very legible; tabular numbers; Latin Extended, Cyrillic, Greek, Vietnamese</td><td>Linear</td><td>Free</td></tr>
+              <tr><td>Geist</td><td>Body, UI</td><td>Clean, technical; made for developer products</td><td>Vercel</td><td>Free</td></tr>
+              <tr><td>IBM Plex Sans</td><td>Body, UI</td><td>Matching families for Arabic, Devanagari, Japanese, Korean, Thai</td><td>IBM</td><td>Free</td></tr>
+              <tr><td>Source Sans 3</td><td>Body</td><td>Calm and readable for long text</td><td>Adobe</td><td>Free</td></tr>
+              <tr><td>DM Sans</td><td>Body</td><td>Friendly, slightly rounded; Latin only</td><td>—</td><td>Free</td></tr>
+              <tr><td>Figtree · Plus Jakarta Sans · Manrope</td><td>Body / display</td><td>Modern geometric startup feel</td><td>—</td><td>Free</td></tr>
+              <tr><td>Söhne · Graphik</td><td>Body / display</td><td>Premium brand feel</td><td>Stripe (Söhne)</td><td>Paid</td></tr>
+              <tr class="group"><td colspan="5">Headings / display</td></tr>
+              <tr><td><b>Outfit</b></td><td>Headings</td><td>Rounded geometric: friendly but professional</td><td>Spica app</td><td>Free</td></tr>
+              <tr><td>Sora</td><td>Headings</td><td>Wide, technical, confident</td><td>Edstellar</td><td>Free</td></tr>
+              <tr><td>Satoshi · General Sans</td><td>Headings</td><td>Crisp, trendy SaaS look</td><td>—</td><td>Free (Fontshare)</td></tr>
+              <tr><td>Space Grotesk</td><td>Headings</td><td>Quirky, developer or AI feel</td><td>—</td><td>Free</td></tr>
+              <tr><td>Poppins</td><td>Headings</td><td>Very round and approachable; overused</td><td>—</td><td>Free</td></tr>
+              <tr class="group"><td colspan="5">Monospace</td></tr>
+              <tr><td><b>IBM Plex Mono</b></td><td>Codes, IDs, API</td><td>Clear 0/O and 1/l/I</td><td>Spica app</td><td>Free</td></tr>
+              <tr><td>JetBrains Mono · Geist Mono · Fira Code</td><td>Code</td><td>Built for developers</td><td>—</td><td>Free</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q8-pairings">
+      <div class="stage-num">3</div>
+      <div class="stage-body">
+        <h3>Pairings compared for Spica</h3>
+        <div class="card tbl">
+          <table>
+            <thead><tr><th>Pairing</th><th>Feel</th><th>Fit for Spica</th></tr></thead>
+            <tbody>
+              <tr class="spica"><td><b>Outfit + Inter</b></td><td>Friendly and trustworthy</td><td><b>Best fit.</b> Calm for test takers, credible for B2B, widest language coverage via Inter, already in the app</td></tr>
+              <tr><td>Sora + Inter</td><td>Technical, corporate</td><td>Good, but makes Spica look like Edstellar instead of its own product</td></tr>
+              <tr><td>Satoshi + Inter</td><td>Modern startup</td><td>Stylish, but not on Google Fonts (harder to self-host the same way); no added benefit</td></tr>
+              <tr><td>IBM Plex Sans throughout</td><td>Corporate, systematic</td><td>The most consistent across scripts, but colder and less warm than the Sage &amp; Clay brand</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="q8-final">
+      <div class="stage-num">4</div>
+      <div class="stage-body">
+        <h3>Final decision</h3>
+        <div class="grid2">
+          <div class="card" style="border:2px solid var(--clay)">
+            <div class="eyebrow">Headings</div>
+            <div style="font:600 2.2rem/1.1 Outfit,sans-serif;margin-bottom:6px">Outfit</div>
+            <p style="font-size:.9rem;margin:0">Weights 500, 600, 700. H1–H4, menu, buttons, eyebrow labels. Rounded shapes feel friendly and calm, while staying clean enough for business buyers.</p>
+          </div>
+          <div class="card" style="border:2px solid var(--clay)">
+            <div class="eyebrow">Body &amp; UI</div>
+            <div style="font:400 2.2rem/1.1 Inter,sans-serif;margin-bottom:6px">Inter</div>
+            <p style="font-size:.9rem;margin:0">Weights 400, 500, 600. All running text, forms, tables, pricing. The most readable SaaS font at small sizes, with tabular numbers and the widest language coverage.</p>
+          </div>
+          <div class="card">
+            <div class="eyebrow">Wordmark only</div>
+            <div style="font:700 2.2rem/1.1 'Playfair Display',serif;margin-bottom:6px">Spica <i style="font-weight:400;font-size:1rem">by Edstellar</i></div>
+            <p style="font-size:.9rem;margin:0">Playfair Display, logo only. It gives the name the feel of a certificate seal.</p>
+          </div>
+          <div class="card">
+            <div class="eyebrow">Codes &amp; data</div>
+            <div style="font:500 2rem/1.1 'IBM Plex Mono',monospace;margin-bottom:6px">SPC-4821</div>
+            <p style="font-size:.9rem;margin:0">IBM Plex Mono 400, 500. Certificate codes, API examples, timers. Clear 0/O and 1/l.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:14px">
+          <h4>Other scripts (fallbacks, loaded only on their language pages)</h4>
+          <p style="font-size:.92rem;margin:0">Arabic: <b>Noto Sans Arabic</b> · Hindi: <b>Noto Sans Devanagari</b> · Telugu: <b>Noto Sans Telugu</b> · Japanese: <b>Noto Sans JP</b> · Chinese: <b>Noto Sans SC</b> · Vietnamese headings: <b>Inter</b> · Polish: Outfit + Inter with the <code>latin-ext</code> subset</p>
+        </div>
+        <div class="note good"><b>Final:</b> Spica uses <b>Outfit</b> (headings), <b>Inter</b> (body and UI), <b>Playfair Display</b> (wordmark only) and <b>IBM Plex Mono</b> (codes), with <b>Noto Sans</b> fallbacks for non-Latin scripts. All are free and self-hosted, and they're already the app's fonts, so the website and app share one type system. This confirms Q7 and the brand guide.</div>
+      </div>
+    </div>
+
+    <div class="stage" id="q8-impl">
+      <div class="stage-num">5</div>
+      <div class="stage-body">
+        <h3>Actions</h3>
+        <div class="card">
+          <ol class="impl">
+            <li><div>In <code>website/app/layout.tsx</code>: add the <code>latin-ext</code> subset to Outfit and Inter, and the <code>vietnamese</code> subset to Inter.</div></li>
+            <li><div>Add <b>IBM Plex Mono</b> to the website (certificate check, developers page).</div></li>
+            <li><div>Load the <b>Noto Sans</b> script fonts only for <code>ar</code>, <code>hi</code>, <code>te</code>, <code>ja</code>, <code>zh</code> pages.</div></li>
+            <li><div>Turn on <b>tabular numbers</b> (<code>font-variant-numeric: tabular-nums</code>) in pricing tables, score reports and dashboards.</div></li>
+            <li><div>Max 3 weights per font, to keep pages fast.</div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer><div class="wrap">Spica by Edstellar · Research pipeline · Q1–Q8 completed 1 December 2026</div></footer>
+
+<script>
+(function () {
+  var root = document.documentElement, KEY = "spica-research-theme";
+  try { var t = localStorage.getItem(KEY); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var cur = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

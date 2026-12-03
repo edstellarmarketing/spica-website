@@ -1,0 +1,31 @@
+Page: content/levels.score-comparison/levels.score-comparison.html
+Title (53 chars): CEFR to IELTS, TOEFL and Duolingo Score Chart | Spica
+Meta  (146 chars): CEFR to IELTS, TOEFL iBT and Duolingo score chart from official sources, with the new TOEFL 1–6 scale. Mappings are approximate; read the caveats.
+H1 x1: ['CEFR to IELTS, TOEFL and Duolingo: score comparison chart']
+
+Words 1242 (main content) · prose 871 words in 80 sentences · avg 10.9 words/sentence
+Flesch Reading Ease (prose): 86.5 (easy)
+
+By section:
+    80.9  easy                73 w  (before first H2)
+    82.9  easy               112 w  CEFR to IELTS, TOEFL and Duolingo score chart
+    87.6  easy               124 w  Why are these mappings only approximate?
+    98.8  very easy          104 w  How do IELTS bands match CEFR levels?
+    85.0  easy               116 w  TOEFL score to CEFR: the new 1–6 scale
+   100.6  very easy           61 w  What Duolingo English Test score is each CEFR level?
+    72.4  fairly easy        103 w  Where does Spica fit?
+    85.7  easy               150 w  Questions people ask
+    82.5  easy                28 w  Know your CEFR level before you choose a test
+
+Primary: "CEFR to IELTS"  count 4  density 0.97%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.24%  IELTS to CEFR
+    1x   0.32%  TOEFL score to CEFR
+    1x   0.32%  Duolingo English Test CEFR
+    1x   0.32%  English test score comparison

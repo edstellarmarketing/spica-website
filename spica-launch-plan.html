@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spica Launch Plan</title>
+<meta name="description" content="Everything needed to launch Spica by Edstellar on spica.edstellar.com: emails, subdomains, CMS, architecture, brand style and launch checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --clay: #a95f43; --clay-deep: #8f4d34; --clay-soft: #dda084; --on-clay: #fdfbf6;
+  --paper: #f3ebd8; --paper-warm: #efe4cc; --paper-cream: #eadfc4; --surface: #ffffff;
+  --ink: #2e2419; --muted: #6b5f4f;
+  --moss: #4a6d3f; --moss-soft: #e3ead9;
+  --warning: #8a5a12; --warning-soft: #f3e3c3; --error: #b4523f;
+  --listening: #6e9660; --speaking: #d9713d; --reading: #e0aa52; --writing: #d98f72;
+  --rule: rgba(46,36,25,0.08); --rule-strong: rgba(46,36,25,0.16);
+  --shadow: 0 30px 60px -30px rgba(60,35,15,0.35);
+  --r-input: 12px; --r-card: 20px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --clay: #7fcb6b; --clay-deep: #9ddb8c; --clay-soft: #63a857; --on-clay: #18140d;
+    --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+    --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c;
+    --warning: #ffcb66; --warning-soft: #3a2e14; --error: #d9634a;
+    --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+    --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+  }
+}
+:root[data-theme="dark"] {
+  --clay: #7fcb6b; --clay-deep: #9ddb8c; --clay-soft: #63a857; --on-clay: #18140d;
+  --paper: #18140d; --paper-warm: #1e1810; --paper-cream: #251f15; --surface: #241e15;
+  --ink: #f4e9d6; --muted: #b8a98f; --moss: #7fcb6b; --moss-soft: #22301c;
+  --warning: #ffcb66; --warning-soft: #3a2e14; --error: #d9634a;
+  --rule: rgba(244,233,214,0.09); --rule-strong: rgba(244,233,214,0.18);
+  --shadow: 0 20px 40px -24px rgba(0,0,0,0.6);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; }
+h1, h2, h3, h4 { font-family: Outfit, system-ui, sans-serif; line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -0.035em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+a { color: var(--clay-deep); }
+code, .mono { font-family: "IBM Plex Mono", monospace; font-size: .88em; }
+code { background: var(--paper-warm); padding: .1em .4em; border-radius: 6px; overflow-wrap: anywhere; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+@media (min-width: 768px) { .wrap { padding: 0 32px; } }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+.logo { font-family: "Playfair Display", serif; font-weight: 700; font-size: 1.35rem; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.logo span { font-weight: 400; font-style: italic; font-size: .8rem; color: var(--muted); margin-left: 6px; }
+.nav { display: flex; gap: 4px; overflow-x: auto; flex: 1; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a { font: 500 .88rem Outfit, sans-serif; color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 100px; white-space: nowrap; }
+.nav a:hover { background: var(--paper-warm); color: var(--ink); }
+.theme-btn { border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink); border-radius: 100px; width: 36px; height: 36px; cursor: pointer; flex: none; font-size: 1rem; }
+
+/* hero */
+.hero { padding: 56px 0 40px; }
+.eyebrow { font: 600 .82rem Outfit, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--clay-deep); margin-bottom: 10px; }
+.lead { font-size: 1.12rem; line-height: 1.65; color: var(--muted); max-width: 720px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 28px; }
+.stat { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 16px 18px; }
+.stat b { display: block; font: 700 1.7rem Outfit, sans-serif; letter-spacing: -0.03em; }
+.stat small { color: var(--muted); font-size: .85rem; }
+.progress { margin-top: 20px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 16px 18px; }
+.progress-row { display: flex; justify-content: space-between; font: 600 .9rem Outfit, sans-serif; margin-bottom: 8px; }
+.bar { height: 10px; background: var(--paper-warm); border-radius: 100px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--moss); border-radius: 100px; transition: width .3s; }
+
+/* sections */
+section.block { padding: 40px 0; border-top: 1px solid var(--rule); scroll-margin-top: 70px; }
+.sec-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 18px; }
+.num { flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--clay); color: var(--on-clay); display: grid; place-items: center; font: 700 1.1rem Outfit, sans-serif; }
+.owner { display: inline-block; font: 500 .78rem Outfit, sans-serif; color: var(--muted); background: var(--paper-warm); border: 1px solid var(--rule); border-radius: 100px; padding: 2px 10px; margin-left: 4px; vertical-align: middle; letter-spacing: 0; }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 20px; box-shadow: var(--shadow); margin-bottom: 16px; }
+.grid2 { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 860px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+.grid2 > .card { margin-bottom: 0; }
+
+/* tables */
+.tbl { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 520px; }
+th { text-align: left; font: 600 .78rem Outfit, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--rule-strong); background: var(--paper-warm); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+.group td { font: 600 .85rem Outfit, sans-serif; color: var(--clay-deep); background: var(--paper); }
+.pill { display: inline-block; font: 500 .76rem Outfit, sans-serif; border-radius: 100px; padding: 2px 10px; white-space: nowrap; }
+.pill.mb { background: var(--moss-soft); color: var(--moss); }
+.pill.al { border: 1px solid var(--rule-strong); color: var(--muted); }
+.pill.must { background: var(--clay); color: var(--on-clay); }
+.pill.opt { background: var(--paper-warm); color: var(--muted); }
+
+/* checklist */
+ul.check { list-style: none; padding: 0; margin: 0; }
+ul.check li { border-bottom: 1px solid var(--rule); }
+ul.check li:last-child { border-bottom: 0; }
+ul.check label { display: flex; gap: 12px; align-items: flex-start; padding: 10px 2px; cursor: pointer; }
+ul.check input { appearance: none; flex: none; width: 20px; height: 20px; margin-top: 2px; border: 2px solid var(--rule-strong); border-radius: 6px; background: var(--surface); cursor: pointer; display: grid; place-items: center; }
+ul.check input:checked { background: var(--moss); border-color: var(--moss); }
+ul.check input:checked::after { content: ""; width: 5px; height: 10px; border: solid var(--on-clay); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-1px,-1px); }
+ul.check input:focus-visible { outline: 2px solid var(--clay-deep); outline-offset: 2px; }
+ul.check input:checked + span { color: var(--muted); text-decoration: line-through; text-decoration-color: var(--rule-strong); }
+.who { font-size: .8rem; color: var(--muted); }
+
+.note { border-left: 4px solid var(--warning); background: var(--warning-soft); border-radius: 0 12px 12px 0; padding: 12px 16px; margin: 16px 0; font-size: .94rem; }
+.note.good { border-color: var(--moss); background: var(--moss-soft); }
+.note b { font-family: Outfit, sans-serif; }
+
+/* architecture */
+.arch { display: grid; gap: 14px; }
+.tier { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.node { background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 14px; padding: 14px 16px; }
+.node.primary { border: 2px solid var(--clay); }
+.node h4 { font-size: 1rem; margin: 0 0 2px; }
+.node .host { font: 500 .8rem "IBM Plex Mono", monospace; color: var(--clay-deep); overflow-wrap: anywhere; }
+.node p { font-size: .86rem; color: var(--muted); margin: 6px 0 0; }
+.arrow { text-align: center; color: var(--muted); font: 500 .82rem Outfit, sans-serif; }
+.arrow::before { content: "↓"; display: block; font-size: 1.3rem; color: var(--clay); line-height: 1; }
+.tree { font: .86rem/1.7 "IBM Plex Mono", monospace; background: var(--paper-warm); border-radius: 14px; padding: 16px 18px; overflow-x: auto; white-space: pre; margin: 0; }
+
+/* brand */
+.swatches { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.sw { border-radius: 14px; overflow: hidden; border: 1px solid var(--rule); background: var(--surface); }
+.sw .chip { height: 72px; }
+.sw div:last-child { padding: 10px 12px; font-size: .84rem; }
+.sw b { font-family: Outfit, sans-serif; display: block; }
+.sw .mono { color: var(--muted); }
+.fonts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.font-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 16px; }
+.font-card .sample { font-size: 1.9rem; line-height: 1.1; margin-bottom: 8px; }
+.font-card small { color: var(--muted); }
+
+/* timeline */
+.timeline { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.phase { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 18px; border-top: 5px solid var(--clay); }
+.phase:nth-child(2) { border-top-color: var(--reading); }
+.phase:nth-child(3) { border-top-color: var(--moss); }
+.phase ul { margin: 0; padding-left: 18px; font-size: .92rem; }
+.phase li { margin-bottom: 4px; }
+
+ol.steps { padding-left: 22px; margin: 0; }
+ol.steps li { margin-bottom: 8px; }
+
+footer { padding: 32px 0 48px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--rule); }
+
+@media print {
+  .top, .theme-btn { display: none; }
+  .card, .node, .phase { box-shadow: none; break-inside: avoid; }
+  section.block { break-inside: auto; }
+  body { background: #fff; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bar i { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Spica<span>by Edstellar</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#email">Emails</a>
+      <a href="#domains">Subdomains</a>
+      <a href="#cms">CMS</a>
+      <a href="#arch">Architecture</a>
+      <a href="#brand">Brand</a>
+      <a href="#other">Other</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#launch">Launch day</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Launch plan · December 2026</div>
+    <h1>Launching Spica on spica.edstellar.com</h1>
+    <p class="lead">Everything needed to take Spica live: email accounts, subdomains, a CMS, the website architecture, the brand style guide and the launch checklist. Tick items as they're done. Ticks are saved in this browser only.</p>
+    <div class="stats">
+      <div class="stat"><b>13</b><small>email addresses (7 mailboxes, 6 aliases)</small></div>
+      <div class="stat"><b>2–3</b><small>subdomains</small></div>
+      <div class="stat"><b>17</b><small>website languages</small></div>
+      <div class="stat"><b>~4 weeks</b><small>to launch</small></div>
+    </div>
+    <div class="progress" aria-live="polite">
+      <div class="progress-row"><span>Overall progress</span><span id="progText">0 of 0 done</span></div>
+      <div class="bar"><i id="progBar"></i></div>
+    </div>
+  </section>
+
+  <!-- 1. EMAIL -->
+  <section class="block" id="email">
+    <div class="sec-head"><div class="num">1</div><div>
+      <div class="eyebrow">Zoho Mail</div>
+      <h2>Email accounts <span class="owner">Edstellar IT</span></h2>
+      <p class="lead">13 addresses on @edstellar.com. 7 are real mailboxes needing Zoho licences; 6 are free aliases that forward to an existing mailbox.</p>
+    </div></div>
+
+    <div class="card tbl">
+      <table>
+        <thead><tr><th>#</th><th>Address</th><th>Purpose</th><th>Type</th></tr></thead>
+        <tbody>
+          <tr class="group"><td colspan="4">Core accounts: mailboxes</td></tr>
+          <tr><td>1</td><td class="mono">spica@edstellar.com</td><td>General Spica communication; shown in the website footer</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>2</td><td class="mono">spica.support@edstellar.com</td><td>Learner and technical support: test problems, sign-in issues</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>3</td><td class="mono">spica.privacy@edstellar.com</td><td>Data and deletion requests, consent, complaints. Read by the Grievance Officer (DPDP)</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>4</td><td class="mono">spica.partners@edstellar.com</td><td>Channel partners, resellers, affiliates and their demo licences</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>5</td><td class="mono">spica.sales@edstellar.com</td><td>Sales enquiries, organisation quotes, product demos</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>6</td><td class="mono">spica.noreply@edstellar.com</td><td>Sender for all automated app emails (codes, resets, invites, certificates, receipts). Send only</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr><td>7</td><td class="mono">spica.billing@edstellar.com</td><td>Payments, invoices, refunds, GST invoice requests; printed on invoices</td><td><span class="pill mb">Mailbox</span></td></tr>
+          <tr class="group"><td colspan="4">Additional accounts: aliases (no licence cost)</td></tr>
+          <tr><td>8</td><td class="mono">spica.security@edstellar.com</td><td>Security incidents and vulnerability reports</td><td><span class="pill al">→ spica.privacy</span></td></tr>
+          <tr><td>9</td><td class="mono">spica.legal@edstellar.com</td><td>Contracts, DPAs, legal notices</td><td><span class="pill al">→ spica.privacy</span></td></tr>
+          <tr><td>10</td><td class="mono">spica.accounts@edstellar.com</td><td>Licences, seat top-ups, renewals, admin changes</td><td><span class="pill al">→ spica.support</span></td></tr>
+          <tr><td>11</td><td class="mono">spica.certificates@edstellar.com</td><td>Certificate verification and score appeals</td><td><span class="pill al">→ spica.support</span></td></tr>
+          <tr><td>12</td><td class="mono">spica.recruitment@edstellar.com</td><td>Recruiter organisations: candidate tests, credits, batches</td><td><span class="pill al">→ spica.sales</span></td></tr>
+          <tr><td>13</td><td class="mono">spica.ops@edstellar.com</td><td>Internal: alerts and sign-ins for Render, Supabase, Vercel, Brevo, Google</td><td><span class="pill al">→ tech lead</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Zoho setup</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="em1"><span>Buy / assign 7 Zoho Mail licences and create the 7 mailboxes</span></label></li>
+          <li><label><input type="checkbox" data-id="em2"><span>Add the 6 aliases (Zoho Admin → Users → user → Email alias)</span></label></li>
+          <li><label><input type="checkbox" data-id="em3"><span>Give support and sales team members shared access (delegation or Zoho Groups)</span></label></li>
+          <li><label><input type="checkbox" data-id="em4"><span>Turn on 2-factor sign-in for all mailboxes, especially <code>spica.ops</code></span></label></li>
+          <li><label><input type="checkbox" data-id="em5"><span>Add an email signature in the Spica style for each mailbox</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>DNS for email</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="em6"><span><b>SPF</b>: one record only, including Zoho and Brevo, e.g. <code>v=spf1 include:zoho.com include:spf.brevo.com ~all</code> (use <code>zoho.in</code> for India data centre)</span></label></li>
+          <li><label><input type="checkbox" data-id="em7"><span><b>DKIM</b>: add Zoho's key and Brevo's key</span></label></li>
+          <li><label><input type="checkbox" data-id="em8"><span><b>DMARC</b>: one record, start at <code>p=none</code>, tighten after 2–4 weeks</span></label></li>
+          <li><label><input type="checkbox" data-id="em9"><span>Verify <code>spica.noreply@edstellar.com</code> as a sender in Brevo</span></label></li>
+          <li><label><input type="checkbox" data-id="em10"><span>Send test emails to Gmail and Outlook and check they land in the inbox</span></label></li>
+        </ul>
+      </div>
+    </div>
+    <div class="note"><b>Careful:</b> edstellar.com already sends email. Change the SPF record by adding to it, not replacing it, or the main company's email may start going to spam.</div>
+    <div class="card">
+      <h3>Code changes <span class="owner">Dev</span></h3>
+      <ul class="check">
+        <li><label><input type="checkbox" data-id="em11"><span>Replace <code>[support email]</code>, <code>[sales email]</code>, <code>[privacy email]</code>, <code>[security email]</code> in <code>website/lib/site.ts</code></span></label></li>
+        <li><label><input type="checkbox" data-id="em12"><span>Set <code>BREVO_SENDER_EMAIL=spica.noreply@edstellar.com</code> and <code>SELLER_EMAIL=spica.billing@edstellar.com</code></span></label></li>
+        <li><label><input type="checkbox" data-id="em13"><span>Send uptime and error alerts to <code>spica.ops@edstellar.com</code></span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2. DOMAINS -->
+  <section class="block" id="domains">
+    <div class="sec-head"><div class="num">2</div><div>
+      <div class="eyebrow">DNS & hosting</div>
+      <h2>Subdomain setup <span class="owner">IT + Dev</span></h2>
+      <p class="lead">The website and the app each need their own address, because both use the same page paths (such as <code>/pricing</code> and <code>/signup</code>).</p>
+    </div></div>
+
+    <div class="card tbl">
+      <table>
+        <thead><tr><th>Address</th><th>Serves</th><th>DNS record</th><th>Need</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">spica.edstellar.com</td><td>Marketing website (Next.js)</td><td>CNAME → Vercel</td><td><span class="pill must">Required</span></td></tr>
+          <tr><td class="mono">app.spica.edstellar.com</td><td>Spica app: tests, sign-in, dashboards</td><td>CNAME → Vercel</td><td><span class="pill must">Required</span></td></tr>
+          <tr><td class="mono">api.spica.edstellar.com</td><td>Backend API, for Stripe webhooks</td><td>CNAME → Render</td><td><span class="pill opt">Optional</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>DNS & SSL</h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="dn1"><span>Get access to the edstellar.com DNS</span></label></li>
+          <li><label><input type="checkbox" data-id="dn2"><span>Add each domain in Vercel / Render first; copy the exact DNS target they show</span></label></li>
+          <li><label><input type="checkbox" data-id="dn3"><span>Create the CNAME records</span></label></li>
+          <li><label><input type="checkbox" data-id="dn4"><span>Check no CAA record blocks Let's Encrypt; confirm HTTPS certificates are issued</span></label></li>
+          <li><label><input type="checkbox" data-id="dn5"><span>Lower the TTL to 300s a day before launch</span></label></li>
+          <li><label><input type="checkbox" data-id="dn6"><span>Redirect the old <code>*.vercel.app</code> addresses to the new domains</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>App settings to change <span class="owner">Dev</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="dn7"><span>Website: <code>NEXT_PUBLIC_SITE_URL=https://spica.edstellar.com</code></span></label></li>
+          <li><label><input type="checkbox" data-id="dn8"><span>Website: <code>NEXT_PUBLIC_APP_URL=https://app.spica.edstellar.com</code></span></label></li>
+          <li><label><input type="checkbox" data-id="dn9"><span>App: <code>VITE_WEBSITE_URL=https://spica.edstellar.com</code></span></label></li>
+          <li><label><input type="checkbox" data-id="dn10"><span>Backend: <code>FRONTEND_URL</code> and <code>PUBLIC_API_URL</code> to the new addresses</span></label></li>
+          <li><label><input type="checkbox" data-id="dn11"><span>Remove hardcoded vercel.app fallbacks (<code>website/lib/site.ts</code>, <code>ScoreReport.tsx</code>)</span></label></li>
+          <li><label><input type="checkbox" data-id="dn12"><span>Tell SSO / SCIM customers their new URLs</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CMS -->
+  <section class="block" id="cms">
+    <div class="sec-head"><div class="num">3</div><div>
+      <div class="eyebrow">Content management</div>
+      <h2>CMS setup <span class="owner">Web team + Dev</span></h2>
+      <p class="lead">Today all website text is written into the code, so every change needs a developer. A CMS lets the content team edit and publish on their own.</p>
+    </div></div>
+
+    <div class="note"><b>Decision needed:</b> if edstellar.com already uses a CMS, use the same one. If not, the recommendation is <b>Sanity</b>: hosted (no server to run), free tier for a small team, strong multi-language support, live preview with Next.js. Alternative: <b>Payload CMS</b>, if you want content in your own database.</div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Move into the CMS</h3>
+        <ul>
+          <li>Blog / Resources <em>(new, key for SEO)</em></li>
+          <li>FAQ and Help centre articles</li>
+          <li>Test, Level and Solution pages</li>
+          <li>Home page sections, testimonials, client logos</li>
+          <li>About, How AI is used, Test quality</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Keep in code</h3>
+        <ul>
+          <li><b>Prices</b>: must always match Stripe</li>
+          <li><b>Legal pages</b>: change only after legal sign-off</li>
+          <li>Menus, buttons and other short UI text</li>
+          <li>The Spica app itself</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>Setup tasks</h3>
+      <ul class="check">
+        <li><label><input type="checkbox" data-id="cm1"><span>Choose the CMS</span></label></li>
+        <li><label><input type="checkbox" data-id="cm2"><span>Design content models (page, test, level, solution, FAQ, article, author)</span></label></li>
+        <li><label><input type="checkbox" data-id="cm3"><span>Move current content from <code>website/lib/*.ts</code> and the 17 locale files</span></label></li>
+        <li><label><input type="checkbox" data-id="cm4"><span>Connect the website: preview mode and automatic refresh on publish</span></label></li>
+        <li><label><input type="checkbox" data-id="cm5"><span>Set roles: Editor (writes) and Publisher (approves)</span></label></li>
+        <li><label><input type="checkbox" data-id="cm6"><span>Agree the translation workflow: who translates and who approves the 17 languages</span></label></li>
+        <li><label><input type="checkbox" data-id="cm7"><span>Train the content team; add the brand guide to the CMS help</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. ARCHITECTURE -->
+  <section class="block" id="arch">
+    <div class="sec-head"><div class="num">4</div><div>
+      <div class="eyebrow">How it fits together</div>
+      <h2>Website architecture</h2>
+      <p class="lead">Two front doors, one backend. Visitors read the website, then sign up or sign in on the app.</p>
+    </div></div>
+
+    <div class="card">
+      <div class="arch">
+        <div class="tier">
+          <div class="node primary"><h4>Marketing website</h4><div class="host">spica.edstellar.com</div><p>Next.js on Vercel · 17 languages · sitemap & robots</p></div>
+          <div class="node"><h4>CMS</h4><div class="host">Sanity (proposed)</div><p>Pages, blog, FAQ, help articles → website</p></div>
+          <div class="node"><h4>Demo form</h4><div class="host">Edstellar form / CRM</div><p>"Book a demo" requests → sales</p></div>
+        </div>
+        <div class="arrow">Sign up / Sign in buttons</div>
+        <div class="tier">
+          <div class="node primary"><h4>Spica app</h4><div class="host">app.spica.edstellar.com</div><p>React on Vercel · tests, results, certificates, admin dashboards</p></div>
+        </div>
+        <div class="arrow">/api and /uploads</div>
+        <div class="tier">
+          <div class="node primary"><h4>Backend API</h4><div class="host">Render (Singapore)</div><p>Express · grading · proctoring · background jobs</p></div>
+        </div>
+        <div class="arrow">connects to</div>
+        <div class="tier">
+          <div class="node"><h4>Database + files</h4><div class="host">Supabase</div><p>Postgres · private storage for recordings</p></div>
+          <div class="node"><h4>AI grading</h4><div class="host">Claude · Gemini</div><p>Scores open answers; pronunciation signal</p></div>
+          <div class="node"><h4>Email</h4><div class="host">Brevo</div><p>Sends from spica.noreply@</p></div>
+          <div class="node"><h4>Payments</h4><div class="host">Stripe</div><p>USD checkout, refunds, invoices</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:24px">Website sitemap</h3>
+<pre class="tree">spica.edstellar.com
+├── Home
+├── Tests ─────── 4 Skills · Placement · Professional · Speaking &amp; Listening · Writing · Level tests
+├── Levels ────── A1 · A2 · B1 · B2 · C1 · C2
+├── Solutions ─── Individuals · Companies · Recruiters · Universities · Training providers
+├── Pricing
+├── Resources ─── Help · FAQ · How to take a test · Understanding your score
+│                 Test quality · How AI is used · Developers (API) · Blog (new)
+├── Company ───── About · Contact · Book a demo · Security · Certificate check
+└── Legal ─────── Terms · Privacy · Cookies · Refunds · Biometric data
+                  Certificates · Grievance · Test rules · Accessibility</pre>
+  </section>
+
+  <!-- 5. BRAND -->
+  <section class="block" id="brand">
+    <div class="sec-head"><div class="num">5</div><div>
+      <div class="eyebrow">Sage &amp; Clay</div>
+      <h2>Brand style guide</h2>
+      <p class="lead"><b>Spica</b> is the brightest star in Virgo, and its name is Latin for "ear of wheat": a guiding light and a harvest. That means growth that is earned and recognised. The warm earth palette tells that story. Full guide: <code>brand-style-guide-spica.md</code>.</p>
+    </div></div>
+
+    <h3>Colours (exact app values)</h3>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#a95f43"></div><div><b>Clay · primary</b><span class="mono">#A95F43</span></div></div>
+      <div class="sw"><div class="chip" style="background:#8f4d34"></div><div><b>Clay Deep</b><span class="mono">#8F4D34</span></div></div>
+      <div class="sw"><div class="chip" style="background:#dda084"></div><div><b>Clay Soft</b><span class="mono">#DDA084</span></div></div>
+      <div class="sw"><div class="chip" style="background:#4a6d3f"></div><div><b>Moss · success</b><span class="mono">#4A6D3F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#e3ead9"></div><div><b>Moss Soft</b><span class="mono">#E3EAD9</span></div></div>
+      <div class="sw"><div class="chip" style="background:#f3ebd8"></div><div><b>Paper</b><span class="mono">#F3EBD8</span></div></div>
+      <div class="sw"><div class="chip" style="background:#efe4cc"></div><div><b>Paper Warm</b><span class="mono">#EFE4CC</span></div></div>
+      <div class="sw"><div class="chip" style="background:#eadfc4"></div><div><b>Paper Cream</b><span class="mono">#EADFC4</span></div></div>
+      <div class="sw"><div class="chip" style="background:#2e2419"></div><div><b>Ink</b><span class="mono">#2E2419</span></div></div>
+      <div class="sw"><div class="chip" style="background:#6b5f4f"></div><div><b>Muted</b><span class="mono">#6B5F4F</span></div></div>
+      <div class="sw"><div class="chip" style="background:#8a5a12"></div><div><b>Warning</b><span class="mono">#8A5A12</span></div></div>
+      <div class="sw"><div class="chip" style="background:#b4523f"></div><div><b>Error</b><span class="mono">#B4523F</span></div></div>
+    </div>
+
+    <h3 style="margin-top:24px">Skill colours (charts and icons only)</h3>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#6e9660"></div><div><b>Listening</b><span class="mono">#6E9660</span></div></div>
+      <div class="sw"><div class="chip" style="background:#d9713d"></div><div><b>Speaking</b><span class="mono">#D9713D</span></div></div>
+      <div class="sw"><div class="chip" style="background:#e0aa52"></div><div><b>Reading</b><span class="mono">#E0AA52</span></div></div>
+      <div class="sw"><div class="chip" style="background:#d98f72"></div><div><b>Writing</b><span class="mono">#D98F72</span></div></div>
+    </div>
+
+    <h3 style="margin-top:24px">Dark mode: "Kiln Dusk"</h3>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#18140d"></div><div><b>Page</b><span class="mono">#18140D</span></div></div>
+      <div class="sw"><div class="chip" style="background:#241e15"></div><div><b>Card</b><span class="mono">#241E15</span></div></div>
+      <div class="sw"><div class="chip" style="background:#7fcb6b"></div><div><b>Primary (moss)</b><span class="mono">#7FCB6B</span></div></div>
+      <div class="sw"><div class="chip" style="background:#c97c5c"></div><div><b>Accent (clay)</b><span class="mono">#C97C5C</span></div></div>
+      <div class="sw"><div class="chip" style="background:#f4e9d6"></div><div><b>Text</b><span class="mono">#F4E9D6</span></div></div>
+    </div>
+
+    <h3 style="margin-top:24px">Fonts</h3>
+    <div class="fonts">
+      <div class="font-card"><div class="sample" style="font-family:Outfit;font-weight:600">Outfit</div><small>Headings, buttons, eyebrow labels · 500–800</small></div>
+      <div class="font-card"><div class="sample" style="font-family:Inter">Inter</div><small>Body text and UI · 400–700</small></div>
+      <div class="font-card"><div class="sample" style="font-family:'IBM Plex Mono';font-size:1.5rem">SPC-4821</div><small>IBM Plex Mono · certificate IDs, codes, timers</small></div>
+      <div class="font-card"><div class="sample" style="font-family:'Playfair Display';font-weight:700">Spica <i style="font-weight:400;font-size:1rem">by Edstellar</i></div><small>Playfair Display · wordmark only</small></div>
+    </div>
+
+    <div class="grid2" style="margin-top:20px">
+      <div class="card">
+        <h3>Do</h3>
+        <ul>
+          <li>Clay is primary in light mode; bright moss is primary in dark mode</li>
+          <li>Use <b>Clay Deep</b> for small clay-coloured text and links</li>
+          <li>Keep moss for success and progress only</li>
+          <li>Paper for page backgrounds, white for cards</li>
+          <li>Write learner pages for CEFR B1 readers</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Don't</h3>
+        <ul>
+          <li>Plain Clay <code>#A95F43</code> as small text on paper (4.0:1 fails)</li>
+          <li>Skill colours as text</li>
+          <li>Edstellar navy / lime inside Spica</li>
+          <li>Playfair Display outside the wordmark</li>
+          <li>Colour alone to show right / wrong</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>Brand tasks</h3>
+      <ul class="check">
+        <li><label><input type="checkbox" data-id="br1"><span>Approve the Sage &amp; Clay palette and fonts</span></label></li>
+        <li><label><input type="checkbox" data-id="br2"><span>Align the website colours to the app (list in the guide's appendix)</span></label></li>
+        <li><label><input type="checkbox" data-id="br3"><span>Final logo files: SVG/PNG, light and dark, favicon, social share image</span></label></li>
+        <li><label><input type="checkbox" data-id="br4"><span>Email templates and signatures in the Spica style</span></label></li>
+        <li><label><input type="checkbox" data-id="br5"><span>Share <code>brand-style-guide-spica.md</code> with content, design and dev teams</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. OTHER -->
+  <section class="block" id="other">
+    <div class="sec-head"><div class="num">6</div><div>
+      <div class="eyebrow">Also required</div>
+      <h2>Other requirements</h2>
+    </div></div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Hosting upgrades <span class="owner">Management</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot1"><span><b>Render</b> paid plan: free plan sleeps after 15 minutes</span></label></li>
+          <li><label><input type="checkbox" data-id="ot2"><span><b>Supabase</b> Pro: free projects pause; Pro adds daily backups</span></label></li>
+          <li><label><input type="checkbox" data-id="ot3"><span><b>Vercel</b> Pro: free plan doesn't allow commercial use</span></label></li>
+          <li><label><input type="checkbox" data-id="ot4"><span>Confirm region (currently Singapore) suits main markets</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Legal &amp; content <span class="owner">Legal</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot5"><span>Fill <code>[Edstellar registered company name]</code>, <code>[Registered address]</code>, <code>[name and email]</code> in all 17 languages</span></label></li>
+          <li><label><input type="checkbox" data-id="ot6"><span>Sign off all 9 legal pages, especially Privacy and Biometric data</span></label></li>
+          <li><label><input type="checkbox" data-id="ot7"><span>Name the Grievance Officer (DPDP)</span></label></li>
+          <li><label><input type="checkbox" data-id="ot8"><span>Publish the Data Processing Agreement (<code>DPA_URL</code>)</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Payments <span class="owner">Finance</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot9"><span>Stripe live account under the Edstellar legal entity</span></label></li>
+          <li><label><input type="checkbox" data-id="ot10"><span>Stripe webhook to <code>/api/payments/webhooks/stripe</code></span></label></li>
+          <li><label><input type="checkbox" data-id="ot11"><span>Invoice details: seller name, address, GSTIN</span></label></li>
+          <li><label><input type="checkbox" data-id="ot12"><span>Check website prices match Stripe</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>SEO &amp; marketing <span class="owner">Marketing</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot13"><span>Turn on indexing (<code>NEXT_PUBLIC_ALLOW_INDEXING=true</code>)</span></label></li>
+          <li><label><input type="checkbox" data-id="ot14"><span>Google Search Console + submit <code>sitemap.xml</code></span></label></li>
+          <li><label><input type="checkbox" data-id="ot15"><span>Analytics (GA4) + cookie consent banner</span></label></li>
+          <li><label><input type="checkbox" data-id="ot16"><span>Connect the demo form (<code>NEXT_PUBLIC_FORM_ENDPOINT</code>)</span></label></li>
+          <li><label><input type="checkbox" data-id="ot17"><span>Link to Spica from edstellar.com</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Security &amp; monitoring <span class="owner">Dev</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot18"><span>Rotate all secrets used during development</span></label></li>
+          <li><label><input type="checkbox" data-id="ot19"><span>Set <code>NODE_ENV=production</code>, <code>MFA_ENCRYPTION_KEY</code>, <code>NOTIFICATION_SECRET</code></span></label></li>
+          <li><label><input type="checkbox" data-id="ot20"><span>Uptime alerts and error tracking → <code>spica.ops@</code></span></label></li>
+          <li><label><input type="checkbox" data-id="ot21"><span>GitHub branch protection on <code>main</code>; Dependabot security updates on</span></label></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Support &amp; testing <span class="owner">Support + QA</span></h3>
+        <ul class="check">
+          <li><label><input type="checkbox" data-id="ot22"><span>Optional: Zoho Desk on <code>spica.support@</code> for tickets</span></label></li>
+          <li><label><input type="checkbox" data-id="ot23"><span>Full test on live domains: sign-up email, reset, full test with mic &amp; camera, certificate, payment &amp; refund</span></label></li>
+          <li><label><input type="checkbox" data-id="ot24"><span>Mobile and browser check: Chrome, Safari, Edge, iOS, Android</span></label></li>
+          <li><label><input type="checkbox" data-id="ot25"><span>Remove demo and test accounts; create first admin accounts</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. TIMELINE -->
+  <section class="block" id="timeline">
+    <div class="sec-head"><div class="num">7</div><div>
+      <div class="eyebrow">About 4 weeks</div>
+      <h2>Timeline</h2>
+    </div></div>
+    <div class="timeline">
+      <div class="phase"><h3>Week 1 · Set up</h3><ul><li>Zoho mailboxes and aliases</li><li>Email DNS (SPF, DKIM, DMARC)</li><li>Approve paid hosting plans</li><li>CMS decision</li><li>Collect legal company details</li></ul></div>
+      <div class="phase"><h3>Weeks 2–3 · Build</h3><ul><li>Subdomains live, hidden from Google</li><li>CMS build and content move</li><li>Website colours aligned to the app</li><li>Stripe, Brevo and demo form connected</li><li>Legal review of policy pages</li></ul></div>
+      <div class="phase"><h3>Week 4 · Test &amp; launch</h3><ul><li>Full QA on the real domains</li><li>Legal sign-off</li><li>Turn on indexing</li><li>Launch and announce</li><li>48 hours of close monitoring</li></ul></div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>Inputs needed from the business</h3>
+      <ul class="check">
+        <li><label><input type="checkbox" data-id="in1"><span>Confirm the domain split (website / app)</span></label></li>
+        <li><label><input type="checkbox" data-id="in2"><span>DNS access for edstellar.com</span></label></li>
+        <li><label><input type="checkbox" data-id="in3"><span>Budget for Zoho licences and paid Vercel, Render and Supabase plans</span></label></li>
+        <li><label><input type="checkbox" data-id="in4"><span>Registered company name, address, Grievance Officer</span></label></li>
+        <li><label><input type="checkbox" data-id="in5"><span>Stripe live account and GST details</span></label></li>
+        <li><label><input type="checkbox" data-id="in6"><span>CMS choice and demo-form endpoint</span></label></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8. LAUNCH DAY -->
+  <section class="block" id="launch">
+    <div class="sec-head"><div class="num">8</div><div>
+      <div class="eyebrow">Go live</div>
+      <h2>Launch day</h2>
+    </div></div>
+    <div class="grid2">
+      <div class="card">
+        <ol class="steps">
+          <li>Freeze changes to <code>main</code></li>
+          <li>Set production settings; redeploy website, app and backend</li>
+          <li>Switch DNS to the new domains</li>
+          <li>Run the smoke tests on the live domains</li>
+          <li>Turn on indexing; submit the sitemap</li>
+          <li>Announce. Watch monitoring and the support inbox for 48 hours</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>If something goes wrong</h3>
+        <p>The old vercel.app addresses stay running, so DNS can be pointed back in minutes. Keep the DNS TTL at 300s until launch week is over.</p>
+        <div class="note good"><b>Ready to launch when:</b> every item above is ticked, legal has signed off, and a real payment and refund have worked on the live domain.</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">Spica by Edstellar · Launch plan · December 2026</div>
+</footer>
+
+<script>
+(function () {
+  var KEY = "spica-launch-plan-v1";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { state = {}; }
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('ul.check input[type="checkbox"]'));
+  var bar = document.getElementById("progBar");
+  var txt = document.getElementById("progText");
+  function update() {
+    var done = boxes.filter(function (b) { return b.checked; }).length;
+    txt.textContent = done + " of " + boxes.length + " done";
+    bar.style.width = (boxes.length ? (done / boxes.length) * 100 : 0) + "%";
+  }
+  boxes.forEach(function (b) {
+    b.checked = !!state[b.dataset.id];
+    b.addEventListener("change", function () {
+      state[b.dataset.id] = b.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      update();
+    });
+  });
+  update();
+
+  var root = document.documentElement;
+  try { var t = localStorage.getItem(KEY + "-theme"); if (t) root.setAttribute("data-theme", t); } catch (e) {}
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var cur = root.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = cur === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(KEY + "-theme", next); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

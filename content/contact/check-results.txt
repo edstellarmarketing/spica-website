@@ -1,0 +1,27 @@
+Page: content/contact/contact.html
+Title (42 chars): Contact Spica | English Tests by Edstellar
+Meta  (147 chars): Contact Spica by Edstellar: book a demo, ask for a quote, get help with a test or a certificate, or send a privacy question. Phone +1 682 297 4830.
+H1 x1: ['Contact Spica']
+
+Words 560 (main content) · prose 252 words in 30 sentences · avg 8.4 words/sentence
+Flesch Reading Ease (prose): 77.5 (fairly easy)
+
+By section:
+    75.3  fairly easy         41 w  (before first H2)
+    71.6  fairly easy         79 w  How can we help?
+    92.1  very easy           15 w  Send us a message
+    73.4  fairly easy         51 w  Contact Spica by team
+    82.3  easy                49 w  Questions people ask
+    88.7  easy                17 w  Not sure where to start?
+
+Primary: "contact Spica"  count 3  density 1.07%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    2x   1.07%  Spica by Edstellar
+    3x   1.07%  Edstellar Inc.
+    1x   0.71%  send us a message

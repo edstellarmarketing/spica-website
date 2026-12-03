@@ -1,0 +1,28 @@
+Page: content/compare.duolingo-english-test-alternative/compare.duolingo-english-test-alternative.html
+Title (55 chars): Duolingo English Test Alternative for Employers | Spica
+Meta  (153 chars): A Duolingo English Test alternative for hiring and training. Compare Spica and the DET on use, length, scoring, monitoring and price. Checked 2 Dec 2026.
+H1 x1: ['A Duolingo English Test alternative for work and training']
+
+Words 1064 (main content) · prose 751 words in 89 sentences · avg 8.4 words/sentence
+Flesch Reading Ease (prose): 73.6 (fairly easy)
+
+By section:
+    70.5  fairly easy         67 w  (before first H2)
+    69.8  plain English      300 w  Duolingo English Test vs Spica at a glance
+    81.7  easy                96 w  When is Spica a good Duolingo English Test alternative?
+    70.3  fairly easy         66 w  When might the Duolingo English Test suit you better?
+    78.9  fairly easy         55 w  Can a Spica score replace a Duolingo score?
+    75.6  fairly easy         53 w  Where do these facts come from?
+    73.6  fairly easy         91 w  Questions about Spica and the Duolingo English Test
+    84.8  easy                23 w  Test English the way your team works
+
+Primary: "Duolingo English Test alternative"  count 3  density 1.13%
+  OK title
+  OK meta_description
+  OK h1
+  OK first_100_words
+  OK any_h2
+
+Secondary:
+    1x   0.47%  Duolingo English Test vs Spica
+    1x   0.19%  DET alternative
